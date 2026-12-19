@@ -124,3 +124,6 @@ sourceSets {
         }
     }
 }
+tasks.withType(JavaCompile) {
+    options.compilerArgs += ['-XDshouldStopPolicyIfError=FLOW', '-Xmaxerrs', '500']
+}
