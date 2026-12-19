@@ -41,3 +41,13 @@ processResources {
         exclude 'mcmod.info'
     }
 }
+sourceSets {
+    main {
+        java {
+            srcDirs = ['java']
+        }
+        resources {
+            srcDirs = ['resources']
+        }
+    }
+}
