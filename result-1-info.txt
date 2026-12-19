@@ -1,0 +1,111 @@
+=== java -version ===
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (Temurin)(build 1.8.0_514-b01)
+OpenJDK 64-Bit Server VM (Temurin)(build 25.514-b01, mixed mode)
+=== root files ===
+total 52
+drwxr-xr-x 7 runner runner 4096 Dec 19 05:09 .
+drwxr-xr-x 3 runner runner 4096 Dec 19 05:09 ..
+drwxr-xr-x 7 runner runner 4096 Dec 19 05:09 .git
+drwxr-xr-x 3 runner runner 4096 Dec 19 05:09 .github
+-rw-r--r-- 1 runner runner 1016 Dec 19 05:09 build-result.txt
+-rw-r--r-- 1 runner runner 1382 Dec 19 05:09 build.gradle
+drwxr-xr-x 3 runner runner 4096 Dec 19 05:09 gradle
+-rw-r--r-- 1 runner runner 5296 Dec 19 05:09 gradlew
+-rw-r--r-- 1 runner runner 2260 Dec 19 05:09 gradlew.bat
+drwxr-xr-x 3 runner runner 4096 Dec 19 05:09 java
+drwxr-xr-x 3 runner runner 4096 Dec 19 05:09 resources
+-rw-r--r-- 1 runner runner  193 Dec 19 05:09 result-1-info.txt
+=== java dir (first 30 files) ===
+java/blueduck/compound_v/client/KeyBindings.java
+java/blueduck/compound_v/client/ClientRegistration.java
+java/blueduck/compound_v/client/ClientEvents.java
+java/blueduck/compound_v/effect/NightVisionEffect.java
+java/blueduck/compound_v/effect/LuckEffect.java
+java/blueduck/compound_v/effect/GenericEffect.java
+java/blueduck/compound_v/effect/LevelTierEffect.java
+java/blueduck/compound_v/effect/BerserkerEffect.java
+java/blueduck/compound_v/effect/CreativeFlightEffect.java
+java/blueduck/compound_v/effect/SpeedsterEffect.java
+java/blueduck/compound_v/effect/TeleportEffect.java
+java/blueduck/compound_v/effect/InvisibilityEffect.java
+java/blueduck/compound_v/effect/EnhancedRegenEffect.java
+java/blueduck/compound_v/effect/negative/WitherEffect.java
+java/blueduck/compound_v/effect/negative/BlindnessEffect.java
+java/blueduck/compound_v/effect/negative/SlowEffect.java
+java/blueduck/compound_v/effect/negative/BadCompoundVEffect.java
+java/blueduck/compound_v/effect/negative/FloatingEffect.java
+java/blueduck/compound_v/effect/LevitationEffect.java
+java/blueduck/compound_v/effect/CompoundVEffect.java
+java/blueduck/compound_v/effect/LifestealEffect.java
+java/blueduck/compound_v/Config.java
+java/blueduck/compound_v/registry/CompoundVEffectMatrix.java
+java/blueduck/compound_v/registry/ModItems.java
+java/blueduck/compound_v/registry/ModPotions.java
+java/blueduck/compound_v/api/CompoundVUpgrades.java
+java/blueduck/compound_v/network/PowerKeyMessage.java
+java/blueduck/compound_v/network/NetworkHandler.java
+java/blueduck/compound_v/item/CompoundVItem.java
+java/blueduck/compound_v/item/AntiVItem.java
+=== resources file count ===
+77
+=== build.gradle ===
+// ForgeGradle 2.3 build script for Forge 1.12.2.
+// Requires JDK 8 and Gradle 4.9. If it does not resolve on your machine, the most reliable way is:
+// download the official 1.12.2 MDK, and copy the "src" folder of this project into it
+// (see README.md).
+buildscript {
+    repositories {
+        jcenter()
+        mavenCentral()
+        maven { url = "https://maven.minecraftforge.net/" }
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+apply plugin: 'net.minecraftforge.gradle.forge'
+
+version = "2.3.6-1.12.2-port1"
+group = "blueduck.compound_v"
+archivesBaseName = "compound_v"
+
+sourceCompatibility = targetCompatibility = '1.8'
+compileJava {
+    sourceCompatibility = targetCompatibility = '1.8'
+}
+
+minecraft {
+    version = "1.12.2-14.23.5.2860"
+    runDir = "run"
+    mappings = "stable_39"
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "mcversion", project.minecraft.version
+
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version, 'mcversion': project.minecraft.version
+    }
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
+sourceSets {
+    main {
+        java {
+            srcDirs = ['java']
+        }
+        resources {
+            srcDirs = ['resources']
+        }
+    }
+}
+=== gradle-wrapper.properties ===
+distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
+distributionUrl=https\://services.gradle.org/distributions/gradle-4.9-bin.zip
