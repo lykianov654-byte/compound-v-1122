@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -21,23 +24,32 @@ jobs:
         shell: bash
         run: |
           set +e
-          ls -la > files.log
-          ls -la gradle gradle/wrapper » files.log 2>&1
+          {
+            echo "=== files in repository root ==="
+            ls -la
+            echo "=== gradle/wrapper ==="
+            ls -la gradle/wrapper
+            echo "=== gradlew first line ==="
+            head -n 1 gradlew | od -c | head -3
+          } > build-result.txt 2>&1
           chmod +x gradlew
           ./gradlew build --no-daemon > build.log 2>&1
           code=$?
-          {
-            echo "### Exit code: $code"
-            echo "#### Files in repository"
-            echo '```'
-            head -n 40 files.log
-            echo '```'
-            echo "#### Last lines of build log"
-            echo '```'
-            tail -n 70 build.log
-            echo '```'
-          } » "$GITHUB_STEP_SUMMARY"
+          echo "=== EXIT CODE: $code ===" » build-result.txt
+          echo "=== LAST 80 LINES OF BUILD LOG ===" » build-result.txt
+          tail -n 80 build.log » build-result.txt
           exit $code
+
+      - name: Save result into repository
+        if: always()
+        shell: bash
+        run: |
+          [ -f build-result.txt ] || echo "Build step did not run" > build-result.txt
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -f build-result.txt
+          git commit -m "build result" || exit 0
+          git push
 
       - name: Upload jar
         if: success()
