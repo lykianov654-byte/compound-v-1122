@@ -1,0 +1,43 @@
+// ForgeGradle 2.3 build script for Forge 1.12.2.
+// Requires JDK 8 and Gradle 4.9. If it does not resolve on your machine, the most reliable way is:
+// download the official 1.12.2 MDK, and copy the "src" folder of this project into it
+// (see README.md).
+buildscript {
+    repositories {
+        jcenter()
+        mavenCentral()
+        maven { url = "https://maven.minecraftforge.net/" }
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+apply plugin: 'net.minecraftforge.gradle.forge'
+
+version = "2.3.6-1.12.2-port1"
+group = "blueduck.compound_v"
+archivesBaseName = "compound_v"
+
+sourceCompatibility = targetCompatibility = '1.8'
+compileJava {
+    sourceCompatibility = targetCompatibility = '1.8'
+}
+
+minecraft {
+    version = "1.12.2-14.23.5.2860"
+    runDir = "run"
+    mappings = "stable_39"
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "mcversion", project.minecraft.version
+
+    from(sourceSets.main.resources.srcDirs) {
+        include 'mcmod.info'
+        expand 'version': project.version, 'mcversion': project.minecraft.version
+    }
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'mcmod.info'
+    }
+}
