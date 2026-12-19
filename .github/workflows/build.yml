@@ -12,17 +12,32 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up Java 8
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '8'
 
-      - name: Make gradlew executable
-        run: chmod +x gradlew
-
       - name: Build
         shell: bash
-        run: ./gradlew build --no-daemon 2>&1 | tee build.log
+        run: |
+          set +e
+          ls -la > files.log
+          ls -la gradle gradle/wrapper » files.log 2>&1
+          chmod +x gradlew
+          ./gradlew build --no-daemon > build.log 2>&1
+          code=$?
+          {
+            echo "### Exit code: $code"
+            echo "#### Files in repository"
+            echo '```'
+            head -n 40 files.log
+            echo '```'
+            echo "#### Last lines of build log"
+            echo '```'
+            tail -n 70 build.log
+            echo '```'
+          } » "$GITHUB_STEP_SUMMARY"
+          exit $code
 
       - name: Upload jar
         if: success()
@@ -31,11 +46,3 @@ jobs:
           name: compound_v-jar
           path: build/libs/*.jar
           if-no-files-found: error
-
-      - name: Upload build log
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: build-log
-          path: build.log
-          if-no-files-found: ignore
