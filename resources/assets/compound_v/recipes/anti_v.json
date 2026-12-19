@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "compound_v:compound_v" },
+    { "item": "minecraft:fermented_spider_eye" },
+    { "item": "minecraft:speckled_melon" }
+  ],
+  "result": {
+    "item": "compound_v:anti_v",
+    "count": 1
+  }
+}

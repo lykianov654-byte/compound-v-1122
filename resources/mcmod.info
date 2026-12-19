@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "compound_v",
+    "name": "Compound V",
+    "description": "Adds Compound V and its mechanics from The Boys. Port of Compound V 2.3.6 (Forge 1.20.1, by Blue Duck) to Forge 1.12.2 - partial port, see README.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Blue Duck (original mod)"],
+    "credits": "1.12.2 port of the original 1.20.1 mod",
+    "dependencies": []
+  }
+]

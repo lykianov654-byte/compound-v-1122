@@ -1,0 +1,7 @@
+{
+  "pools": [
+    { "name": "main", "rolls": 1, "entries": [
+      { "type": "item", "name": "compound_v:v1", "weight": 1 }
+    ] }
+  ]
+}
