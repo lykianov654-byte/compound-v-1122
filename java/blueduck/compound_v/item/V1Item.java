@@ -1,0 +1,123 @@
+package blueduck.compound_v.item;
+
+import blueduck.compound_v.CompoundVMod;
+import blueduck.compound_v.Config;
+import blueduck.compound_v.api.CompoundVUpgrades;
+import blueduck.compound_v.effect.CompoundVEffect;
+import blueduck.compound_v.effect.negative.BadCompoundVEffect;
+import blueduck.compound_v.registry.CompoundVEffectMatrix;
+import blueduck.compound_v.registry.ModPotions;
+import blueduck.compound_v.util.CompoundVEffectGiver;
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.EnumAction;
+import net.minecraft.item.EnumRarity;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.potion.Potion;
+import net.minecraft.potion.PotionEffect;
+import net.minecraft.util.ActionResult;
+import net.minecraft.util.EnumActionResult;
+import net.minecraft.util.EnumHand;
+import net.minecraft.world.World;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Random;
+
+/** V1: grants a strong power at max level, or pushes the powers you already have to their maximum. */
+public class V1Item extends Item {
+    public V1Item(String name) {
+        this.setRegistryName(CompoundVMod.MODID, name);
+        this.setUnlocalizedName(CompoundVMod.MODID + "." + name);
+        this.setMaxStackSize(1);
+        this.setCreativeTab(CreativeTabs.FOOD);
+    }
+
+    @Override
+    public boolean hasEffect(ItemStack stack) {
+        return true;
+    }
+
+    @Override
+    public int getMaxItemUseDuration(ItemStack stack) {
+        return 40;
+    }
+
+    @Override
+    public EnumAction getItemUseAction(ItemStack stack) {
+        return EnumAction.DRINK;
+    }
+
+    @Override
+    public EnumRarity getRarity(ItemStack stack) {
+        return EnumRarity.EPIC;
+    }
+
+    @Override
+    public ActionResult<ItemStack> onItemRightClick(World world, EntityPlayer player, EnumHand hand) {
+        player.setActiveHand(hand);
+        return new ActionResult<ItemStack>(EnumActionResult.SUCCESS, player.getHeldItem(hand));
+    }
+
+    @Override
+    public ItemStack onItemUseFinish(ItemStack stack, World world, EntityLivingBase entity) {
+        if (!world.isRemote) {
+            if (this.hasCompVAlready(entity)) {
+                this.upgradeToMaxLevel(entity);
+            } else if (!CompoundVEffectMatrix.V1_EFFECT_MATRIX.isEmpty()) {
+                List<CompoundVEffectGiver> pool = CompoundVEffectMatrix.V1_EFFECT_MATRIX;
+                Random rand = world.rand;
+                pool.get(rand.nextInt(pool.size())).applyMaxLevel(entity);
+            }
+        }
+        if (!(entity instanceof EntityPlayer) || !((EntityPlayer) entity).capabilities.isCreativeMode) {
+            stack.shrink(1);
+        }
+        return stack;
+    }
+
+    private boolean hasCompVAlready(EntityLivingBase entity) {
+        return CompoundVEffect.hasAnyPower(entity);
+    }
+
+    private void upgradeToMaxLevel(EntityLivingBase entity) {
+        java.util.Map<Potion, Potion> upgrades = new java.util.HashMap<Potion, Potion>(CompoundVUpgrades.getRegisteredPaths());
+        List<PotionEffect> toUpgrade = new ArrayList<PotionEffect>();
+        List<PotionEffect> toPromote = new ArrayList<PotionEffect>();
+
+        for (PotionEffect inst : entity.getActivePotionEffects()) {
+            if (inst.getPotion() instanceof CompoundVEffect && !(inst.getPotion() instanceof BadCompoundVEffect)) {
+                if (upgrades.containsKey(inst.getPotion())) {
+                    toPromote.add(inst);
+                } else {
+                    toUpgrade.add(inst);
+                }
+            }
+        }
+
+        for (PotionEffect old : toPromote) {
+            Potion from = old.getPotion();
+            Potion to = upgrades.get(from);
+            entity.removePotionEffect(from);
+            if (!entity.isPotionActive(to)) {
+                int max = Math.max(0, CompoundVEffectMatrix.getMaxLevel(to));
+                entity.addPotionEffect(new PotionEffect(to, ModPotions.PERMANENT_DURATION, max, false, false));
+            }
+        }
+
+        for (PotionEffect old : toUpgrade) {
+            int maxLevel = CompoundVEffectMatrix.getMaxLevel(old.getPotion());
+            if (maxLevel < 0) {
+                maxLevel = old.getAmplifier();
+            }
+            int target = maxLevel;
+            if (Config.v1LevelUpMaxed && maxLevel >= 1 && old.getAmplifier() >= maxLevel) {
+                target = maxLevel + 1;
+            }
+            entity.removePotionEffect(old.getPotion());
+            entity.addPotionEffect(new PotionEffect(old.getPotion(), ModPotions.PERMANENT_DURATION, target, false, false));
+        }
+    }
+}
