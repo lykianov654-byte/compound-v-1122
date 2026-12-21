@@ -38,6 +38,35 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 import net.minecraftforge.fml.common.gameevent.TickEvent;
 
+import blueduck.compound_v.effect.AimlockEffect;
+import blueduck.compound_v.effect.HealingEffect;
+import blueduck.compound_v.effect.LuckEffect;
+import blueduck.compound_v.effect.NullifyEffect;
+import blueduck.compound_v.effect.PowerAbsorptionEffect;
+import blueduck.compound_v.effect.PyrokinesisEffect;
+import blueduck.compound_v.effect.negative.BadCompoundVEffect;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.nbt.NBTTagCompound;
+import net.minecraft.nbt.NBTTagList;
+import net.minecraft.entity.projectile.EntityArrow;
+import net.minecraft.entity.projectile.EntityFireball;
+import net.minecraft.util.math.RayTraceResult;
+import net.minecraft.util.math.Vec3d;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.EntityJoinWorldEvent;
+import net.minecraftforge.event.entity.EntityMobGriefingEvent;
+import net.minecraftforge.event.entity.ProjectileImpactEvent;
+import net.minecraftforge.event.entity.living.LivingAttackEvent;
+import net.minecraftforge.event.entity.living.LivingDeathEvent;
+import net.minecraftforge.event.entity.living.PotionEvent;
+import net.minecraftforge.event.world.BlockEvent;
+import net.minecraftforge.fml.common.eventhandler.Event;
+import net.minecraftforge.fml.common.gameevent.PlayerEvent;
+import net.minecraft.world.World;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
 import java.util.ArrayList;
 import java.util.Set;
 import java.util.UUID;
@@ -90,9 +119,13 @@ public class ForgeEvents {
             event.setAmount(0.0F);
             return;
         }
-        if (isFall && has(victim, ModPotions.CREATIVE_FLIGHT)) {
-            event.setAmount(0.0F);
-            return;
+        if (isFall && !CompoundVEffect.arePowersSuppressed(victim)) {
+            for (PotionEffect inst : new ArrayList<PotionEffect>(victim.getActivePotionEffects())) {
+                if (inst.getPotion() instanceof CompoundVEffect && ((CompoundVEffect) inst.getPotion()).preventsFallDamage()) {
+                    event.setAmount(0.0F);
+                    return;
+                }
+            }
         }
         if (has(victim, ModPotions.PROJECTILE_IMMUNITY)
                 && (src.isProjectile() || src.getImmediateSource() instanceof IProjectile)) {
@@ -165,6 +198,19 @@ public class ForgeEvents {
                             new TextComponentString(String.format("\u00a7c%.1fx damage", multiplier)), true);
                 }
             }
+        }
+
+        // Power Absorption soaks up damage (a fall is absorbed completely)
+        if (victim instanceof EntityPlayerMP && victim.isPotionActive(ModPotions.POWER_ABSORPTION) && event.getAmount() > 0.0F) {
+            PowerAbsorptionEffect.addCharge(victim.getUniqueID(), event.getAmount());
+            if (isFall) {
+                event.setAmount(0.0F);
+            }
+        }
+
+        // Healing waits a bit after damage before it lets you heal yourself
+        if (victim instanceof EntityPlayerMP && victim.isPotionActive(ModPotions.HEALING) && event.getAmount() > 0.0F) {
+            HealingEffect.onPlayerDamaged(victim.getUniqueID(), victim.world.getTotalWorldTime());
         }
 
         // Enhanced regeneration pauses after taking damage
@@ -263,6 +309,10 @@ public class ForgeEvents {
     @SubscribeEvent
     public static void onHeal(LivingHealEvent event) {
         EntityLivingBase entity = event.getEntityLiving();
+        if (Config.nullifyDisablesCasterHealing && entity instanceof EntityPlayer && NullifyEffect.isActive(entity.getUniqueID())) {
+            event.setCanceled(true);
+            return;
+        }
         if (LifestealEffect.suppressesNaturalRegen(entity) && !lifestealHealing.contains(entity.getUniqueID())) {
             if (Config.lifestealBlocksAllHealing) {
                 event.setCanceled(true);
@@ -362,5 +412,274 @@ public class ForgeEvents {
                 new LootEntryEmpty(300, 0, none, name + "_empty")
         };
         event.getTable().addPool(new LootPool(entries, none, new RandomValueRange(1.0F), new RandomValueRange(0.0F), name));
+    }
+
+    // ================================================================== stage 3 additions
+
+    public static final String CHARGED_PROJECTILE_TAG = "compound_v_charged_power";
+    private static final Set<UUID> chargedProjectiles = ConcurrentHashMap.newKeySet();
+    private static final Map<UUID, NBTTagList> savedPowers = new ConcurrentHashMap<UUID, NBTTagList>();
+    private static final Set<UUID> hadVirusOnDeath = ConcurrentHashMap.newKeySet();
+
+    // ---- fire immunity / fireball griefing (Pyrokinesis) ----
+
+    @SubscribeEvent
+    public static void onAttack(LivingAttackEvent event) {
+        EntityLivingBase victim = event.getEntityLiving();
+        if (event.getSource().isFireDamage() && PyrokinesisEffect.hasFireImmunity(victim)) {
+            event.setCanceled(true);
+            victim.extinguish();
+        }
+    }
+
+    @SubscribeEvent
+    public static void onMobGriefing(EntityMobGriefingEvent event) {
+        Entity e = event.getEntity();
+        if (!Config.pyroFireballBreaksBlocks && e instanceof EntityLivingBase
+                && PyrokinesisEffect.hasFireImmunity((EntityLivingBase) e)) {
+            event.setResult(Event.Result.DENY);
+        }
+    }
+
+    // ---- projectiles: reflect (Projectile Immunity), homing stop (Aimlock), charged explosion (Atom Charging) ----
+
+    @SubscribeEvent
+    public static void onProjectileImpact(ProjectileImpactEvent event) {
+        Entity projectile = event.getEntity();
+        if (projectile.world.isRemote) {
+            return;
+        }
+        RayTraceResult hit = event.getRayTraceResult();
+        if (hit != null && hit.typeOfHit == RayTraceResult.Type.BLOCK) {
+            AimlockEffect.stopHoming(projectile.getUniqueID());
+        }
+        if (hit != null && hit.typeOfHit == RayTraceResult.Type.ENTITY && hit.entityHit instanceof EntityLivingBase) {
+            EntityLivingBase hitEntity = (EntityLivingBase) hit.entityHit;
+            if (has(hitEntity, ModPotions.PROJECTILE_IMMUNITY)) {
+                event.setCanceled(true);
+                Vec3d motion = new Vec3d(projectile.motionX, projectile.motionY, projectile.motionZ);
+                double speed = motion.lengthVector();
+                if (speed < 0.01D) {
+                    speed = 1.0D;
+                }
+                Vec3d reflectDir;
+                Entity owner = PowerUtil.getProjectileOwner(projectile);
+                if (owner != null && owner.isEntityAlive()) {
+                    reflectDir = new Vec3d(owner.posX, owner.posY + owner.getEyeHeight(), owner.posZ)
+                            .subtract(new Vec3d(projectile.posX, projectile.posY, projectile.posZ)).normalize();
+                } else {
+                    reflectDir = motion.normalize().scale(-1.0D);
+                }
+                projectile.motionX = reflectDir.x * speed;
+                projectile.motionY = reflectDir.y * speed;
+                projectile.motionZ = reflectDir.z * speed;
+                if (projectile instanceof EntityFireball) {
+                    EntityFireball fireball = (EntityFireball) projectile;
+                    fireball.accelerationX = reflectDir.x * 0.1D;
+                    fireball.accelerationY = reflectDir.y * 0.1D;
+                    fireball.accelerationZ = reflectDir.z * 0.1D;
+                    fireball.shootingEntity = hitEntity;
+                }
+                projectile.velocityChanged = true;
+                AimlockEffect.stopHoming(projectile.getUniqueID());
+                if (projectile instanceof EntityArrow) {
+                    projectile.setNoGravity(false);
+                }
+                PowerUtil.particles(projectile.world, EnumParticleTypes.EXPLOSION_NORMAL, projectile.posX, projectile.posY, projectile.posZ, 8, 0.2D, 0.2D, 0.2D, 0.1D);
+                PowerUtil.particles(projectile.world, EnumParticleTypes.CRIT_MAGIC, projectile.posX, projectile.posY, projectile.posZ, 5, 0.15D, 0.15D, 0.15D, 0.05D);
+                PowerUtil.sound(projectile.world, projectile, SoundEvents.ENTITY_ITEM_BREAK, 0.8F, 1.5F);
+                return;
+            }
+        }
+        NBTTagCompound data = projectile.getEntityData();
+        if (data.hasKey(CHARGED_PROJECTILE_TAG)) {
+            float power = data.getFloat(CHARGED_PROJECTILE_TAG);
+            data.removeTag(CHARGED_PROJECTILE_TAG);
+            chargedProjectiles.remove(projectile.getUniqueID());
+            Entity owner = PowerUtil.getProjectileOwner(projectile);
+            boolean griefing = projectile.world.getGameRules().getBoolean("mobGriefing");
+            projectile.world.newExplosion(owner, projectile.posX, projectile.posY, projectile.posZ, power, false, griefing);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onEntityJoin(EntityJoinWorldEvent event) {
+        Entity e = event.getEntity();
+        if (event.getWorld().isRemote || !PowerUtil.isProjectile(e)) {
+            return;
+        }
+        Entity owner = PowerUtil.getProjectileOwner(e);
+        if (owner instanceof EntityLivingBase && has((EntityLivingBase) owner, ModPotions.CHARGING)) {
+            PotionEffect charging = ((EntityLivingBase) owner).getActivePotionEffect(ModPotions.CHARGING);
+            if (charging != null) {
+                e.getEntityData().setFloat(CHARGED_PROJECTILE_TAG, (charging.getAmplifier() + 1) * 1.5F);
+                chargedProjectiles.add(e.getUniqueID());
+            }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onWorldTick(TickEvent.WorldTickEvent event) {
+        if (event.phase != TickEvent.Phase.END || event.world.isRemote || !(event.world instanceof WorldServer)) {
+            return;
+        }
+        WorldServer world = (WorldServer) event.world;
+        AimlockEffect.tickHomingProjectiles(world);
+        if (!chargedProjectiles.isEmpty() && world.getTotalWorldTime() % 2L == 0L) {
+            for (UUID id : new ArrayList<UUID>(chargedProjectiles)) {
+                Entity p = world.getEntityFromUuid(id);
+                if (p == null) {
+                    continue;
+                }
+                if (!p.isEntityAlive()) {
+                    chargedProjectiles.remove(id);
+                    continue;
+                }
+                PowerUtil.particles(world, EnumParticleTypes.CRIT_MAGIC, p.posX, p.posY, p.posZ, 2, 0.05D, 0.05D, 0.05D, 0.01D);
+            }
+        }
+    }
+
+    // ---- death, respawn, login ----
+
+    @SubscribeEvent
+    public static void onDeath(LivingDeathEvent event) {
+        EntityLivingBase dead = event.getEntityLiving();
+        if (dead.world.isRemote) {
+            return;
+        }
+        if (dead.isPotionActive(ModPotions.CHARGING)) {
+            PotionEffect charging = dead.getActivePotionEffect(ModPotions.CHARGING);
+            float power = (charging == null ? 1 : charging.getAmplifier() + 1) * 1.5F;
+            dead.world.newExplosion(dead, dead.posX, dead.posY, dead.posZ, power, false,
+                    dead.world.getGameRules().getBoolean("mobGriefing"));
+        }
+        if (!(dead instanceof EntityPlayerMP)) {
+            return;
+        }
+        EntityPlayerMP player = (EntityPlayerMP) dead;
+        if (!Config.persistPowersOnDeath) {
+            ExclusivePowers.releaseAll(player);
+            return;
+        }
+        NBTTagList saved = new NBTTagList();
+        for (PotionEffect inst : player.getActivePotionEffects()) {
+            if (inst.getPotion() instanceof CompoundVEffect
+                    && (!(inst.getPotion() instanceof BadCompoundVEffect) || Config.persistFailureEffectsOnDeath)) {
+                saved.appendTag(inst.writeCustomPotionEffectToNBT(new NBTTagCompound()));
+            }
+        }
+        if (saved.tagCount() > 0) {
+            savedPowers.put(player.getUniqueID(), saved);
+        }
+        if (CompoundVEffect.hasVirus(player)) {
+            hadVirusOnDeath.add(player.getUniqueID());
+        }
+    }
+
+    @SubscribeEvent
+    public static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
+        if (!(event.player instanceof EntityPlayerMP) || event.player.world.isRemote) {
+            return;
+        }
+        EntityPlayerMP player = (EntityPlayerMP) event.player;
+        UUID uuid = player.getUniqueID();
+        NBTTagList saved = savedPowers.remove(uuid);
+        boolean virus = hadVirusOnDeath.remove(uuid);
+        if (saved == null) {
+            return;
+        }
+        List<NBTTagCompound> entries = new ArrayList<NBTTagCompound>();
+        for (int i = 0; i < saved.tagCount(); i++) {
+            entries.add(saved.getCompoundTagAt(i));
+        }
+        if (virus && Config.virusRemovesPowerOnDeath) {
+            List<NBTTagCompound> real = new ArrayList<NBTTagCompound>();
+            for (NBTTagCompound tag : entries) {
+                PotionEffect effect = PotionEffect.readCustomPotionEffectFromNBT(tag);
+                if (effect != null && !(effect.getPotion() instanceof BadCompoundVEffect)) {
+                    real.add(tag);
+                }
+            }
+            if (!real.isEmpty()) {
+                entries.remove(real.get(player.getRNG().nextInt(real.size())));
+            }
+        }
+        for (NBTTagCompound tag : entries) {
+            PotionEffect effect = PotionEffect.readCustomPotionEffectFromNBT(tag);
+            if (effect != null) {
+                player.addPotionEffect(effect);
+            }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onClone(net.minecraftforge.event.entity.player.PlayerEvent.Clone event) {
+        if (event.isWasDeath()) {
+            NBTTagCompound old = event.getOriginal().getEntityData();
+            if (old.hasKey("compound_v_chestblast_color")) {
+                event.getEntityPlayer().getEntityData().setInteger("compound_v_chestblast_color", old.getInteger("compound_v_chestblast_color"));
+            }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
+        if (event.player instanceof EntityPlayerMP) {
+            ExclusivePowers.reconcile((EntityPlayerMP) event.player);
+        }
+    }
+
+    // ---- exclusive power bookkeeping: claim when a power is added, release when it goes away ----
+
+    @SubscribeEvent
+    public static void onPotionAdded(PotionEvent.PotionAddedEvent event) {
+        if (event.getEntityLiving() instanceof EntityPlayerMP && event.getPotionEffect().getPotion() instanceof CompoundVEffect) {
+            ExclusivePowers.claim((EntityPlayerMP) event.getEntityLiving(), event.getPotionEffect().getPotion());
+        }
+    }
+
+    @SubscribeEvent
+    public static void onPotionExpired(PotionEvent.PotionExpiryEvent event) {
+        if (event.getEntityLiving() instanceof EntityPlayerMP && event.getPotionEffect() != null
+                && event.getPotionEffect().getPotion() instanceof CompoundVEffect) {
+            ExclusivePowers.release((EntityPlayerMP) event.getEntityLiving(), event.getPotionEffect().getPotion());
+        }
+    }
+
+    @SubscribeEvent
+    public static void onPotionRemoved(PotionEvent.PotionRemoveEvent event) {
+        if (event.getEntityLiving() instanceof EntityPlayerMP && event.getPotion() instanceof CompoundVEffect) {
+            ExclusivePowers.release((EntityPlayerMP) event.getEntityLiving(), event.getPotion());
+        }
+    }
+
+    // ---- Luck: extra drops while mining ----
+
+    @SubscribeEvent
+    public static void onHarvestDrops(BlockEvent.HarvestDropsEvent event) {
+        EntityPlayer player = event.getHarvester();
+        if (!Config.luckDropBonus || player == null || event.getWorld().isRemote || event.isSilkTouching()
+                || event.getFortuneLevel() > 0 || CompoundVEffect.arePowersSuppressed(player)) {
+            return;
+        }
+        int luck = LuckEffect.getLuckLevel(player);
+        if (luck <= 0) {
+            return;
+        }
+        Item blockItem = Item.getItemFromBlock(event.getState().getBlock());
+        List<ItemStack> bonus = new ArrayList<ItemStack>();
+        for (ItemStack stack : event.getDrops()) {
+            if (stack.isEmpty() || stack.getItem() == blockItem) {
+                continue;
+            }
+            int bonusCount = player.getRNG().nextInt(luck + 1);
+            if (bonusCount > 0) {
+                ItemStack extra = stack.copy();
+                extra.setCount(bonusCount);
+                bonus.add(extra);
+            }
+        }
+        event.getDrops().addAll(bonus);
     }
 }

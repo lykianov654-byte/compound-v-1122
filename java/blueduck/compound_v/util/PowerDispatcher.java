@@ -1,7 +1,10 @@
 package blueduck.compound_v.util;
 
 import blueduck.compound_v.effect.CompoundVEffect;
+import blueduck.compound_v.effect.MimicEffect;
+import blueduck.compound_v.effect.PetrifyingGazeEffect;
 import blueduck.compound_v.network.PowerKeyMessage;
+import blueduck.compound_v.registry.ModPotions;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.potion.PotionEffect;
 
@@ -18,14 +21,23 @@ public class PowerDispatcher {
             }
             return;
         }
-        if (CompoundVEffect.arePowersSuppressed(player)) {
+        if (PetrifyingGazeEffect.isPetrified(player)) {
             return;
         }
+        // while a power is borrowed with Mimic, the key uses the borrowed power instead of copying again
+        boolean borrowing = player.isPotionActive(ModPotions.MIMIC) && MimicEffect.getCopiedEffect(player) != null;
         for (PotionEffect inst : new ArrayList<PotionEffect>(player.getActivePotionEffects())) {
             if (!(inst.getPotion() instanceof CompoundVEffect)) {
                 continue;
             }
             CompoundVEffect power = (CompoundVEffect) inst.getPotion();
+            if (CompoundVEffect.arePowersSuppressed(player, power)) {
+                continue;
+            }
+            if (borrowing && power instanceof MimicEffect
+                    && (action == PowerKeyMessage.PUSH || action == PowerKeyMessage.HELD)) {
+                continue;
+            }
             int amplifier = inst.getAmplifier();
             if (action == PowerKeyMessage.PUSH) {
                 power.activate(player, amplifier);

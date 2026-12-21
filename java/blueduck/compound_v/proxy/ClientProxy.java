@@ -10,5 +10,6 @@ public class ClientProxy extends CommonProxy {
     @Override
     public void preInit() {
         ClientRegistry.registerKeyBinding(KeyBindings.POWER_KEY);
+        ClientRegistry.registerKeyBinding(KeyBindings.HUD_KEY);
     }
 }

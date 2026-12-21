@@ -17,6 +17,11 @@ public class CreativeFlightEffect extends CompoundVEffect {
     }
 
     @Override
+    public boolean preventsFallDamage() {
+        return true;
+    }
+
+    @Override
     public void tick(EntityLivingBase entity, int amplifier) {
         if (arePowersSuppressed(entity) || !(entity instanceof EntityPlayerMP)) {
             return;

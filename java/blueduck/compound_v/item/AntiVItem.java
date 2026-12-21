@@ -2,9 +2,11 @@ package blueduck.compound_v.item;
 
 import blueduck.compound_v.CompoundVMod;
 import blueduck.compound_v.effect.CompoundVEffect;
+import blueduck.compound_v.util.ExclusivePowers;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.item.EnumAction;
 import net.minecraft.item.EnumRarity;
@@ -57,6 +59,9 @@ public class AntiVItem extends Item {
     public ItemStack onItemUseFinish(ItemStack stack, World world, EntityLivingBase entity) {
         if (!world.isRemote) {
             stripCompoundVEffects(entity);
+            if (entity instanceof EntityPlayerMP) {
+                ExclusivePowers.releaseAll((EntityPlayerMP) entity);
+            }
             if (world instanceof WorldServer) {
                 WorldServer ws = (WorldServer) world;
                 ws.spawnParticle(EnumParticleTypes.SPELL_WITCH, entity.posX, entity.posY + entity.height * 0.5D, entity.posZ,

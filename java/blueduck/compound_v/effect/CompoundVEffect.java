@@ -1,19 +1,14 @@
 package blueduck.compound_v.effect;
 
-import blueduck.compound_v.CompoundVMod;
 import blueduck.compound_v.Config;
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.Gui;
-import net.minecraft.client.renderer.GlStateManager;
+import blueduck.compound_v.registry.ModPotions;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemStack;
 import net.minecraft.potion.Potion;
 import net.minecraft.potion.PotionEffect;
 import net.minecraft.util.DamageSource;
-import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.fml.relauncher.Side;
-import net.minecraftforge.fml.relauncher.SideOnly;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -22,7 +17,7 @@ import java.util.List;
  * Base class of every Compound V power. In 1.12.2 a power is a {@link Potion}; permanent powers are
  * potion effects with a huge duration (see ModPotions.PERMANENT_DURATION).
  */
-public class CompoundVEffect extends Potion {
+public class CompoundVEffect extends IconPotion {
     private static final ThreadLocal<Boolean> POWER_DAMAGE = new ThreadLocal<Boolean>() {
         @Override
         protected Boolean initialValue() {
@@ -30,19 +25,12 @@ public class CompoundVEffect extends Potion {
         }
     };
 
-    private final ResourceLocation icon;
-    public final String effectName;
-
     public CompoundVEffect(String name) {
         this(name, false);
     }
 
     protected CompoundVEffect(String name, boolean bad) {
-        super(bad, 1333402);
-        this.effectName = name;
-        this.setRegistryName(CompoundVMod.MODID, name);
-        this.setPotionName("effect." + CompoundVMod.MODID + "." + name);
-        this.icon = new ResourceLocation(CompoundVMod.MODID, "textures/mob_effect/" + name + ".png");
+        super(name, bad, 1333402);
     }
 
     // ------------------------------------------------------------------ tick
@@ -114,6 +102,11 @@ public class CompoundVEffect extends Potion {
     }
 
     public boolean usesScroll(EntityPlayerMP player) {
+        return this.usesScrollWheel();
+    }
+
+    /** Client-safe: does this power want the mouse wheel while the power key is held? */
+    public boolean usesScrollWheel() {
         return false;
     }
 
@@ -124,19 +117,60 @@ public class CompoundVEffect extends Potion {
         return false;
     }
 
-    // ------------------------------------------------------------------ suppression hooks
-    // Virus / Nullify are not ported yet, so nothing suppresses powers. Kept as the single place to add it.
-
-    public static boolean arePowersSuppressed(EntityLivingBase entity) {
+    /** Powers that cancel fall damage (flight, leap ...). */
+    public boolean preventsFallDamage() {
         return false;
     }
 
-    public static boolean areStatsSuppressed(EntityLivingBase entity) {
+    // ------------------------------------------------------------------ suppression
+
+    public static boolean arePowersSuppressed(EntityLivingBase entity) {
+        return arePowersSuppressed(entity, null);
+    }
+
+    /** Powers are off while the entity has the virus, is inside a nullification field, or is badly irradiated. */
+    public static boolean arePowersSuppressed(EntityLivingBase entity, Potion power) {
+        if (hasVirus(entity)) {
+            return true;
+        }
+        if (entity.isPotionActive(ModPotions.NULLIFIED) && !isKeptUnderNullify(power)) {
+            return true;
+        }
+        if (Config.irradiationWeakensSupes && !isIrradiationImmune(power)) {
+            PotionEffect irradiated = entity.getActivePotionEffect(ModPotions.IRRADIATED);
+            if (irradiated != null && irradiated.getAmplifier() >= Config.irradiationWeakenMinLevel) {
+                return true;
+            }
+        }
         return false;
+    }
+
+    /** Only the virus also switches off the passive stats (damage reduction, strength, knockback). */
+    public static boolean areStatsSuppressed(EntityLivingBase entity) {
+        return hasVirus(entity);
+    }
+
+    public static boolean hasVirus(EntityLivingBase entity) {
+        boolean player = entity instanceof EntityPlayer;
+        if (player && !Config.virusDisablesPlayerPowers) {
+            return false;
+        }
+        if (!player && !Config.virusDisablesMobPowers) {
+            return false;
+        }
+        return entity.isPotionActive(ModPotions.VIRUS);
+    }
+
+    public static boolean isKeptUnderNullify(Potion power) {
+        return power != null && Config.nullifyKeepsCombatBuffs && Config.isNullifyKept(power);
+    }
+
+    public static boolean isIrradiationImmune(Potion power) {
+        return power != null && Config.isIrradiationImmune(power);
     }
 
     public boolean isSuppressedFor(EntityLivingBase entity) {
-        return arePowersSuppressed(entity);
+        return arePowersSuppressed(entity, this);
     }
 
     // ------------------------------------------------------------------ "power damage" marker
@@ -172,33 +206,6 @@ public class CompoundVEffect extends Potion {
             }
         }
         return false;
-    }
-
-    // ------------------------------------------------------------------ icon (custom 18x18 texture)
-
-    @Override
-    @SideOnly(Side.CLIENT)
-    public boolean hasStatusIcon() {
-        return false;
-    }
-
-    @Override
-    @SideOnly(Side.CLIENT)
-    public void renderInventoryEffect(int x, int y, PotionEffect effect, Minecraft mc) {
-        this.drawIcon(mc, x + 6, y + 7, 1.0F);
-    }
-
-    @Override
-    @SideOnly(Side.CLIENT)
-    public void renderHUDEffect(int x, int y, PotionEffect effect, Minecraft mc, float alpha) {
-        this.drawIcon(mc, x + 3, y + 3, alpha);
-    }
-
-    @SideOnly(Side.CLIENT)
-    private void drawIcon(Minecraft mc, int x, int y, float alpha) {
-        mc.getTextureManager().bindTexture(this.icon);
-        GlStateManager.color(1.0F, 1.0F, 1.0F, alpha);
-        Gui.drawModalRectWithCustomSizedTexture(x, y, 0.0F, 0.0F, 18, 18, 18.0F, 18.0F);
     }
 
     // ------------------------------------------------------------------ enums

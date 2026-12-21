@@ -4,13 +4,16 @@ import blueduck.compound_v.CompoundVMod;
 import blueduck.compound_v.Config;
 import blueduck.compound_v.effect.CompoundVEffect;
 import blueduck.compound_v.effect.LevelTierEffect;
+import blueduck.compound_v.effect.MimicEffect;
 import blueduck.compound_v.effect.GenericEffect;
 import blueduck.compound_v.registry.CompoundVEffectMatrix;
 import blueduck.compound_v.registry.ModPotions;
 import blueduck.compound_v.util.CompoundVEffectGiver;
+import blueduck.compound_v.util.ExclusivePowers;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.EnumAction;
 import net.minecraft.item.EnumRarity;
 import net.minecraft.item.Item;
@@ -97,9 +100,14 @@ public class CompoundVItem extends Item {
         }
     }
 
+    /** A power borrowed with Mimic is not "really" owned: it must not be levelled up or made permanent. */
+    private boolean isMimickedCopy(EntityLivingBase entity, PotionEffect inst) {
+        return !(inst.getPotion() instanceof MimicEffect) && entity.isPotionActive(ModPotions.MIMIC);
+    }
+
     private boolean hasTempCompV(EntityLivingBase entity) {
         for (PotionEffect inst : entity.getActivePotionEffects()) {
-            if (inst.getPotion() instanceof CompoundVEffect && !ModPotions.isPermanent(inst)) {
+            if (inst.getPotion() instanceof CompoundVEffect && !ModPotions.isPermanent(inst) && !this.isMimickedCopy(entity, inst)) {
                 return true;
             }
         }
@@ -108,7 +116,7 @@ public class CompoundVItem extends Item {
 
     private boolean hasPermanentCompV(EntityLivingBase entity) {
         for (PotionEffect inst : entity.getActivePotionEffects()) {
-            if (inst.getPotion() instanceof CompoundVEffect && ModPotions.isPermanent(inst)) {
+            if (inst.getPotion() instanceof CompoundVEffect && ModPotions.isPermanent(inst) && !this.isMimickedCopy(entity, inst)) {
                 return true;
             }
         }
@@ -122,7 +130,8 @@ public class CompoundVItem extends Item {
     private List<PotionEffect> collect(EntityLivingBase entity, boolean wantPermanent) {
         List<PotionEffect> list = new ArrayList<PotionEffect>();
         for (PotionEffect inst : entity.getActivePotionEffects()) {
-            if (inst.getPotion() instanceof CompoundVEffect && ModPotions.isPermanent(inst) == wantPermanent) {
+            if (inst.getPotion() instanceof CompoundVEffect && ModPotions.isPermanent(inst) == wantPermanent
+                    && !this.isMimickedCopy(entity, inst)) {
                 list.add(inst);
             }
         }
@@ -165,6 +174,20 @@ public class CompoundVItem extends Item {
         if (pool.isEmpty()) {
             return;
         }
+        if (ExclusivePowers.enabled() && entity instanceof EntityPlayerMP) {
+            EntityPlayerMP sp = (EntityPlayerMP) entity;
+            List<CompoundVEffectGiver> filtered = new ArrayList<CompoundVEffectGiver>();
+            for (CompoundVEffectGiver g : pool) {
+                if (ExclusivePowers.isAvailable(sp.getServer(), g.potion, sp.getUniqueID())) {
+                    filtered.add(g);
+                }
+            }
+            if (filtered.isEmpty()) {
+                this.applyExclusiveFallback(sp, rand, permanent);
+                return;
+            }
+            pool = filtered;
+        }
         Set<Potion> rolled = new HashSet<Potion>();
         List<CompoundVEffectGiver> toApply = new ArrayList<CompoundVEffectGiver>();
         boolean hasActive = false;
@@ -188,10 +211,34 @@ public class CompoundVItem extends Item {
             if (isActive) {
                 hasActive = true;
             }
+            if (giver.potion == ModPotions.MIMIC) {
+                // Mimic is always the only power it comes with
+                toApply.clear();
+                toApply.add(giver);
+                break;
+            }
         }
 
         for (CompoundVEffectGiver giver : toApply) {
             giver.apply(entity, permanent);
+        }
+    }
+
+    private void applyExclusiveFallback(EntityPlayerMP player, Random rand, boolean permanent) {
+        if ("FAILURE".equalsIgnoreCase(Config.exclusiveFallbackMode)) {
+            if (!CompoundVEffectMatrix.FAILURE_MATRIX.isEmpty()) {
+                CompoundVEffectMatrix.FAILURE_MATRIX.get(rand.nextInt(CompoundVEffectMatrix.FAILURE_MATRIX.size())).apply(player, permanent);
+            }
+            return;
+        }
+        Potion fallback = Config.getFallbackPower();
+        if (fallback != null) {
+            for (CompoundVEffectGiver g : CompoundVEffectMatrix.EFFECT_MATRIX) {
+                if (g.potion == fallback) {
+                    g.apply(player, permanent);
+                    return;
+                }
+            }
         }
     }
 }

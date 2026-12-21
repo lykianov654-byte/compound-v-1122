@@ -4,6 +4,9 @@ import blueduck.compound_v.CompoundVMod;
 import blueduck.compound_v.Config;
 import blueduck.compound_v.api.CompoundVUpgrades;
 import blueduck.compound_v.effect.CompoundVEffect;
+import blueduck.compound_v.effect.MimicEffect;
+import blueduck.compound_v.effect.PowerAbsorptionEffect;
+import blueduck.compound_v.util.ExclusivePowers;
 import blueduck.compound_v.effect.negative.BadCompoundVEffect;
 import blueduck.compound_v.registry.CompoundVEffectMatrix;
 import blueduck.compound_v.registry.ModPotions;
@@ -11,6 +14,7 @@ import blueduck.compound_v.util.CompoundVEffectGiver;
 import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.EnumAction;
 import net.minecraft.item.EnumRarity;
 import net.minecraft.item.Item;
@@ -68,8 +72,20 @@ public class V1Item extends Item {
                 this.upgradeToMaxLevel(entity);
             } else if (!CompoundVEffectMatrix.V1_EFFECT_MATRIX.isEmpty()) {
                 List<CompoundVEffectGiver> pool = CompoundVEffectMatrix.V1_EFFECT_MATRIX;
-                Random rand = world.rand;
-                pool.get(rand.nextInt(pool.size())).applyMaxLevel(entity);
+                if (ExclusivePowers.enabled() && entity instanceof EntityPlayerMP) {
+                    EntityPlayerMP sp = (EntityPlayerMP) entity;
+                    List<CompoundVEffectGiver> filtered = new ArrayList<CompoundVEffectGiver>();
+                    for (CompoundVEffectGiver g : pool) {
+                        if (ExclusivePowers.isAvailable(sp.getServer(), g.potion, sp.getUniqueID())) {
+                            filtered.add(g);
+                        }
+                    }
+                    pool = filtered;
+                }
+                if (!pool.isEmpty()) {
+                    Random rand = world.rand;
+                    pool.get(rand.nextInt(pool.size())).applyMaxLevel(entity);
+                }
             }
         }
         if (!(entity instanceof EntityPlayer) || !((EntityPlayer) entity).capabilities.isCreativeMode) {
@@ -86,9 +102,11 @@ public class V1Item extends Item {
         java.util.Map<Potion, Potion> upgrades = new java.util.HashMap<Potion, Potion>(CompoundVUpgrades.getRegisteredPaths());
         List<PotionEffect> toUpgrade = new ArrayList<PotionEffect>();
         List<PotionEffect> toPromote = new ArrayList<PotionEffect>();
+        boolean hasMimic = entity.isPotionActive(ModPotions.MIMIC);
 
         for (PotionEffect inst : entity.getActivePotionEffects()) {
-            if (inst.getPotion() instanceof CompoundVEffect && !(inst.getPotion() instanceof BadCompoundVEffect)) {
+            if (inst.getPotion() instanceof CompoundVEffect && !(inst.getPotion() instanceof BadCompoundVEffect)
+                    && (!hasMimic || inst.getPotion() instanceof MimicEffect)) {
                 if (upgrades.containsKey(inst.getPotion())) {
                     toPromote.add(inst);
                 } else {
@@ -100,6 +118,13 @@ public class V1Item extends Item {
         for (PotionEffect old : toPromote) {
             Potion from = old.getPotion();
             Potion to = upgrades.get(from);
+            if (Config.powerCapBlocksUpgrades && ExclusivePowers.enabled() && entity instanceof EntityPlayerMP
+                    && !ExclusivePowers.isAvailable(((EntityPlayerMP) entity).getServer(), to, entity.getUniqueID())) {
+                continue;
+            }
+            if (from == ModPotions.POWER_ABSORPTION) {
+                PowerAbsorptionEffect.clearCharge(entity.getUniqueID());
+            }
             entity.removePotionEffect(from);
             if (!entity.isPotionActive(to)) {
                 int max = Math.max(0, CompoundVEffectMatrix.getMaxLevel(to));
