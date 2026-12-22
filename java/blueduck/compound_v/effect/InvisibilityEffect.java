@@ -35,4 +35,9 @@ public class InvisibilityEffect extends CompoundVEffect {
             player.addPotionEffect(new PotionEffect(MobEffects.INVISIBILITY, 200, 0, false, false));
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        entity.removePotionEffect(MobEffects.INVISIBILITY);
+    }
 }

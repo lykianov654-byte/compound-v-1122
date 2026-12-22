@@ -15,8 +15,11 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 public class ModPotions {
     /** Powers are potion effects with this "infinite" duration (1.12.2 has no infinite effects). */
     public static final int PERMANENT_DURATION = Integer.MAX_VALUE;
-    /** An effect with more than this many ticks left counts as permanent (about 600 days of play are needed to drop below). */
-    public static final int PERMANENT_THRESHOLD = 1000000000;
+    /**
+     * An effect with more than this many ticks left counts as permanent. It is low enough that the longest
+     * /effect command (1 000 000 seconds = 20 000 000 ticks) also counts as permanent for the serums.
+     */
+    public static final int PERMANENT_THRESHOLD = 10000000;
 
     // ---- powers ----
     public static final CompoundVEffect GENERIC = new GenericEffect();

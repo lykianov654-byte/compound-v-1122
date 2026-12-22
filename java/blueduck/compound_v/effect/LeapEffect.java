@@ -27,6 +27,7 @@ public class LeapEffect extends CompoundVEffect {
     private static final Map<UUID, State> stateMap = new ConcurrentHashMap<UUID, State>();
     private static final Map<UUID, Integer> chargeTicks = new ConcurrentHashMap<UUID, Integer>();
     private static final Map<UUID, Long> lastHoldTick = new ConcurrentHashMap<UUID, Long>();
+    private static final Map<UUID, Integer> airTicks = new ConcurrentHashMap<UUID, Integer>();
 
     public LeapEffect() {
         super("leap");
@@ -100,14 +101,14 @@ public class LeapEffect extends CompoundVEffect {
                 }
             }
         }
-        if (state == State.AIRBORNE && player.onGround) {
-            float fallDist = player.fallDistance;
-            if (fallDist > 3.0F) {
-                this.doGroundSlam(player, world, fallDist);
+        if (state == State.AIRBORNE) {
+            // The slam itself is triggered by the landing event (see onLand): by the time this tick runs,
+            // the game has already reset fallDistance. Here we only give up if we never really left the ground.
+            int air = (airTicks.containsKey(uuid) ? airTicks.get(uuid) : 0) + 1;
+            airTicks.put(uuid, air);
+            if (air > 400 || (air > 8 && player.onGround) || player.capabilities.isFlying || player.isInWater()) {
+                this.resetState(uuid);
             }
-            stateMap.put(uuid, State.IDLE);
-            chargeTicks.remove(uuid);
-            lastHoldTick.remove(uuid);
         }
     }
 
@@ -121,6 +122,8 @@ public class LeapEffect extends CompoundVEffect {
         player.motionZ = look.z * horizontalPower;
         player.velocityChanged = true;
         stateMap.put(player.getUniqueID(), State.AIRBORNE);
+        airTicks.put(player.getUniqueID(), 0);
+        player.fallDistance = 0.0F;
         for (int i = 0; i < 16; i++) {
             double angle = (double) i / 16.0D * Math.PI * 2.0D;
             PowerUtil.particles(world, EnumParticleTypes.EXPLOSION_NORMAL,
@@ -131,7 +134,7 @@ public class LeapEffect extends CompoundVEffect {
         PowerUtil.sound(world, player, SoundEvents.ENTITY_FIREWORK_LAUNCH, 0.7F, 1.2F);
     }
 
-    private void doGroundSlam(EntityPlayerMP player, WorldServer world, float fallDist) {
+    private static void doGroundSlam(EntityPlayerMP player, WorldServer world, float fallDist) {
         float damage = Math.min(SLAM_MAX_DAMAGE, fallDist * 1.5F);
         for (EntityLivingBase target : PowerUtil.getLivingAround(player, SLAM_RADIUS)) {
             double dist = target.getDistance(player);
@@ -153,10 +156,39 @@ public class LeapEffect extends CompoundVEffect {
     public void removeAttributesModifiersFromEntity(EntityLivingBase entity, AbstractAttributeMap map, int amplifier) {
         super.removeAttributesModifiersFromEntity(entity, map, amplifier);
         if (entity instanceof EntityPlayer) {
-            UUID uuid = entity.getUniqueID();
-            stateMap.remove(uuid);
-            chargeTicks.remove(uuid);
-            lastHoldTick.remove(uuid);
+            this.resetState(entity.getUniqueID());
         }
+    }
+
+    private void resetState(UUID uuid) {
+        stateMap.remove(uuid);
+        chargeTicks.remove(uuid);
+        lastHoldTick.remove(uuid);
+        airTicks.remove(uuid);
+    }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        this.resetState(entity.getUniqueID());
+    }
+
+    /** Called from the landing (fall) event: a leap that ends from a height slams the ground. */
+    public static void onLand(EntityLivingBase entity, float distance) {
+        if (!(entity instanceof EntityPlayerMP)) {
+            return;
+        }
+        EntityPlayerMP player = (EntityPlayerMP) entity;
+        UUID uuid = player.getUniqueID();
+        State state = stateMap.get(uuid);
+        if (state != State.AIRBORNE) {
+            return;
+        }
+        if (distance > 3.0F) {
+            doGroundSlam(player, player.getServerWorld(), distance);
+        }
+        stateMap.remove(uuid);
+        chargeTicks.remove(uuid);
+        lastHoldTick.remove(uuid);
+        airTicks.remove(uuid);
     }
 }

@@ -25,8 +25,13 @@ import net.minecraft.util.text.TextComponentString;
 import net.minecraft.world.WorldServer;
 import net.minecraft.world.storage.loot.conditions.LootCondition;
 import net.minecraft.world.storage.loot.LootEntry;
-import net.minecraft.world.storage.loot.LootEntryEmpty;
-import net.minecraft.world.storage.loot.LootEntryTable;
+import net.minecraft.world.storage.loot.LootEntryItem;
+import net.minecraft.world.storage.loot.conditions.RandomChance;
+import net.minecraft.world.storage.loot.functions.LootFunction;
+import blueduck.compound_v.registry.ModItems;
+import net.minecraftforge.event.entity.living.LivingEvent;
+import net.minecraftforge.event.entity.living.LivingFallEvent;
+import blueduck.compound_v.effect.LeapEffect;
 import net.minecraft.world.storage.loot.LootPool;
 import net.minecraft.world.storage.loot.RandomValueRange;
 import net.minecraftforge.event.LootTableLoadEvent;
@@ -379,39 +384,44 @@ public class ForgeEvents {
 
     // ------------------------------------------------------------------ loot
 
+    /** key, vanilla chest table, items with weights (Compound V / Temp V / V1). */
+    private static final Object[][] LOOT_TABLES = {
+            {"end_city_treasure", "minecraft:chests/end_city_treasure", "cv:2,tv:6"},
+            {"end_city_treasure_v1", "minecraft:chests/end_city_treasure", "v1:1"},
+            {"woodland_mansion", "minecraft:chests/woodland_mansion", "cv:2,tv:6"},
+            {"woodland_mansion_v1", "minecraft:chests/woodland_mansion", "v1:1"},
+            {"nether_bridge", "minecraft:chests/nether_bridge", "tv:1"},
+            {"simple_dungeon", "minecraft:chests/simple_dungeon", "tv:1"},
+            {"stronghold_corridor", "minecraft:chests/stronghold_corridor", "tv:1"},
+            {"stronghold_crossing", "minecraft:chests/stronghold_crossing", "tv:1"},
+            {"stronghold_library", "minecraft:chests/stronghold_library", "tv:1"}
+    };
+
     @SubscribeEvent
     public static void onLootTableLoad(LootTableLoadEvent event) {
         String table = event.getName().toString();
-        if ("minecraft:chests/end_city_treasure".equals(table)) {
-            if (Config.addToEndCities) {
-                inject(event, "compound_and_temp_v", 8);
+        for (Object[] def : LOOT_TABLES) {
+            if (!table.equals(def[1])) {
+                continue;
             }
-            if (Config.addV1ToEndCities) {
-                inject(event, "v1", 3);
+            String key = (String) def[0];
+            int percent = Config.lootChance(key);
+            if (percent <= 0) {
+                continue;
             }
-        } else if ("minecraft:chests/nether_bridge".equals(table)) {
-            if (Config.addToNetherFortress) {
-                inject(event, "temp_v", 5);
+            List<LootEntry> entries = new ArrayList<LootEntry>();
+            LootFunction[] noFunctions = new LootFunction[0];
+            LootCondition[] noConditions = new LootCondition[0];
+            for (String part : ((String) def[2]).split(",")) {
+                String[] kv = part.split(":");
+                Item item = kv[0].equals("cv") ? ModItems.COMPOUND_V : kv[0].equals("tv") ? ModItems.TEMP_V : ModItems.V1;
+                entries.add(new LootEntryItem(item, Integer.parseInt(kv[1]), 0, noFunctions, noConditions,
+                        CompoundVMod.MODID + "_" + key + "_" + kv[0]));
             }
-        } else if ("minecraft:chests/woodland_mansion".equals(table)) {
-            if (Config.addToWoodlandMansion) {
-                inject(event, "compound_and_temp_v", 8);
-            }
-            if (Config.addV1ToWoodlandMansion) {
-                inject(event, "v1", 2);
-            }
+            LootCondition[] chance = new LootCondition[] {new RandomChance(percent / 100.0F)};
+            event.getTable().addPool(new LootPool(entries.toArray(new LootEntry[0]), chance,
+                    new RandomValueRange(1.0F), new RandomValueRange(0.0F), CompoundVMod.MODID + "_" + key));
         }
-    }
-
-    /** Adds a pool that rolls the given Compound V loot table with a small chance (weight vs. 300). */
-    private static void inject(LootTableLoadEvent event, String ref, int weight) {
-        String name = CompoundVMod.MODID + "_" + ref;
-        LootCondition[] none = new LootCondition[0];
-        LootEntry[] entries = new LootEntry[] {
-                new LootEntryTable(new ResourceLocation(CompoundVMod.MODID, "chests/" + ref), weight, 0, none, name),
-                new LootEntryEmpty(300, 0, none, name + "_empty")
-        };
-        event.getTable().addPool(new LootPool(entries, none, new RandomValueRange(1.0F), new RandomValueRange(0.0F), name));
     }
 
     // ================================================================== stage 3 additions
@@ -548,6 +558,12 @@ public class ForgeEvents {
         if (dead.world.isRemote) {
             return;
         }
+        // a dead player's powers must stop right now (the body stays around until the respawn button is pressed)
+        for (PotionEffect inst : new ArrayList<PotionEffect>(dead.getActivePotionEffects())) {
+            if (inst.getPotion() instanceof CompoundVEffect) {
+                ((CompoundVEffect) inst.getPotion()).onSuppressed(dead, inst.getAmplifier());
+            }
+        }
         if (dead.isPotionActive(ModPotions.CHARGING)) {
             PotionEffect charging = dead.getActivePotionEffect(ModPotions.CHARGING);
             float power = (charging == null ? 1 : charging.getAmplifier() + 1) * 1.5F;
@@ -681,5 +697,31 @@ public class ForgeEvents {
             }
         }
         event.getDrops().addAll(bonus);
+    }
+
+    // ---- switched-off powers must not leave things behind (virus, nullification, radiation) ----
+
+    @SubscribeEvent
+    public static void onLivingUpdate(LivingEvent.LivingUpdateEvent event) {
+        EntityLivingBase entity = event.getEntityLiving();
+        if (entity.world.isRemote || entity.ticksExisted % 5 != 0 || entity.getActivePotionEffects().isEmpty()) {
+            return;
+        }
+        for (PotionEffect inst : new ArrayList<PotionEffect>(entity.getActivePotionEffects())) {
+            if (inst.getPotion() instanceof CompoundVEffect) {
+                CompoundVEffect power = (CompoundVEffect) inst.getPotion();
+                if (CompoundVEffect.arePowersSuppressed(entity, power)) {
+                    power.onSuppressed(entity, inst.getAmplifier());
+                }
+            }
+        }
+    }
+
+    @SubscribeEvent
+    public static void onLivingFall(LivingFallEvent event) {
+        EntityLivingBase entity = event.getEntityLiving();
+        if (!entity.world.isRemote && entity.isPotionActive(ModPotions.LEAP) && !CompoundVEffect.arePowersSuppressed(entity, ModPotions.LEAP)) {
+            LeapEffect.onLand(entity, event.getDistance());
+        }
     }
 }

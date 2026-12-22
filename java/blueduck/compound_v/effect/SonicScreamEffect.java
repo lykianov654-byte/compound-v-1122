@@ -41,6 +41,7 @@ public class SonicScreamEffect extends CompoundVEffect {
         WorldServer world = player.getServerWorld();
         long cdEnd = cooldownUntil.containsKey(uuid) ? cooldownUntil.get(uuid) : 0L;
         if (world.getTotalWorldTime() < cdEnd) {
+            PowerUtil.message(player, "\u00a77Sonic Scream cooldown: " + ((cdEnd - world.getTotalWorldTime() + 19L) / 20L) + "s");
             PowerUtil.particles(world, EnumParticleTypes.SMOKE_NORMAL, player.posX, player.posY + 1.0D, player.posZ, 5, 0.3D, 0.3D, 0.3D, 0.01D);
             return;
         }
@@ -68,6 +69,7 @@ public class SonicScreamEffect extends CompoundVEffect {
         ticks++;
         chargingTicks.put(uuid, ticks);
         float progress = Math.min(1.0F, (float) ticks / CHARGE_TICKS);
+        PowerUtil.message(player, "\u00a76\u00a7lSonic Scream charging: " + (int) (progress * 100.0F) + "%");
         if (ticks % 3 == 0) {
             double spread = 0.3D + progress * 0.4D;
             PowerUtil.particles(world, EnumParticleTypes.CRIT_MAGIC, player.posX, player.posY + 1.5D, player.posZ,
@@ -143,6 +145,11 @@ public class SonicScreamEffect extends CompoundVEffect {
     @Override
     public double getKnockbackReduction(int amplifier) {
         return super.getKnockbackReduction(amplifier) * 0.6D;
+    }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        chargingTicks.remove(entity.getUniqueID());
     }
 
     @Override

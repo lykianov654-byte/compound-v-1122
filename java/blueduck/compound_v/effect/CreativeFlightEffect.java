@@ -53,4 +53,16 @@ public class CreativeFlightEffect extends CompoundVEffect {
             }
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        if (entity instanceof EntityPlayerMP) {
+            EntityPlayerMP player = (EntityPlayerMP) entity;
+            if (!player.isCreative() && !player.isSpectator() && (player.capabilities.allowFlying || player.capabilities.isFlying)) {
+                player.capabilities.allowFlying = false;
+                player.capabilities.isFlying = false;
+                player.sendPlayerAbilities();
+            }
+        }
+    }
 }

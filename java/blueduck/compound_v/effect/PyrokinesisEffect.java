@@ -58,6 +58,8 @@ public class PyrokinesisEffect extends CompoundVEffect {
         if (now >= s.flameWaveCooldownEnd) {
             s.flameWaveCooldownEnd = now + Config.pyroFlameWaveCooldown;
             this.flameWave(player, player.getServerWorld());
+        } else {
+            PowerUtil.message(player, "\u00a77Flame wave cooldown: " + ((s.flameWaveCooldownEnd - now + 19L) / 20L) + "s");
         }
     }
 
@@ -93,6 +95,12 @@ public class PyrokinesisEffect extends CompoundVEffect {
         }
         boolean held = s.heldThisTick;
         s.heldThisTick = false;
+        if (held) {
+            long left = s.flameWaveCooldownEnd - world.getTotalWorldTime();
+            PowerUtil.message(player, "\u00a76\u00a7lFireballs: " + s.charges + "/" + Config.pyroMaxCharges
+                    + (s.charges < Config.pyroMaxCharges ? " \u00a77(+1 in " + ((Config.pyroChargeRegenTicks - s.regenCounter + 19) / 20) + "s)" : "")
+                    + (left > 0L ? "  \u00a77Flame wave: " + ((left + 19L) / 20L) + "s" : ""));
+        }
 
         if (!Config.pyroChargeEnabled) {
             if (held) {
@@ -187,6 +195,16 @@ public class PyrokinesisEffect extends CompoundVEffect {
                 CompoundVEffect.powerHurt(target, DamageSource.causePlayerDamage(player), peak * falloff);
             }
             PowerUtil.knockAway(player, target, 0.8D * falloff, 0.35D * falloff);
+        }
+    }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        PyroState s = stateMap.get(entity.getUniqueID());
+        if (s != null) {
+            s.charging = false;
+            s.chargeTicks = 0;
+            s.heldThisTick = false;
         }
     }
 

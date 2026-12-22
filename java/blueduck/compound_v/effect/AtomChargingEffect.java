@@ -35,4 +35,9 @@ public class AtomChargingEffect extends CompoundVEffect {
             player.addPotionEffect(new PotionEffect(ModPotions.CHARGING, 200, amplifier, false, false));
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        entity.removePotionEffect(ModPotions.CHARGING);
+    }
 }

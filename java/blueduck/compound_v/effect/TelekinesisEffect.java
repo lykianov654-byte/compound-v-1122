@@ -292,4 +292,11 @@ public class TelekinesisEffect extends CompoundVEffect {
         int holdTicks;
         long acquireCooldown;
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        if (entity.world instanceof WorldServer) {
+            releaseAndRestore((WorldServer) entity.world, entity.getUniqueID());
+        }
+    }
 }

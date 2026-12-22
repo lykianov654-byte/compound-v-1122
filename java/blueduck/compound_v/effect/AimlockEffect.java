@@ -191,4 +191,9 @@ public class AimlockEffect extends CompoundVEffect {
             nextToggleAllowed.remove(entity.getUniqueID());
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        lockedTargets.remove(entity.getUniqueID());
+    }
 }

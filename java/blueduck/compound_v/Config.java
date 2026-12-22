@@ -48,14 +48,13 @@ public class Config {
     public static boolean lifestealBlocksAllHealing = false;
     public static int witherAmplifier = 3;
 
-    // ---- loot ----
-    public static boolean addToNetherFortress = true;      // replaces bastions
-    public static boolean addToEndCities = true;
-    public static boolean addToWoodlandMansion = true;     // replaces ancient cities
-    public static boolean addV1ToEndCities = true;
-    public static boolean addV1ToWoodlandMansion = true;
-
-    // ---- systems: death, exclusivity, nullify, virus, irradiation ----
+    // ---- loot (chance in percent per chest, 0 = off) ----
+    private static final Map<String, Integer> lootChances = new LinkedHashMap<String, Integer>();
+    private static final Object[][] LOOT_DEFAULTS = {
+            {"end_city_treasure", 15}, {"end_city_treasure_v1", 5}, {"woodland_mansion", 12}, {"woodland_mansion_v1", 3},
+            {"nether_bridge", 8}, {"simple_dungeon", 12}, {"stronghold_corridor", 8}, {"stronghold_crossing", 10},
+            {"stronghold_library", 12}
+    };
     public static boolean persistPowersOnDeath = false;
     public static boolean persistFailureEffectsOnDeath = false;
     public static boolean exclusivePowers = false;
@@ -144,6 +143,8 @@ public class Config {
     public static double telekinesisScrollMinDistance = 2.0;
     public static boolean uncontrolledExplosionBreaksBlocks = true;
     public static double uncontrolledExplosionPower = 6.0;
+    public static double uncontrolledTeleportChance = 0.015;
+    public static int uncontrolledTeleportInterval = 80;
 
     /** Every power that can be capped / is listed in the config. */
     private static final String[] ALL_POWER_NAMES = {
@@ -249,11 +250,11 @@ public class Config {
             witherAmplifier = cfg.getInt("witherAmplifier", p, 3, 0, 10, "Wither level applied by the Wither failure effect");
 
             String l = "loot";
-            addToNetherFortress = cfg.getBoolean("add_to_nether_fortress", l, true, "Add Temp V to Nether Fortress chests (1.12.2 replacement for bastions)");
-            addToEndCities = cfg.getBoolean("add_to_end_cities", l, true, "Add Compound V and Temp V to End City chests");
-            addToWoodlandMansion = cfg.getBoolean("add_to_woodland_mansion", l, true, "Add Compound V / Temp V to Woodland Mansion chests (1.12.2 replacement for ancient cities)");
-            addV1ToEndCities = cfg.getBoolean("add_v1_to_end_cities", l, true, "Add V1 to End City chests");
-            addV1ToWoodlandMansion = cfg.getBoolean("add_v1_to_woodland_mansion", l, true, "Add V1 to Woodland Mansion chests");
+            lootChances.clear();
+            for (Object[] e : LOOT_DEFAULTS) {
+                lootChances.put((String) e[0], cfg.getInt("lootChance." + e[0], l, (Integer) e[1], 0, 100,
+                        "Chance (percent) that a chest of this kind contains the item(s); 0 disables. Keys: end_city_treasure, woodland_mansion, nether_bridge, simple_dungeon (dungeons with spawners), stronghold_corridor/crossing/library; *_v1 = V1"));
+            }
 
             regularWeights.clear();
             for (Object[] e : REGULAR_DEFAULTS) {
@@ -378,6 +379,8 @@ public class Config {
             telekinesisScrollMaxDistance = d(cfg, np, "telekinesisScrollMaxDistance", 32.0, 1.0, 256.0, "Maximum hold distance reachable with the mouse wheel");
             telekinesisScrollMinDistance = d(cfg, np, "telekinesisScrollMinDistance", 2.0, 1.0, 64.0, "Minimum hold distance reachable with the mouse wheel");
             uncontrolledExplosionBreaksBlocks = cfg.getBoolean("uncontrolledExplosionBreaksBlocks", np, true, "Whether the Uncontrolled Explosion failure destroys blocks");
+            uncontrolledTeleportChance = d(cfg, np, "uncontrolledTeleportChance", 0.015, 0.0, 1.0, "Chance per check that the Uncontrolled Teleport failure teleports you (set 1.0 to test it)");
+            uncontrolledTeleportInterval = cfg.getInt("uncontrolledTeleportInterval", np, 80, 1, 12000, "Ticks between Uncontrolled Teleport checks (set 20 to test it)");
             uncontrolledExplosionPower = d(cfg, np, "uncontrolledExplosionPower", 6.0, 0.0, 50.0, "Explosion power of the Uncontrolled Explosion failure (TNT is 4.0)");
             hudConfig = cfg;
         } finally {
@@ -462,6 +465,11 @@ public class Config {
         if (potion != null && name != null) {
             effectTierMap.put(potion, parseTier(name, defaultPowerTier));
         }
+    }
+
+    public static int lootChance(String key) {
+        Integer c = lootChances.get(key);
+        return c == null ? 0 : c;
     }
 
     private static String stripNamespace(String id) {

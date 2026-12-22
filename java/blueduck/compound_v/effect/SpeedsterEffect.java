@@ -107,4 +107,13 @@ public class SpeedsterEffect extends LevelTierEffect {
             entity.stepHeight = DEFAULT_STEP_HEIGHT;
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        entity.removePotionEffect(MobEffects.SPEED);
+        entity.removePotionEffect(MobEffects.HASTE);
+        if (entity instanceof EntityPlayer) {
+            entity.stepHeight = DEFAULT_STEP_HEIGHT;
+        }
+    }
 }

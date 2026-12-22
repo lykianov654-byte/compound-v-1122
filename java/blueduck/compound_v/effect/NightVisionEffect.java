@@ -35,4 +35,9 @@ public class NightVisionEffect extends CompoundVEffect {
             }
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        entity.removePotionEffect(MobEffects.NIGHT_VISION);
+    }
 }

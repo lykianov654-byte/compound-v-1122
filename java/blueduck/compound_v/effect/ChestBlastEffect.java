@@ -450,4 +450,14 @@ public class ChestBlastEffect extends CompoundVEffect {
             stateMap.remove(entity.getUniqueID());
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        PlayerBlastState state = stateMap.get(entity.getUniqueID());
+        if (state != null && state.state != BlastState.IDLE) {
+            state.state = BlastState.IDLE;
+            state.ticksRemaining = 0;
+            state.strippedThisBlast.clear();
+        }
+    }
 }

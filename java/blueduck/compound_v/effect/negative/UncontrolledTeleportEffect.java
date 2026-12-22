@@ -1,5 +1,6 @@
 package blueduck.compound_v.effect.negative;
 
+import blueduck.compound_v.Config;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.util.SoundCategory;
@@ -12,8 +13,14 @@ public class UncontrolledTeleportEffect extends BadCompoundVEffect {
     }
 
     @Override
+    public boolean isReady(int duration, int amplifier) {
+        int interval = Math.max(1, Config.uncontrolledTeleportInterval);
+        return duration % interval == 0;
+    }
+
+    @Override
     public void tick(EntityLivingBase entity, int amplifier) {
-        if (entity.getRNG().nextDouble() >= 0.015D) {
+        if (entity.getRNG().nextDouble() >= Config.uncontrolledTeleportChance) {
             return;
         }
         double ox = entity.posX;

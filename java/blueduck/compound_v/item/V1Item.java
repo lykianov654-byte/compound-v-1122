@@ -133,13 +133,12 @@ public class V1Item extends Item {
         }
 
         for (PotionEffect old : toUpgrade) {
-            int maxLevel = CompoundVEffectMatrix.getMaxLevel(old.getPotion());
-            if (maxLevel < 0) {
-                maxLevel = old.getAmplifier();
-            }
-            int target = maxLevel;
-            if (Config.v1LevelUpMaxed && maxLevel >= 1 && old.getAmplifier() >= maxLevel) {
-                target = maxLevel + 1;
+            int current = old.getAmplifier();
+            int maxLevel = ((CompoundVEffect) old.getPotion()).getMaxAmplifier();
+            // never lower a level (e.g. a power given by command above its normal maximum)
+            int target = Math.max(current, maxLevel);
+            if (Config.v1LevelUpMaxed && maxLevel >= 1 && current >= maxLevel) {
+                target = current + 1;
             }
             entity.removePotionEffect(old.getPotion());
             entity.addPotionEffect(new PotionEffect(old.getPotion(), ModPotions.PERMANENT_DURATION, target, false, false));

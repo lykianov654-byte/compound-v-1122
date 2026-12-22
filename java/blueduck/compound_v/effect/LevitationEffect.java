@@ -31,4 +31,9 @@ public class LevitationEffect extends CompoundVEffect {
             player.addPotionEffect(new PotionEffect(MobEffects.LEVITATION, 200, 4, false, false));
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        entity.removePotionEffect(MobEffects.LEVITATION);
+    }
 }

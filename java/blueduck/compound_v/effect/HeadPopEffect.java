@@ -142,4 +142,9 @@ public class HeadPopEffect extends CompoundVEffect {
             this.targetId = targetId;
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        focusMap.remove(entity.getUniqueID());
+    }
 }

@@ -3,6 +3,7 @@ package blueduck.compound_v.client;
 import blueduck.compound_v.CompoundVMod;
 import blueduck.compound_v.Config;
 import blueduck.compound_v.effect.CompoundVEffect;
+import blueduck.compound_v.effect.MimicEffect;
 import blueduck.compound_v.effect.negative.BadCompoundVEffect;
 import blueduck.compound_v.registry.ModPotions;
 import net.minecraft.client.Minecraft;
@@ -81,17 +82,27 @@ public class HudOverlay {
                 }
             }
         }
+        boolean hasMimic = player.isPotionActive(ModPotions.MIMIC);
         List<String> lines = new ArrayList<String>();
-        String keyName = KeyBindings.POWER_KEY.getDisplayName();
         boolean hasWheel = false;
+        String wheelKey = "";
         for (int i = 0; i < powers.size() && i < MAX_POWERS; i++) {
             CompoundVEffect power = powers.get(i);
             PotionEffect inst = instances.get(i);
-            String name = I18n.format("power.compound_v." + power.effectName);
+            boolean bad = power instanceof BadCompoundVEffect;
+            int amp = inst.getAmplifier();
+            int max = power.getMaxAmplifier();
+            boolean usesKey = KeyBindings.POWER_KEYS.containsKey(power.effectName);
+            String keyName = KeyBindings.keyFor(power.effectName).getDisplayName();
+            boolean borrowed = hasMimic && !(power instanceof MimicEffect) && !bad;
+
             StringBuilder title = new StringBuilder();
-            title.append(power instanceof BadCompoundVEffect ? "\u00a7c" : "\u00a7e").append("\u00a7l").append(name);
-            if (inst.getAmplifier() > 0 || hasLevels(power)) {
-                title.append("\u00a7r\u00a77 ").append(I18n.format("hud.compound_v.level", inst.getAmplifier() + 1));
+            title.append(bad ? "\u00a7c" : "\u00a7e").append("\u00a7l").append(I18n.format("power.compound_v." + power.effectName));
+            if (max > 0 || amp > 0) {
+                title.append("\u00a7r\u00a77 ").append(I18n.format("hud.compound_v.level", amp + 1, Math.max(max, amp) + 1));
+            }
+            if (usesKey) {
+                title.append("\u00a7r\u00a7f [").append(keyName).append("]");
             }
             if (!inst.getIsPotionDurationMax()) {
                 int seconds = inst.getDuration() / 20;
@@ -101,12 +112,34 @@ public class HudOverlay {
                 title.append("\u00a7r\u00a74 ").append(I18n.format("hud.compound_v.suppressed"));
             }
             lines.add(title.toString());
-            String hint = I18n.format("hint.compound_v." + power.effectName, keyName);
-            for (Object wrapped : fr.listFormattedStringToWidth("\u00a77" + hint, WRAP_WIDTH)) {
+            for (Object wrapped : fr.listFormattedStringToWidth("\u00a77" + I18n.format("hint.compound_v." + power.effectName, keyName), WRAP_WIDTH)) {
                 lines.add(String.valueOf(wrapped));
+            }
+            // how to raise the level / make it permanent
+            String upgrade = null;
+            if (!bad) {
+                if (borrowed) {
+                    upgrade = I18n.format("hud.compound_v.borrowed");
+                } else if (!inst.getIsPotionDurationMax()) {
+                    upgrade = I18n.format("hud.compound_v.temp");
+                } else if (max > 0) {
+                    if (amp < max) {
+                        upgrade = I18n.format(Config.levelUpOnDrink ? "hud.compound_v.levelup" : "hud.compound_v.levelup_v1only", amp + 1, max + 1);
+                    } else {
+                        upgrade = I18n.format(Config.v1LevelUpMaxed ? "hud.compound_v.levelmax_v1" : "hud.compound_v.levelmax", amp + 1, max + 1);
+                    }
+                } else {
+                    upgrade = I18n.format("hud.compound_v.single");
+                }
+            }
+            if (upgrade != null) {
+                for (Object wrapped : fr.listFormattedStringToWidth("\u00a73" + upgrade, WRAP_WIDTH)) {
+                    lines.add(String.valueOf(wrapped));
+                }
             }
             if (power.usesScrollWheel()) {
                 hasWheel = true;
+                wheelKey = keyName;
             }
         }
         if (powers.size() > MAX_POWERS) {
@@ -126,16 +159,10 @@ public class HudOverlay {
             return lines;
         }
         if (hasWheel) {
-            lines.add("\u00a77" + I18n.format("hud.compound_v.wheel", keyName));
+            lines.add("\u00a77" + I18n.format("hud.compound_v.wheel", wheelKey));
         }
+        lines.add("\u00a78" + I18n.format("hud.compound_v.keys", KeyBindings.POWER_KEY.getDisplayName()));
         lines.add("\u00a78" + I18n.format("hud.compound_v.toggle", KeyBindings.HUD_KEY.getDisplayName()));
         return lines;
-    }
-
-    /** Powers with several levels show "Lv. N" even at level 1. */
-    private static boolean hasLevels(CompoundVEffect power) {
-        String n = power.effectName;
-        return n.equals("generic") || n.equals("speedster") || n.equals("lifesteal") || n.equals("luck")
-                || n.equals("atom_charging") || n.equals("head_pop") || n.equals("slowness");
     }
 }

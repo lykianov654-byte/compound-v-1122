@@ -1,5 +1,6 @@
 package blueduck.compound_v.effect;
 
+import blueduck.compound_v.registry.ModPotions;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.util.DamageSource;
 
@@ -22,6 +23,9 @@ public class IrradiatedEffect extends IconPotion {
     public void performEffect(EntityLivingBase entity, int amplifier) {
         if (entity.world.isRemote) {
             return;
+        }
+        if (entity.isPotionActive(ModPotions.RADIOACTIVE)) {
+            return; // radioactive people are immune to radiation
         }
         if (amplifier >= 2 || entity.getHealth() > 2.0F) {
             entity.attackEntityFrom(DamageSource.MAGIC, 1.0F);

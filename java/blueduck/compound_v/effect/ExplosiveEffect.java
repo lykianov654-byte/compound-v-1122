@@ -127,4 +127,10 @@ public class ExplosiveEffect extends CompoundVEffect {
             lastHoldTick.remove(uuid);
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        chargeTimer.remove(entity.getUniqueID());
+        lastHoldTick.remove(entity.getUniqueID());
+    }
 }

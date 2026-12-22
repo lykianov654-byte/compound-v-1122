@@ -11,5 +11,8 @@ public class ClientProxy extends CommonProxy {
     public void preInit() {
         ClientRegistry.registerKeyBinding(KeyBindings.POWER_KEY);
         ClientRegistry.registerKeyBinding(KeyBindings.HUD_KEY);
+        for (net.minecraft.client.settings.KeyBinding kb : KeyBindings.POWER_KEYS.values()) {
+            ClientRegistry.registerKeyBinding(kb);
+        }
     }
 }

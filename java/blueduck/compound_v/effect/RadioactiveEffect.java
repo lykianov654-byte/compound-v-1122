@@ -12,7 +12,7 @@ import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
-/** Toggleable aura that irradiates everything nearby (and the holder). Uses the mod's own Irradiated effect. */
+/** Toggleable aura that irradiates everything nearby but not its owner. Uses the mod's own Irradiated effect. */
 public class RadioactiveEffect extends CompoundVEffect {
     private static final double OUTER_RANGE = 12.0D;
     private static final double MID_RANGE = 8.0D;
@@ -47,14 +47,13 @@ public class RadioactiveEffect extends CompoundVEffect {
     @Override
     public void tick(EntityLivingBase entity, int amplifier) {
         if (!(entity instanceof EntityPlayer)) {
-            entity.addPotionEffect(new PotionEffect(ModPotions.IRRADIATED, IRRADIATE_DURATION, 0, false, false));
-            return;
+            return; // only players have a toggleable aura
         }
         EntityPlayer player = (EntityPlayer) entity;
         if (!activeAuras.contains(player.getUniqueID())) {
             return;
         }
-        player.addPotionEffect(new PotionEffect(ModPotions.IRRADIATED, IRRADIATE_DURATION, 0, false, false));
+        // the owner of the aura is immune to radiation (see IrradiatedEffect), so it is not applied to them
         for (EntityLivingBase target : PowerUtil.getLivingAround(player, OUTER_RANGE)) {
             double dist = target.getDistance(player);
             int level;
@@ -72,6 +71,11 @@ public class RadioactiveEffect extends CompoundVEffect {
     @Override
     public boolean isReady(int duration, int amplifier) {
         return duration % 20 == 0;
+    }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        activeAuras.remove(entity.getUniqueID());
     }
 
     @Override

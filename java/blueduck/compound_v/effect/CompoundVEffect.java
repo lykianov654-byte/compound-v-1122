@@ -1,6 +1,7 @@
 package blueduck.compound_v.effect;
 
 import blueduck.compound_v.Config;
+import blueduck.compound_v.registry.CompoundVEffectMatrix;
 import blueduck.compound_v.registry.ModPotions;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.player.EntityPlayer;
@@ -38,7 +39,7 @@ public class CompoundVEffect extends IconPotion {
     /** Called by the potion system on both sides; powers only act on the server. */
     @Override
     public final void performEffect(EntityLivingBase entity, int amplifier) {
-        if (!entity.world.isRemote) {
+        if (!entity.world.isRemote && entity.isEntityAlive()) {
             this.tick(entity, amplifier);
         }
     }
@@ -88,6 +89,18 @@ public class CompoundVEffect extends IconPotion {
 
     public double getKnockbackDealtMultiplier(int amplifier) {
         return this.getPowerTier().getKnockbackDealtMultiplier(amplifier);
+    }
+
+    /**
+     * Called every few ticks while this power is switched off (virus, nullification field, radiation)
+     * and when its owner dies: undo whatever the power left behind (speed, flight, charged state ...).
+     */
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+    }
+
+    /** Highest amplifier a serum can raise this power to (level - 1). */
+    public int getMaxAmplifier() {
+        return Math.max(0, CompoundVEffectMatrix.getMaxLevel(this));
     }
 
     // ------------------------------------------------------------------ activation (power key)

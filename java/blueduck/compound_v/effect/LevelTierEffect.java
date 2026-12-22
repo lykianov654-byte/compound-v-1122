@@ -12,6 +12,11 @@ public abstract class LevelTierEffect extends CompoundVEffect {
         return LEVEL_TO_TIER.length - 1;
     }
 
+    @Override
+    public int getMaxAmplifier() {
+        return maxTierAmplifier();
+    }
+
     private static PowerTier tierForAmplifier(int amplifier) {
         if (amplifier < 0) {
             return PowerTier.D;

@@ -89,4 +89,9 @@ public class NullifyEffect extends CompoundVEffect {
             activeState.remove(entity.getUniqueID());
         }
     }
+
+    @Override
+    public void onSuppressed(EntityLivingBase entity, int amplifier) {
+        activeState.remove(entity.getUniqueID());
+    }
 }

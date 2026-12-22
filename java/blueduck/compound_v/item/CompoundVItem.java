@@ -140,14 +140,9 @@ public class CompoundVItem extends Item {
 
     private void levelUpCurrentEffects(EntityLivingBase entity) {
         for (PotionEffect old : this.collect(entity, true)) {
-            int maxLevel;
-            if (old.getPotion() instanceof GenericEffect) {
-                maxLevel = LevelTierEffect.maxTierAmplifier();
-            } else {
-                maxLevel = CompoundVEffectMatrix.getMaxLevel(old.getPotion());
-            }
+            int maxLevel = ((CompoundVEffect) old.getPotion()).getMaxAmplifier();
             int current = old.getAmplifier();
-            int target = maxLevel >= 0 ? Math.min(current + 1, maxLevel) : current;
+            int target = Math.min(current + 1, maxLevel);
             if (target > current) {
                 entity.removePotionEffect(old.getPotion());
                 entity.addPotionEffect(new PotionEffect(old.getPotion(), ModPotions.PERMANENT_DURATION, target, false, false));
