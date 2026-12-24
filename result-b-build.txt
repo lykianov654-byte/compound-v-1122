@@ -17,79 +17,79 @@ Download https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/
 Download https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/3.0.197/ForgeGradle-3.0.197.pom
 Download https://maven.minecraftforge.net/net/minecraftforge/artifactural/maven-metadata.xml
 Download https://maven.minecraftforge.net/net/minecraftforge/artifactural/1.0.13/artifactural-1.0.13.pom
-Download https://maven.minecraftforge.net/dev/gradleplugins/gradle-api/4.9/gradle-api-4.9.pom
+Download https://maven.minecraftforge.net/com/github/jponge/lzma-java/1.3/lzma-java-1.3.pom
 Download https://maven.minecraftforge.net/commons-io/commons-io/2.4/commons-io-2.4.pom
-Download https://maven.minecraftforge.net/com/nothome/javaxdelta/2.0.1/javaxdelta-2.0.1.pom
+Download https://maven.minecraftforge.net/dev/gradleplugins/gradle-api/4.9/gradle-api-4.9.pom
 Download https://maven.minecraftforge.net/com/cloudbees/diff4j/1.2/diff4j-1.2.pom
-Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/25/commons-parent-25.pom
-Download https://maven.minecraftforge.net/com/google/guava/guava/26.0-jre/guava-26.0-jre.pom
-Download https://maven.minecraftforge.net/com/google/code/gson/gson-parent/2.8.5/gson-parent-2.8.5.pom
-Download https://maven.minecraftforge.net/com/cloudbees/cloudbees-oss-parent/4/cloudbees-oss-parent-4.pom
-Download https://maven.minecraftforge.net/com/google/guava/guava-parent/26.0-jre/guava-parent-26.0-jre.pom
 Download https://maven.minecraftforge.net/org/sonatype/oss/oss-parent/7/oss-parent-7.pom
-Download https://maven.minecraftforge.net/org/apache/apache/9/apache-9.pom
+Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/25/commons-parent-25.pom
+Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.pom
+Download https://maven.minecraftforge.net/com/cloudbees/cloudbees-oss-parent/4/cloudbees-oss-parent-4.pom
+Download https://maven.minecraftforge.net/com/google/guava/guava/26.0-jre/guava-26.0-jre.pom
+Download https://maven.minecraftforge.net/com/google/guava/guava-parent/26.0-jre/guava-parent-26.0-jre.pom
+Download https://maven.minecraftforge.net/com/google/code/gson/gson-parent/2.8.5/gson-parent-2.8.5.pom
 Download https://maven.minecraftforge.net/de/siegmar/fastcsv/1.0.2/fastcsv-1.0.2.pom
+Download https://maven.minecraftforge.net/org/apache/apache/9/apache-9.pom
+Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.pom
 Download https://maven.minecraftforge.net/org/sonatype/oss/oss-parent/9/oss-parent-9.pom
 Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.6.0/maven-artifact-3.6.0.pom
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.pom
 Download https://maven.minecraftforge.net/net/minecraftforge/srgutils/0.2.12/srgutils-0.2.12.pom
-Download https://maven.minecraftforge.net/org/apache/maven/maven/3.6.0/maven-3.6.0.pom
 Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcomponents-client/4.3.3/httpcomponents-client-4.3.3.pom
-Download https://maven.minecraftforge.net/com/github/jponge/lzma-java/1.3/lzma-java-1.3.pom
-Download https://maven.minecraftforge.net/org/apache/maven/maven-parent/33/maven-parent-33.pom
+Download https://maven.minecraftforge.net/com/nothome/javaxdelta/2.0.1/javaxdelta-2.0.1.pom
+Download https://maven.minecraftforge.net/org/apache/maven/maven/3.6.0/maven-3.6.0.pom
 Download https://maven.minecraftforge.net/org/apache/httpcomponents/project/7/project-7.pom
-Download https://maven.minecraftforge.net/org/apache/apache/21/apache-21.pom
+Download https://maven.minecraftforge.net/org/apache/maven/maven-parent/33/maven-parent-33.pom
 Download https://maven.minecraftforge.net/org/apache/apache/13/apache-13.pom
+Download https://maven.minecraftforge.net/org/apache/apache/21/apache-21.pom
 Download https://maven.minecraftforge.net/org/codehaus/groovy/groovy/2.4.12/groovy-2.4.12.pom
 Download https://maven.minecraftforge.net/org/jvnet/localizer/localizer/1.12/localizer-1.12.pom
 Download https://maven.minecraftforge.net/org/jvnet/localizer/localizer-parent/1.12/localizer-parent-1.12.pom
 Download https://maven.minecraftforge.net/trove/trove/1.0.2/trove-1.0.2.pom
-Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.pom
-Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom
 Download https://maven.minecraftforge.net/org/checkerframework/checker-qual/2.5.2/checker-qual-2.5.2.pom
+Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom
+Download https://maven.minecraftforge.net/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.pom
+Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.pom
 Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_parent/2.1.3/error_prone_parent-2.1.3.pom
 Download https://maven.minecraftforge.net/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.pom
-Download https://maven.minecraftforge.net/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.pom
 Download https://maven.minecraftforge.net/org/codehaus/mojo/animal-sniffer-parent/1.14/animal-sniffer-parent-1.14.pom
 Download https://maven.minecraftforge.net/org/codehaus/mojo/mojo-parent/34/mojo-parent-34.pom
 Download https://maven.minecraftforge.net/org/codehaus/codehaus-parent/4/codehaus-parent-4.pom
 Download https://maven.minecraftforge.net/org/codehaus/plexus/plexus-utils/3.1.0/plexus-utils-3.1.0.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.pom
 Download https://maven.minecraftforge.net/org/codehaus/plexus/plexus/4.0/plexus-4.0.pom
-Download https://maven.minecraftforge.net/org/sonatype/forge/forge-parent/10/forge-parent-10.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/47/commons-parent-47.pom
+Download https://maven.minecraftforge.net/org/sonatype/forge/forge-parent/10/forge-parent-10.pom
 Download https://maven.minecraftforge.net/org/apache/apache/19/apache-19.pom
-Download https://maven.minecraftforge.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.pom
 Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.6/commons-codec-1.6.pom
 Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.pom
+Download https://maven.minecraftforge.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/28/commons-parent-28.pom
 Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcomponents-core/4.3.2/httpcomponents-core-4.3.2.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/22/commons-parent-22.pom
-Download https://maven.minecraftforge.net/net/minecraftforge/artifactural/1.0.13/artifactural-1.0.13.jar
 Download https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/3.0.197/ForgeGradle-3.0.197.jar
-Download https://maven.minecraftforge.net/com/cloudbees/diff4j/1.2/diff4j-1.2.jar
 Download https://maven.minecraftforge.net/dev/gradleplugins/gradle-api/4.9/gradle-api-4.9.jar
-Download https://maven.minecraftforge.net/com/github/jponge/lzma-java/1.3/lzma-java-1.3.jar
-Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.jar
+Download https://maven.minecraftforge.net/com/cloudbees/diff4j/1.2/diff4j-1.2.jar
+Download https://maven.minecraftforge.net/net/minecraftforge/artifactural/1.0.13/artifactural-1.0.13.jar
 Download https://maven.minecraftforge.net/com/nothome/javaxdelta/2.0.1/javaxdelta-2.0.1.jar
-Download https://maven.minecraftforge.net/com/google/guava/guava/26.0-jre/guava-26.0-jre.jar
+Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.jar
+Download https://maven.minecraftforge.net/com/github/jponge/lzma-java/1.3/lzma-java-1.3.jar
 Download https://maven.minecraftforge.net/de/siegmar/fastcsv/1.0.2/fastcsv-1.0.2.jar
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar
+Download https://maven.minecraftforge.net/com/google/guava/guava/26.0-jre/guava-26.0-jre.jar
 Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.6.0/maven-artifact-3.6.0.jar
 Download https://maven.minecraftforge.net/net/minecraftforge/srgutils/0.2.12/srgutils-0.2.12.jar
-Download https://maven.minecraftforge.net/trove/trove/1.0.2/trove-1.0.2.jar
-Download https://maven.minecraftforge.net/org/jvnet/localizer/localizer/1.12/localizer-1.12.jar
+Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar
 Download https://maven.minecraftforge.net/org/codehaus/groovy/groovy/2.4.12/groovy-2.4.12.jar
+Download https://maven.minecraftforge.net/org/jvnet/localizer/localizer/1.12/localizer-1.12.jar
+Download https://maven.minecraftforge.net/trove/trove/1.0.2/trove-1.0.2.jar
 Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
 Download https://maven.minecraftforge.net/org/checkerframework/checker-qual/2.5.2/checker-qual-2.5.2.jar
-Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar
-Download https://maven.minecraftforge.net/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
 Download https://maven.minecraftforge.net/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar
+Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar
 Download https://maven.minecraftforge.net/org/codehaus/plexus/plexus-utils/3.1.0/plexus-utils-3.1.0.jar
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.jar
+Download https://maven.minecraftforge.net/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
 Download https://maven.minecraftforge.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar
+Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.jar
+Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar
 Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.6/commons-codec-1.6.jar
 Download https://maven.minecraftforge.net/commons-io/commons-io/2.4/commons-io-2.4.jar
 
@@ -100,13 +100,12 @@ Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/maven-met
 Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/0.2.3.1/legacydev-0.2.3.1.pom
 Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.1/jsr305-3.0.1.pom
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-debug-all/5.2/asm-debug-all-5.2.pom
-Download https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.0.13/mergetool-1.0.13.pom
 Download https://maven.minecraftforge.net/org/jline/jline/3.5.1/jline-3.5.1.pom
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-parent/5.2/asm-parent-5.2.pom
-Download https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.pom
 Download https://maven.minecraftforge.net/org/ow2/ow2/1.3/ow2-1.3.pom
-Download https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.pom
 Download https://maven.minecraftforge.net/org/jline/jline-parent/3.5.1/jline-parent-3.5.1.pom
+Download https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.pom
+Download https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.pom
 Download https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.pom
 Download https://maven.minecraftforge.net/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.pom
 Download https://maven.minecraftforge.net/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.pom
@@ -117,6 +116,7 @@ Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.3/j
 Download https://maven.minecraftforge.net/org/apache/maven/maven/3.5.3/maven-3.5.3.pom
 Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.pom
 Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.pom
+Download https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.0.13/mergetool-1.0.13.pom
 Download https://maven.minecraftforge.net/org/apache/maven/maven-parent/31/maven-parent-31.pom
 Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j/2.15.0/log4j-2.15.0.pom
 Download https://maven.minecraftforge.net/org/apache/logging/logging-parent/3/logging-parent-3.pom
@@ -124,22 +124,22 @@ Download https://maven.minecraftforge.net/org/apache/apache/23/apache-23.pom
 Download https://maven.minecraftforge.net/net/java/dev/jna/platform/3.4.0/platform-3.4.0.pom
 Download https://maven.minecraftforge.net/net/java/dev/jna/jna/4.4.0/jna-4.4.0.pom
 Download https://maven.minecraftforge.net/io/netty/netty-all/4.1.9.Final/netty-all-4.1.9.Final.pom
-Download https://maven.minecraftforge.net/com/google/guava/guava/21.0/guava-21.0.pom
 Download https://maven.minecraftforge.net/io/netty/netty-parent/4.1.9.Final/netty-parent-4.1.9.Final.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.pom
+Download https://maven.minecraftforge.net/com/google/guava/guava/21.0/guava-21.0.pom
 Download https://maven.minecraftforge.net/com/google/guava/guava-parent/21.0/guava-parent-21.0.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/41/commons-parent-41.pom
-Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.10/commons-codec-1.10.pom
-Download https://maven.minecraftforge.net/org/apache/apache/18/apache-18.pom
+Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.pom
 Download https://maven.minecraftforge.net/commons-io/commons-io/2.5/commons-io-2.5.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/35/commons-parent-35.pom
 Download https://maven.minecraftforge.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.pom
+Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.10/commons-codec-1.10.pom
+Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/41/commons-parent-41.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/39/commons-parent-39.pom
 Download https://maven.minecraftforge.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.pom
+Download https://maven.minecraftforge.net/org/apache/apache/18/apache-18.pom
+Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/35/commons-parent-35.pom
 Download https://maven.minecraftforge.net/org/apache/apache/16/apache-16.pom
 Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.0/gson-2.8.0.pom
-Download https://maven.minecraftforge.net/org/apache/apache/15/apache-15.pom
 Download https://maven.minecraftforge.net/com/google/code/gson/gson-parent/2.8.0/gson-parent-2.8.0.pom
+Download https://maven.minecraftforge.net/org/apache/apache/15/apache-15.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.pom
 Download https://maven.minecraftforge.net/it/unimi/dsi/fastutil/7.1.0/fastutil-7.1.0.pom
 Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/33/commons-parent-33.pom
@@ -150,71 +150,71 @@ Download https://maven.minecraftforge.net/org/ow2/asm/asm/6.2/asm-6.2.pom
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-util/6.2/asm-util-6.2.pom
 Download https://maven.minecraftforge.net/org/ow2/ow2/1.5/ow2-1.5.pom
 Download https://maven.minecraftforge.net/org/scala-lang/scala-actors/2.11.0/scala-actors-2.11.0.pom
-Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.pom
 Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.pom
+Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.pom
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/6.2/asm-analysis-6.2.pom
 Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.1/jsr305-3.0.1.jar
 Download https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.0.13/mergetool-1.0.13-forge.jar
 Download https://libraries.minecraft.net/net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar
+Download https://maven.minecraftforge.net/org/jline/jline/3.5.1/jline-3.5.1.jar
 Download https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.jar
 Download https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.jar
+Download https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar
 Download https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-library_2.11/1.0.2_mc/scala-continuations-library_2.11-1.0.2_mc.jar
-Download https://maven.minecraftforge.net/org/jline/jline/3.5.1/jline-3.5.1.jar
 Download https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-plugin_2.11.1/1.0.2_mc/scala-continuations-plugin_2.11.1-1.0.2_mc.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-actors/2.11.0/scala-actors-2.11.0.jar
 Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar
 Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar
+Download https://maven.minecraftforge.net/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
 Download https://libraries.minecraft.net/lzma/lzma/0.0.1/lzma-0.0.1.jar
-Download https://libraries.minecraft.net/java3d/vecmath/1.5.2/vecmath-1.5.2.jar
 Download https://maven.minecraftforge.net/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar
+Download https://libraries.minecraft.net/java3d/vecmath/1.5.2/vecmath-1.5.2.jar
 Download https://maven.minecraftforge.net/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.jar
-Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.jar
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.jar
-Download https://libraries.minecraft.net/com/mojang/patchy/1.3.9/patchy-1.3.9.jar
-Download https://libraries.minecraft.net/oshi-project/oshi-core/1.1/oshi-core-1.1.jar
 Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.5.3/maven-artifact-3.5.3.jar
-Download https://maven.minecraftforge.net/net/java/dev/jna/jna/4.4.0/jna-4.4.0.jar
-Download https://libraries.minecraft.net/com/ibm/icu/icu4j-core-mojang/51.2/icu4j-core-mojang-51.2.jar
-Download https://maven.minecraftforge.net/net/java/dev/jna/platform/3.4.0/platform-3.4.0.jar
-Download https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar
-Download https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar
-Download https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar
-Download https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar
-Download https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar
+Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.jar
+Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.jar
 Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/0.2.3.1/legacydev-0.2.3.1-fatjar.jar
+Download https://libraries.minecraft.net/com/mojang/patchy/1.3.9/patchy-1.3.9.jar
+Download https://maven.minecraftforge.net/net/java/dev/jna/jna/4.4.0/jna-4.4.0.jar
+Download https://maven.minecraftforge.net/net/java/dev/jna/platform/3.4.0/platform-3.4.0.jar
+Download https://libraries.minecraft.net/oshi-project/oshi-core/1.1/oshi-core-1.1.jar
+Download https://libraries.minecraft.net/com/ibm/icu/icu4j-core-mojang/51.2/icu4j-core-mojang-51.2.jar
+Download https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar
+Download https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar
+Download https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar
+Download https://maven.minecraftforge.net/io/netty/netty-all/4.1.9.Final/netty-all-4.1.9.Final.jar
+Download https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar
 Download https://maven.minecraftforge.net/com/google/guava/guava/21.0/guava-21.0.jar
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.jar
 Download https://maven.minecraftforge.net/commons-io/commons-io/2.5/commons-io-2.5.jar
+Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.jar
 Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.10/commons-codec-1.10.jar
 Download https://maven.minecraftforge.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar
 Download https://maven.minecraftforge.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar
-Download https://maven.minecraftforge.net/io/netty/netty-all/4.1.9.Final/netty-all-4.1.9.Final.jar
-Download https://libraries.minecraft.net/com/mojang/authlib/1.5.25/authlib-1.5.25.jar
-Download https://libraries.minecraft.net/com/mojang/realms/1.10.22/realms-1.10.22.jar
 Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
+Download https://libraries.minecraft.net/com/mojang/realms/1.10.22/realms-1.10.22.jar
 Download https://maven.minecraftforge.net/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.jar
+Download https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar
 Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl/2.9.4-nightly-20150209/lwjgl-2.9.4-nightly-20150209.jar
+Download https://maven.minecraftforge.net/it/unimi/dsi/fastutil/7.1.0/fastutil-7.1.0.jar
 Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl_util/2.9.4-nightly-20150209/lwjgl_util-2.9.4-nightly-20150209.jar
 Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-nightly-20150209/lwjgl-platform-2.9.4-nightly-20150209.jar
-Download https://maven.minecraftforge.net/it/unimi/dsi/fastutil/7.1.0/fastutil-7.1.0.jar
 Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-nightly-20150209/lwjgl-platform-2.9.4-nightly-20150209-natives-linux.jar
 Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar
-Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar
 Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar
+Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar
 Download https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3.jar
 Download https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3-natives-linux.jar
+Download https://libraries.minecraft.net/com/mojang/authlib/1.5.25/authlib-1.5.25.jar
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-util/6.2/asm-util-6.2.jar
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/6.2/asm-analysis-6.2.jar
+Download https://maven.minecraftforge.net/org/ow2/asm/asm/6.2/asm-6.2.jar
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-tree/6.2/asm-tree-6.2.jar
 Download https://maven.minecraftforge.net/org/ow2/asm/asm-debug-all/5.2/asm-debug-all-5.2.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm/6.2/asm-6.2.jar
 
 > Task :compileJava
 Setting up MCP environment
@@ -228,39 +228,1133 @@ Executing steps
  > Running 'stripServer'
  > Running 'merge'
 Stopping at requested step: /home/runner/.gradle/caches/forge_gradle/mcp_repo/de/oceanlabs/mcp/mcp_config/1.12.2/joined/merge/output.jar
-[12:03:15] [main/INFO]: Writing debug log file accesstransform.log
-[12:03:15] [main/INFO]: Access Transformer processor running version 1.0.5+4+02b7b69
-[12:03:15] [main/INFO]: Command line arguments [--inJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar, --outJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, --logFile, accesstransform.log, --atFile, /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg]
-[12:03:15] [main/INFO]: Reading from /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar
-[12:03:15] [main/INFO]: Writing to /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
-[12:03:15] [main/INFO]: Transformer file /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg
-[12:03:15] [main/WARN]: Found existing output jar /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, overwriting
-[12:03:17] [main/INFO]: JAR transformation complete /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
+[11:49:41] [main/INFO]: Writing debug log file accesstransform.log
+[11:49:41] [main/INFO]: Access Transformer processor running version 1.0.5+4+02b7b69
+[11:49:41] [main/INFO]: Command line arguments [--inJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar, --outJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, --logFile, accesstransform.log, --atFile, /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg]
+[11:49:41] [main/INFO]: Reading from /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar
+[11:49:41] [main/INFO]: Writing to /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
+[11:49:41] [main/INFO]: Transformer file /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg
+[11:49:41] [main/WARN]: Found existing output jar /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, overwriting
+[11:49:43] [main/INFO]: JAR transformation complete /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
 Creating SRG -> MCP TSRG
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:319: error: cannot find symbol
+        if (Config.nullifyDisablesCasterHealing && entity instanceof EntityPlayer && NullifyEffect.isActive(entity.getUniqueID())) {
+                  ^
+  symbol:   variable nullifyDisablesCasterHealing
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:455: error: cannot find symbol
+        if (!Config.pyroFireballBreaksBlocks && e instanceof EntityLivingBase
+                   ^
+  symbol:   variable pyroFireballBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:584: error: cannot find symbol
+        if (!Config.persistPowersOnDeath) {
+                   ^
+  symbol:   variable persistPowersOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:591: error: cannot find symbol
+                    && (!(inst.getPotion() instanceof BadCompoundVEffect) || Config.persistFailureEffectsOnDeath)) {
+                                                                                   ^
+  symbol:   variable persistFailureEffectsOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:619: error: cannot find symbol
+        if (virus && Config.virusRemovesPowerOnDeath) {
+                           ^
+  symbol:   variable virusRemovesPowerOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ForgeEvents.java:685: error: cannot find symbol
+        if (!Config.luckDropBonus || player == null || event.getWorld().isRemote || event.isSilkTouching()
+                   ^
+  symbol:   variable luckDropBonus
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ExclusivePowers.java:19: error: cannot find symbol
+        return Config.exclusivePowers;
+                     ^
+  symbol:   variable exclusivePowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/util/ExclusivePowers.java:70: error: cannot find symbol
+        claims.expireStale(today(), Config.powerClaimExpiryDays);
+                                          ^
+  symbol:   variable powerClaimExpiryDays
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:152: error: cannot find symbol
+        if (Config.irradiationWeakensSupes && !isIrradiationImmune(power)) {
+                  ^
+  symbol:   variable irradiationWeakensSupes
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:154: error: cannot find symbol
+            if (irradiated != null && irradiated.getAmplifier() >= Config.irradiationWeakenMinLevel) {
+                                                                         ^
+  symbol:   variable irradiationWeakenMinLevel
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:168: error: cannot find symbol
+        if (player && !Config.virusDisablesPlayerPowers) {
+                             ^
+  symbol:   variable virusDisablesPlayerPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:171: error: cannot find symbol
+        if (!player && !Config.virusDisablesMobPowers) {
+                              ^
+  symbol:   variable virusDisablesMobPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:178: error: cannot find symbol
+        return power != null && Config.nullifyKeepsCombatBuffs && Config.isNullifyKept(power);
+                                      ^
+  symbol:   variable nullifyKeepsCombatBuffs
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/HealingEffect.java:49: error: cannot find symbol
+            boolean outOfCombat = now - lastHit >= Config.healingSelfDelayTicks;
+                                                         ^
+  symbol:   variable healingSelfDelayTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/HealingEffect.java:51: error: cannot find symbol
+                player.heal((float) Config.healingSelfPerTick);
+                                          ^
+  symbol:   variable healingSelfPerTick
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:73: error: cannot find symbol
+        double cur = holdDistance.containsKey(uuid) ? holdDistance.get(uuid) : Config.telekinesisHoldDistance;
+                                                                                     ^
+  symbol:   variable telekinesisHoldDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:74: error: cannot find symbol
+        double next = Math.max(Config.telekinesisScrollMinDistance, Math.min(Config.telekinesisScrollMaxDistance, cur + dir));
+                                     ^
+  symbol:   variable telekinesisScrollMinDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:74: error: cannot find symbol
+        double next = Math.max(Config.telekinesisScrollMinDistance, Math.min(Config.telekinesisScrollMaxDistance, cur + dir));
+                                                                                   ^
+  symbol:   variable telekinesisScrollMaxDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:103: error: cannot find symbol
+                Entity target = raycastEntity(player, Config.telekinesisRange);
+                                                            ^
+  symbol:   variable telekinesisRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:107: error: cannot find symbol
+                    holdDistance.put(uuid, Config.telekinesisHoldDistance);
+                                                 ^
+  symbol:   variable telekinesisHoldDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:113: error: cannot find symbol
+                if (e != null && e.isEntityAlive() && e.getDistance(player) <= Config.telekinesisRange * 1.6D) {
+                                                                                     ^
+  symbol:   variable telekinesisRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:133: error: cannot find symbol
+                boolean inLaunchRange = e.getDistance(player) <= Config.telekinesisLaunchRange;
+                                                                       ^
+  symbol:   variable telekinesisLaunchRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:149: error: cannot find symbol
+        if (target instanceof EntityPlayer && !Config.telekinesisGrabsPlayers) {
+                                                     ^
+  symbol:   variable telekinesisGrabsPlayers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:165: error: cannot find symbol
+        double dist = holdDistance.containsKey(player.getUniqueID()) ? holdDistance.get(player.getUniqueID()) : Config.telekinesisHoldDistance;
+                                                                                                                      ^
+  symbol:   variable telekinesisHoldDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:168: error: cannot find symbol
+        Vec3d desired = holdPoint.subtract(center).scale(Config.telekinesisHoldStrength);
+                                                               ^
+  symbol:   variable telekinesisHoldStrength
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:192: error: cannot find symbol
+        double force = Config.telekinesisLaunchForce;
+                             ^
+  symbol:   variable telekinesisLaunchForce
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:204: error: cannot find symbol
+        } else if (Config.telekinesisLaunchDamage > 0.0D && target instanceof EntityLivingBase) {
+                         ^
+  symbol:   variable telekinesisLaunchDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:207: error: cannot find symbol
+            CompoundVEffect.powerHurt(living, DamageSource.causePlayerDamage(player), (float) Config.telekinesisLaunchDamage);
+                                                                                                    ^
+  symbol:   variable telekinesisLaunchDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:224: error: cannot find symbol
+        Vec3d vel = toPlayer.normalize().scale(Math.min(1.2D, dist * Config.telekinesisHoldStrength + 0.3D));
+                                                                           ^
+  symbol:   variable telekinesisHoldStrength
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ExplosiveEffect.java:81: error: cannot find symbol
+            cooldownUntil.put(uuid, world.getTotalWorldTime() + Config.explosiveCooldown);
+                                                                      ^
+  symbol:   variable explosiveCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ExplosiveEffect.java:102: error: cannot find symbol
+        float radius = (float) Config.explosiveBlastRadius;
+                                     ^
+  symbol:   variable explosiveBlastRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ExplosiveEffect.java:111: error: cannot find symbol
+        world.newExplosion(player, player.posX, player.posY + 0.5D, player.posZ, radius, false, Config.explosivePlayerBlockDamage);
+                                                                                                      ^
+  symbol:   variable explosivePlayerBlockDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PetrifyingGazeEffect.java:53: error: cannot find symbol
+        double gazeRange = Config.petrifyingGazeRange;
+                                 ^
+  symbol:   variable petrifyingGazeRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PetrifyingGazeEffect.java:76: error: cannot find symbol
+            if (candidate instanceof EntityPlayer && !Config.petrifyingGazeAffectsPlayers) {
+                                                            ^
+  symbol:   variable petrifyingGazeAffectsPlayers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:43: error: cannot find symbol
+            s.charges = Config.pyroMaxCharges;
+                              ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:61: error: cannot find symbol
+            s.flameWaveCooldownEnd = now + Config.pyroFlameWaveCooldown;
+                                                 ^
+  symbol:   variable pyroFlameWaveCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:91: error: cannot find symbol
+        if (s.charges < Config.pyroMaxCharges) {
+                              ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:93: error: cannot find symbol
+            if (s.regenCounter >= Config.pyroChargeRegenTicks) {
+                                        ^
+  symbol:   variable pyroChargeRegenTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:95: error: cannot find symbol
+                s.charges = Math.min(Config.pyroMaxCharges, s.charges + 1);
+                                           ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:102: error: cannot find symbol
+            ITextComponent line = new TextComponentTranslation("msg.compound_v.fireballs", s.charges, Config.pyroMaxCharges);
+                                                                                                            ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:103: error: cannot find symbol
+            if (s.charges < Config.pyroMaxCharges) {
+                                  ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:104: error: cannot find symbol
+                line.appendText(" ").appendSibling(new TextComponentTranslation("msg.compound_v.fireballs_regen", (Config.pyroChargeRegenTicks - s.regenCounter + 19) / 20));
+                                                                                                                         ^
+  symbol:   variable pyroChargeRegenTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:112: error: cannot find symbol
+        if (!Config.pyroChargeEnabled) {
+                   ^
+  symbol:   variable pyroChargeEnabled
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:129: error: cannot find symbol
+                s.chargeTicks = Math.min(Config.pyroMaxChargeTime, s.chargeTicks + 1);
+                                               ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:137: error: cannot find symbol
+            int count = 1 + (int) (2.0F * ((float) s.chargeTicks / Config.pyroMaxChargeTime));
+                                                                         ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:139: error: cannot find symbol
+            if (s.chargeTicks == Config.pyroMaxChargeTime) {
+                                       ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:155: error: cannot find symbol
+        float chargeFrac = Config.pyroMaxChargeTime <= 0 ? 0.0F : (float) s.chargeTicks / Config.pyroMaxChargeTime;
+                                 ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:155: error: cannot find symbol
+        float chargeFrac = Config.pyroMaxChargeTime <= 0 ? 0.0F : (float) s.chargeTicks / Config.pyroMaxChargeTime;
+                                                                                                ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:157: error: cannot find symbol
+        double speed = lerp(Config.pyroMinSpeed, Config.pyroMaxSpeed, chargeFrac);
+                                  ^
+  symbol:   variable pyroMinSpeed
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:157: error: cannot find symbol
+        double speed = lerp(Config.pyroMinSpeed, Config.pyroMaxSpeed, chargeFrac);
+                                                       ^
+  symbol:   variable pyroMaxSpeed
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:158: error: cannot find symbol
+        float explosion = (float) lerp(Config.pyroMinExplosion, Config.pyroMaxExplosion, chargeFrac);
+                                             ^
+  symbol:   variable pyroMinExplosion
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:158: error: cannot find symbol
+        float explosion = (float) lerp(Config.pyroMinExplosion, Config.pyroMaxExplosion, chargeFrac);
+                                                                      ^
+  symbol:   variable pyroMaxExplosion
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:185: error: cannot find symbol
+        double radius = Config.pyroFlameWaveRadius;
+                              ^
+  symbol:   variable pyroFlameWaveRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:186: error: cannot find symbol
+        float peak = (float) Config.pyroFlameWaveDamage;
+                                   ^
+  symbol:   variable pyroFlameWaveDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:200: error: cannot find symbol
+            target.setFire(Config.pyroFlameWaveFireSeconds);
+                                 ^
+  symbol:   variable pyroFlameWaveFireSeconds
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/SonicScreamEffect.java:90: error: cannot find symbol
+            cooldownUntil.put(uuid, world.getTotalWorldTime() + Config.sonicScreamCooldownTicks);
+                                                                      ^
+  symbol:   variable sonicScreamCooldownTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/SonicScreamEffect.java:115: error: cannot find symbol
+            float dmg = (float) Config.sonicScreamDamage * falloff;
+                                      ^
+  symbol:   variable sonicScreamDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/SonicScreamEffect.java:117: error: cannot find symbol
+                dmg *= (float) Config.sonicScreamPlayerDamageMult;
+                                     ^
+  symbol:   variable sonicScreamPlayerDamageMult
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TeleportEffect.java:37: error: cannot find symbol
+            PowerUtil.msg(player, "msg.compound_v.teleport_cooldown", remaining);
+            ^
+  symbol:   variable PowerUtil
+  location: class TeleportEffect
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/AimlockEffect.java:55: error: cannot find symbol
+        EntityLivingBase target = PowerUtil.getLookTarget(player, Config.aimlockRange);
+                                                                        ^
+  symbol:   variable aimlockRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/AimlockEffect.java:86: error: cannot find symbol
+                && target.getDistance(player) <= Config.aimlockRange * 1.5D) {
+                                                       ^
+  symbol:   variable aimlockRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/AimlockEffect.java:114: error: cannot find symbol
+        double turn = Config.aimlockHomingStrength;
+                            ^
+  symbol:   variable aimlockHomingStrength
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:154: error: cannot find symbol
+        if (player.isSneaking() && Config.chestBlastNovaEnabled) {
+                                         ^
+  symbol:   variable chestBlastNovaEnabled
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:156: error: cannot find symbol
+            state.ticksRemaining = Config.chestBlastNovaChargeTime;
+                                         ^
+  symbol:   variable chestBlastNovaChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:160: error: cannot find symbol
+            state.ticksRemaining = Config.chestBlastChargeTime;
+                                         ^
+  symbol:   variable chestBlastChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:190: error: cannot find symbol
+        int elapsed = Config.chestBlastChargeTime - state.ticksRemaining;
+                            ^
+  symbol:   variable chestBlastChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:191: error: cannot find symbol
+        float chargePercent = (float) elapsed / Config.chestBlastChargeTime;
+                                                      ^
+  symbol:   variable chestBlastChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:214: error: cannot find symbol
+            state.ticksRemaining = Config.chestBlastDuration;
+                                         ^
+  symbol:   variable chestBlastDuration
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:219: error: cannot find symbol
+                float burstDamage = (float) (Config.chestBlastBurstDamage * (1.0D - dist / 8.0D));
+                                                   ^
+  symbol:   variable chestBlastBurstDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:248: error: cannot find symbol
+        double blastRange = Config.chestBlastRange;
+                                  ^
+  symbol:   variable chestBlastRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:269: error: cannot find symbol
+        if (Config.chestBlastBlockedByWalls) {
+                  ^
+  symbol:   variable chestBlastBlockedByWalls
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:269: error: illegal start of type
+        if (Config.chestBlastBlockedByWalls) {
+           ^
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:290: error: cannot find symbol
+        double blockBreakChance = Config.chestBlastBlockBreakChance;
+                                        ^
+  symbol:   variable chestBlastBlockBreakChance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:329: error: cannot find symbol
+                float dmg = (float) Config.chestBlastBeamDamage;
+                                          ^
+  symbol:   variable chestBlastBeamDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:335: error: cannot find symbol
+            if (!alreadyStripped && Config.chestBlastStripsPowers) {
+                                          ^
+  symbol:   variable chestBlastStripsPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:336: error: cannot find symbol
+                boolean canStrip = !target.isPotionActive(ModPotions.INVINCIBLE) || Config.chestBlastStripsInvincible;
+                                                                                          ^
+  symbol:   variable chestBlastStripsInvincible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:337: error: cannot find symbol
+                if (Config.chestBlastShieldBlocksStrip && target.isActiveItemStackBlocking()) {
+                          ^
+  symbol:   variable chestBlastShieldBlocksStrip
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:367: error: cannot find symbol
+            state.cooldownEndTime = world.getTotalWorldTime() + Config.chestBlastCooldown;
+                                                                      ^
+  symbol:   variable chestBlastCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:384: error: cannot find symbol
+        world.destroyBlock(pos, Config.chestBlastBlockBreakDrops);
+                                      ^
+  symbol:   variable chestBlastBlockBreakDrops
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:390: error: cannot find symbol
+        float chargePercent = 1.0F - (float) state.ticksRemaining / Config.chestBlastNovaChargeTime;
+                                                                          ^
+  symbol:   variable chestBlastNovaChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:392: error: cannot find symbol
+        double radius = Config.chestBlastNovaRadius;
+                              ^
+  symbol:   variable chestBlastNovaRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:418: error: cannot find symbol
+        double radius = Config.chestBlastNovaRadius;
+                              ^
+  symbol:   variable chestBlastNovaRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:419: error: cannot find symbol
+        float novaDamage = (float) Config.chestBlastNovaDamage;
+                                         ^
+  symbol:   variable chestBlastNovaDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:420: error: cannot find symbol
+        double knockback = Config.chestBlastNovaKnockback;
+                                 ^
+  symbol:   variable chestBlastNovaKnockback
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:421: error: cannot find symbol
+        float blockPower = Config.chestBlastNovaBreaksBlocks ? (float) Config.chestBlastNovaPower : 0.0F;
+                                 ^
+  symbol:   variable chestBlastNovaBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:421: error: cannot find symbol
+        float blockPower = Config.chestBlastNovaBreaksBlocks ? (float) Config.chestBlastNovaPower : 0.0F;
+                                                                             ^
+  symbol:   variable chestBlastNovaPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:422: error: cannot find symbol
+        world.newExplosion(player, cx, cy, cz, blockPower, false, Config.chestBlastNovaBreaksBlocks);
+                                                                        ^
+  symbol:   variable chestBlastNovaBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:443: error: cannot find symbol
+        state.cooldownEndTime = world.getTotalWorldTime() + Config.chestBlastCooldown;
+                                                                  ^
+  symbol:   variable chestBlastCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/NullifyEffect.java:63: error: cannot find symbol
+        double radius = Config.nullifyRadius;
+                              ^
+  symbol:   variable nullifyRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:84: error: cannot find symbol
+        if (now - lastTick < Config.powerplexDischargeTickRate) {
+                                   ^
+  symbol:   variable powerplexDischargeTickRate
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:91: error: cannot find symbol
+        EntityLivingBase focus = PowerUtil.getLookTarget(player, Config.powerplexFocusRange);
+                                                                       ^
+  symbol:   variable powerplexFocusRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:93: error: cannot find symbol
+            double radius = Config.powerplexDischargeRadius;
+                                  ^
+  symbol:   variable powerplexDischargeRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:94: error: cannot find symbol
+            float damage = (float) Config.powerplexDischargeDamage * percent;
+                                         ^
+  symbol:   variable powerplexDischargeDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:106: error: cannot find symbol
+            float focusDamage = (float) Config.powerplexFocusDamage * percent;
+                                              ^
+  symbol:   variable powerplexFocusDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledExplosionEffect.java:55: error: cannot find symbol
+        float power = (float) Config.uncontrolledExplosionPower;
+                                    ^
+  symbol:   variable uncontrolledExplosionPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledExplosionEffect.java:58: error: cannot find symbol
+        entity.world.newExplosion(null, x, y, z, power, false, Config.uncontrolledExplosionBreaksBlocks);
+                                                                     ^
+  symbol:   variable uncontrolledExplosionBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledTeleportEffect.java:17: error: cannot find symbol
+        int interval = Math.max(1, Config.uncontrolledTeleportInterval);
+                                         ^
+  symbol:   variable uncontrolledTeleportInterval
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledTeleportEffect.java:23: error: cannot find symbol
+        if (entity.getRNG().nextDouble() >= Config.uncontrolledTeleportChance) {
+                                                  ^
+  symbol:   variable uncontrolledTeleportChance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/MimicEffect.java:60: error: cannot find symbol
+        player.addPotionEffect(new PotionEffect(targetEffect.getPotion(), Config.mimicDuration, targetEffect.getAmplifier(), false, false));
+                                                                                ^
+  symbol:   variable mimicDuration
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/item/V1Item.java:121: error: cannot find symbol
+            if (Config.powerCapBlocksUpgrades && ExclusivePowers.enabled() && entity instanceof EntityPlayerMP
+                      ^
+  symbol:   variable powerCapBlocksUpgrades
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/item/CompoundVItem.java:223: error: cannot find symbol
+        if ("FAILURE".equalsIgnoreCase(Config.exclusiveFallbackMode)) {
+                                             ^
+  symbol:   variable exclusiveFallbackMode
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:214: error: cannot find symbol
+            persistPowersOnDeath = cfg.getBoolean("persistPowersOnDeath", sy, false, "Whether Compound V powers persist through death");
+            ^
+  symbol:   variable persistPowersOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:215: error: cannot find symbol
+            persistFailureEffectsOnDeath = cfg.getBoolean("persistFailureEffectsOnDeath", sy, false, "If persistPowersOnDeath is on, also keep failure effects after death");
+            ^
+  symbol:   variable persistFailureEffectsOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:216: error: cannot find symbol
+            virusRemovesPowerOnDeath = cfg.getBoolean("virusRemovesPowerOnDeath", sy, true, "If persistPowersOnDeath is on and the player has the virus, dying removes one power");
+            ^
+  symbol:   variable virusRemovesPowerOnDeath
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:217: error: cannot find symbol
+            exclusivePowers = cfg.getBoolean("exclusivePowers", sy, false, "If true, each power can be held by a limited number of players at once (see maxPlayersWithPower.*)");
+            ^
+  symbol:   variable exclusivePowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:218: error: cannot find symbol
+            powerClaimExpiryDays = cfg.getInt("powerClaimExpiryDays", sy, -1, -1, 3650, "Days after which an offline player's claim on a power expires (-1 = never)");
+            ^
+  symbol:   variable powerClaimExpiryDays
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:219: error: cannot find symbol
+            exclusiveFallbackMode = cfg.getString("exclusiveFallbackMode", sy, "POWER", "What a player gets when every power is taken: POWER (the fallback power) or FAILURE (a failure effect)", new String[] {"POWER", "FAILURE"});
+            ^
+  symbol:   variable exclusiveFallbackMode
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:220: error: cannot find symbol
+            exclusiveFallbackPower = cfg.getString("exclusiveFallbackPower", sy, "generic", "Power given when exclusiveFallbackMode is POWER (effect id, namespace optional)");
+            ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:221: error: cannot find symbol
+            powerCapBlocksUpgrades = cfg.getBoolean("powerCapBlocksUpgrades", sy, true, "If true, a V1 power-to-power upgrade is blocked when the target power is already at its cap");
+            ^
+  symbol:   variable powerCapBlocksUpgrades
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:222: error: cannot find symbol
+            nullifyKeepsCombatBuffs = cfg.getBoolean("nullifyKeepsCombatBuffs", sy, false, "If true, a nullification field leaves the powers in nullifyKeptPowers working");
+            ^
+  symbol:   variable nullifyKeepsCombatBuffs
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:223: error: cannot find symbol
+            nullifyKept.clear();
+            ^
+  symbol:   variable nullifyKept
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:225: error: cannot find symbol
+                nullifyKept.add(stripNamespace(id));
+                ^
+  symbol:   variable nullifyKept
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:227: error: cannot find symbol
+            nullifyDisablesCasterHealing = cfg.getBoolean("nullifyDisablesCasterHealing", sy, false, "If true, the player projecting a nullification field cannot naturally regenerate while it is active");
+            ^
+  symbol:   variable nullifyDisablesCasterHealing
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:228: error: cannot find symbol
+            nullifyRadius = d(cfg, sy, "nullifyRadius", 10.0, 1.0, 64.0, "Radius (in blocks) of the nullification aura");
+            ^
+  symbol:   variable nullifyRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:229: error: cannot find symbol
+            virusDisablesPlayerPowers = cfg.getBoolean("virusDisablesPlayerPowers", sy, true, "Whether the Virus effect switches off a player's powers");
+            ^
+  symbol:   variable virusDisablesPlayerPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:230: error: cannot find symbol
+            virusDisablesMobPowers = cfg.getBoolean("virusDisablesMobPowers", sy, true, "Whether the Virus effect switches off a mob's powers");
+            ^
+  symbol:   variable virusDisablesMobPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:231: error: cannot find symbol
+            irradiationWeakensSupes = cfg.getBoolean("irradiationWeakensSupes", sy, false, "If true, enough irradiation switches off powers");
+            ^
+  symbol:   variable irradiationWeakensSupes
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:232: error: cannot find symbol
+            irradiationWeakenMinLevel = cfg.getInt("irradiationWeakenMinLevel", sy, 1, 0, 10, "Minimum Irradiated level (0 = first level) that switches off powers when irradiationWeakensSupes is on");
+            ^
+  symbol:   variable irradiationWeakenMinLevel
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:233: error: cannot find symbol
+            irradiationImmune.clear();
+            ^
+  symbol:   variable irradiationImmune
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:235: error: cannot find symbol
+                irradiationImmune.add(stripNamespace(id));
+                ^
+  symbol:   variable irradiationImmune
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:237: error: cannot find symbol
+            luckDropBonus = cfg.getBoolean("luckDropBonus", sy, true, "Luck gives extra drops when mining (random bonus up to the Luck level; not with Fortune or Silk Touch tools)");
+            ^
+  symbol:   variable luckDropBonus
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:238: error: cannot find symbol
+            powerCaps.clear();
+            ^
+  symbol:   variable powerCaps
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:239: error: cannot find symbol
+            for (String name : ALL_POWER_NAMES) {
+                               ^
+  symbol:   variable ALL_POWER_NAMES
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:240: error: cannot find symbol
+                powerCaps.put(name, cfg.getInt("maxPlayersWithPower." + name, "powercaps", -1, -1, Integer.MAX_VALUE,
+                ^
+  symbol:   variable powerCaps
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:245: error: cannot find symbol
+            hudVisible = cfg.getBoolean("hudVisible", h, true, "Show the power info panel on screen (can also be toggled in game with the HUD key)");
+            ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:246: error: cannot find symbol
+            hudCorner = cfg.getString("hudCorner", h, "TOP_LEFT", "Where the panel is drawn", new String[] {"TOP_LEFT", "TOP_RIGHT", "BOTTOM_LEFT", "BOTTOM_RIGHT"});
+            ^
+  symbol:   variable hudCorner
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:247: error: cannot find symbol
+            hudScale = d(cfg, h, "hudScale", 1.0, 0.5, 2.0, "Size of the panel text");
+            ^
+  symbol:   variable hudScale
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:250: error: cannot find symbol
+            mimicDuration = cfg.getInt("mimicDuration", np, 600, 20, Integer.MAX_VALUE, "Duration (in ticks) of a power copied with Mimic (600 = 30 seconds)");
+            ^
+  symbol:   variable mimicDuration
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:251: error: cannot find symbol
+            aimlockHomingStrength = d(cfg, np, "aimlockHomingStrength", 0.25, 0.0, 1.0, "How aggressively homing projectiles turn toward the locked target each tick (0 = none, 1 = instant)");
+            ^
+  symbol:   variable aimlockHomingStrength
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:252: error: cannot find symbol
+            aimlockRange = d(cfg, np, "aimlockRange", 96.0, 1.0, 512.0, "Maximum range at which Aimlock can lock onto a target");
+            ^
+  symbol:   variable aimlockRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:253: error: cannot find symbol
+            chestBlastBeamDamage = d(cfg, np, "chestBlastBeamDamage", 3.0, 0.0, 1000.0, "Damage per tick of the Chest Blast beam");
+            ^
+  symbol:   variable chestBlastBeamDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:254: error: cannot find symbol
+            chestBlastBlockBreakChance = d(cfg, np, "chestBlastBlockBreakChance", 0.0, 0.0, 1.0, "Chance per tick per block of the beam destroying blocks (0 = disabled; values above 0 cause lag)");
+            ^
+  symbol:   variable chestBlastBlockBreakChance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:255: error: cannot find symbol
+            chestBlastBlockBreakDrops = cfg.getBoolean("chestBlastBlockBreakDrops", np, false, "Whether beam block breaking drops items");
+            ^
+  symbol:   variable chestBlastBlockBreakDrops
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:256: error: cannot find symbol
+            chestBlastBlockedByWalls = cfg.getBoolean("chestBlastBlockedByWalls", np, true, "Whether walls stop the Chest Blast beam");
+            ^
+  symbol:   variable chestBlastBlockedByWalls
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:257: error: cannot find symbol
+            chestBlastBurstDamage = d(cfg, np, "chestBlastBurstDamage", 8.0, 0.0, 1000.0, "Max damage of the initial Chest Blast burst at point blank");
+            ^
+  symbol:   variable chestBlastBurstDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:258: error: cannot find symbol
+            chestBlastChargeTime = cfg.getInt("chestBlastChargeTime", np, 200, 20, Integer.MAX_VALUE, "Charge-up time (ticks) before the Chest Blast fires (200 = 10 s)");
+            ^
+  symbol:   variable chestBlastChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:259: error: cannot find symbol
+            chestBlastCooldown = cfg.getInt("chestBlastCooldown", np, 1200, 0, Integer.MAX_VALUE, "Cooldown (ticks) after the Chest Blast ends (1200 = 60 s)");
+            ^
+  symbol:   variable chestBlastCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:260: error: cannot find symbol
+            chestBlastDuration = cfg.getInt("chestBlastDuration", np, 80, 20, Integer.MAX_VALUE, "Duration (ticks) of the beam (80 = 4 s)");
+            ^
+  symbol:   variable chestBlastDuration
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:261: error: cannot find symbol
+            chestBlastNovaBreaksBlocks = cfg.getBoolean("chestBlastNovaBreaksBlocks", np, true, "Whether the nova destroys blocks");
+            ^
+  symbol:   variable chestBlastNovaBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:262: error: cannot find symbol
+            chestBlastNovaChargeTime = cfg.getInt("chestBlastNovaChargeTime", np, 200, 0, Integer.MAX_VALUE, "Charge time (ticks) of the nova (sneak + key)");
+            ^
+  symbol:   variable chestBlastNovaChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:263: error: cannot find symbol
+            chestBlastNovaDamage = d(cfg, np, "chestBlastNovaDamage", 15.0, 0.0, 100.0, "Damage of the nova");
+            ^
+  symbol:   variable chestBlastNovaDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:264: error: cannot find symbol
+            chestBlastNovaEnabled = cfg.getBoolean("chestBlastNovaEnabled", np, true, "If true, sneak + key triggers the nova; if false it fires the normal beam");
+            ^
+  symbol:   variable chestBlastNovaEnabled
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:265: error: cannot find symbol
+            chestBlastNovaKnockback = d(cfg, np, "chestBlastNovaKnockback", 2.5, 0.0, 10.0, "Knockback of the nova");
+            ^
+  symbol:   variable chestBlastNovaKnockback
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:266: error: cannot find symbol
+            chestBlastNovaPower = d(cfg, np, "chestBlastNovaPower", 10.0, 0.0, 50.0, "Explosion power of the nova (TNT is 4.0)");
+            ^
+  symbol:   variable chestBlastNovaPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:267: error: cannot find symbol
+            chestBlastNovaRadius = d(cfg, np, "chestBlastNovaRadius", 8.0, 2.0, 32.0, "Radius of the nova");
+            ^
+  symbol:   variable chestBlastNovaRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:268: error: cannot find symbol
+            chestBlastRange = cfg.getInt("chestBlastRange", np, 32, 8, 256, "Range (blocks) of the Chest Blast beam");
+            ^
+  symbol:   variable chestBlastRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:269: error: cannot find symbol
+            chestBlastShieldBlocksStrip = cfg.getBoolean("chestBlastShieldBlocksStrip", np, true, "A blocking shield stops the beam from stripping powers");
+            ^
+  symbol:   variable chestBlastShieldBlocksStrip
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:270: error: cannot find symbol
+            chestBlastStripsInvincible = cfg.getBoolean("chestBlastStripsInvincible", np, true, "Whether the beam can strip Invincibility");
+            ^
+  symbol:   variable chestBlastStripsInvincible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:271: error: cannot find symbol
+            chestBlastStripsPowers = cfg.getBoolean("chestBlastStripsPowers", np, true, "Whether the beam strips powers from what it hits");
+            ^
+  symbol:   variable chestBlastStripsPowers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:272: error: cannot find symbol
+            explosiveBlastRadius = d(cfg, np, "explosiveBlastRadius", 4.0, 1.0, 20.0, "Blast radius of the Explosive power (creeper is 3.0)");
+            ^
+  symbol:   variable explosiveBlastRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:273: error: cannot find symbol
+            explosiveCooldown = cfg.getInt("explosiveCooldown", np, 600, 0, Integer.MAX_VALUE, "Cooldown (ticks) for Explosive (600 = 30 s)");
+            ^
+  symbol:   variable explosiveCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:274: error: cannot find symbol
+            explosivePlayerBlockDamage = cfg.getBoolean("explosivePlayerBlockDamage", np, true, "Whether the player's Explosive power destroys blocks");
+            ^
+  symbol:   variable explosivePlayerBlockDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:275: error: cannot find symbol
+            healingSelfDelayTicks = cfg.getInt("healingSelfDelayTicks", np, 50, 0, 600, "Ticks without damage before self-healing (sneak + hold) starts");
+            ^
+  symbol:   variable healingSelfDelayTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:276: error: cannot find symbol
+            healingSelfPerTick = d(cfg, np, "healingSelfPerTick", 0.2, 0.0, 20.0, "Self-heal rate in HP per tick");
+            ^
+  symbol:   variable healingSelfPerTick
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:277: error: cannot find symbol
+            petrifyingGazeAffectsPlayers = cfg.getBoolean("petrifyingGazeAffectsPlayers", np, true, "Whether Petrifying Gaze can freeze other players");
+            ^
+  symbol:   variable petrifyingGazeAffectsPlayers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:278: error: cannot find symbol
+            petrifyingGazeRange = d(cfg, np, "petrifyingGazeRange", 40.0, 5.0, 128.0, "Range (blocks) of Petrifying Gaze");
+            ^
+  symbol:   variable petrifyingGazeRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:279: error: cannot find symbol
+            powerplexDischargeDamage = d(cfg, np, "powerplexDischargeDamage", 2.0, 0.0, 50.0, "Power Absorption: burst damage at full charge");
+            ^
+  symbol:   variable powerplexDischargeDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:280: error: cannot find symbol
+            powerplexDischargeRadius = d(cfg, np, "powerplexDischargeRadius", 5.0, 1.0, 32.0, "Power Absorption: burst radius");
+            ^
+  symbol:   variable powerplexDischargeRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:281: error: cannot find symbol
+            powerplexDischargeTickRate = cfg.getInt("powerplexDischargeTickRate", np, 4, 1, 40, "Power Absorption: ticks between discharge pulses");
+            ^
+  symbol:   variable powerplexDischargeTickRate
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:282: error: cannot find symbol
+            powerplexFocusDamage = d(cfg, np, "powerplexFocusDamage", 8.0, 0.0, 100.0, "Power Absorption: damage per pulse to a focused target");
+            ^
+  symbol:   variable powerplexFocusDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:283: error: cannot find symbol
+            powerplexFocusRange = d(cfg, np, "powerplexFocusRange", 12.0, 1.0, 48.0, "Power Absorption: max range to acquire a focused target");
+            ^
+  symbol:   variable powerplexFocusRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:284: error: cannot find symbol
+            pyroChargeEnabled = cfg.getBoolean("pyroChargeEnabled", np, true, "Hold to charge fireballs (if false, one fireball per press)");
+            ^
+  symbol:   variable pyroChargeEnabled
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:285: error: cannot find symbol
+            pyroChargeRegenTicks = cfg.getInt("pyroChargeRegenTicks", np, 40, 1, Integer.MAX_VALUE, "Ticks to regenerate one stored fireball");
+            ^
+  symbol:   variable pyroChargeRegenTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:286: error: cannot find symbol
+            pyroFlameWaveCooldown = cfg.getInt("pyroFlameWaveCooldown", np, 50, 0, Integer.MAX_VALUE, "Cooldown (ticks) of the flame wave");
+            ^
+  symbol:   variable pyroFlameWaveCooldown
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:287: error: cannot find symbol
+            pyroFlameWaveDamage = d(cfg, np, "pyroFlameWaveDamage", 8.0, 0.0, 100.0, "Peak damage of the flame wave");
+            ^
+  symbol:   variable pyroFlameWaveDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:288: error: cannot find symbol
+            pyroFlameWaveFireSeconds = cfg.getInt("pyroFlameWaveFireSeconds", np, 6, 0, 120, "Seconds mobs caught in the flame wave burn");
+            ^
+  symbol:   variable pyroFlameWaveFireSeconds
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:289: error: cannot find symbol
+            pyroFlameWaveRadius = d(cfg, np, "pyroFlameWaveRadius", 6.0, 1.0, 32.0, "Radius of the sneak + key flame wave");
+            ^
+  symbol:   variable pyroFlameWaveRadius
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:290: error: cannot find symbol
+            pyroMaxChargeTime = cfg.getInt("pyroMaxChargeTime", np, 40, 1, Integer.MAX_VALUE, "Ticks to fully charge a fireball");
+            ^
+  symbol:   variable pyroMaxChargeTime
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:291: error: cannot find symbol
+            pyroMaxCharges = cfg.getInt("pyroMaxCharges", np, 3, 1, 64, "Maximum fireballs stored");
+            ^
+  symbol:   variable pyroMaxCharges
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:292: error: cannot find symbol
+            pyroMaxExplosion = d(cfg, np, "pyroMaxExplosion", 4.0, 0.0, 50.0, "Explosion power of a fully charged fireball");
+            ^
+  symbol:   variable pyroMaxExplosion
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:293: error: cannot find symbol
+            pyroMaxSpeed = d(cfg, np, "pyroMaxSpeed", 2.5, 0.1, 10.0, "Speed of a fully charged fireball");
+            ^
+  symbol:   variable pyroMaxSpeed
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:294: error: cannot find symbol
+            pyroMinExplosion = d(cfg, np, "pyroMinExplosion", 1.0, 0.0, 50.0, "Explosion power of a tapped fireball");
+            ^
+  symbol:   variable pyroMinExplosion
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:295: error: cannot find symbol
+            pyroMinSpeed = d(cfg, np, "pyroMinSpeed", 1.2, 0.1, 10.0, "Speed of a tapped fireball");
+            ^
+  symbol:   variable pyroMinSpeed
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:296: error: cannot find symbol
+            pyroFireballBreaksBlocks = cfg.getBoolean("pyroFireballBreaksBlocks", np, true, "Whether fireball explosions destroy blocks");
+            ^
+  symbol:   variable pyroFireballBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:297: error: cannot find symbol
+            sonicScreamCooldownTicks = cfg.getInt("sonicScreamCooldownTicks", np, 300, 0, 12000, "Sonic Scream cooldown (ticks)");
+            ^
+  symbol:   variable sonicScreamCooldownTicks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:298: error: cannot find symbol
+            sonicScreamDamage = d(cfg, np, "sonicScreamDamage", 10.0, 0.0, 100.0, "Sonic Scream damage");
+            ^
+  symbol:   variable sonicScreamDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:299: error: cannot find symbol
+            sonicScreamPlayerDamageMult = d(cfg, np, "sonicScreamPlayerDamageMult", 0.5, 0.0, 1.0, "Sonic Scream damage multiplier against players");
+            ^
+  symbol:   variable sonicScreamPlayerDamageMult
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:300: error: cannot find symbol
+            telekinesisGrabsPlayers = cfg.getBoolean("telekinesisGrabsPlayers", np, true, "Whether Telekinesis can grab other players");
+            ^
+  symbol:   variable telekinesisGrabsPlayers
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:301: error: cannot find symbol
+            telekinesisHoldDistance = d(cfg, np, "telekinesisHoldDistance", 4.0, 1.0, 32.0, "How far in front of you a held entity floats");
+            ^
+  symbol:   variable telekinesisHoldDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:302: error: cannot find symbol
+            telekinesisHoldStrength = d(cfg, np, "telekinesisHoldStrength", 0.4, 0.05, 2.0, "How snappily a held entity follows your aim");
+            ^
+  symbol:   variable telekinesisHoldStrength
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:303: error: cannot find symbol
+            telekinesisLaunchDamage = d(cfg, np, "telekinesisLaunchDamage", 4.0, 0.0, 100.0, "Damage to a launched entity (0 = none)");
+            ^
+  symbol:   variable telekinesisLaunchDamage
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:304: error: cannot find symbol
+            telekinesisLaunchForce = d(cfg, np, "telekinesisLaunchForce", 2.5, 0.0, 20.0, "Speed given to a launched entity");
+            ^
+  symbol:   variable telekinesisLaunchForce
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:305: error: cannot find symbol
+            telekinesisLaunchRange = d(cfg, np, "telekinesisLaunchRange", 5.0, 1.0, 32.0, "A held entity is launched only if reeled within this distance, otherwise dropped");
+            ^
+  symbol:   variable telekinesisLaunchRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:306: error: cannot find symbol
+            telekinesisRange = d(cfg, np, "telekinesisRange", 48.0, 1.0, 256.0, "Max distance at which Telekinesis can grab");
+            ^
+  symbol:   variable telekinesisRange
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:307: error: cannot find symbol
+            telekinesisScrollMaxDistance = d(cfg, np, "telekinesisScrollMaxDistance", 32.0, 1.0, 256.0, "Maximum hold distance reachable with the mouse wheel");
+            ^
+  symbol:   variable telekinesisScrollMaxDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:308: error: cannot find symbol
+            telekinesisScrollMinDistance = d(cfg, np, "telekinesisScrollMinDistance", 2.0, 1.0, 64.0, "Minimum hold distance reachable with the mouse wheel");
+            ^
+  symbol:   variable telekinesisScrollMinDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:309: error: cannot find symbol
+            uncontrolledExplosionBreaksBlocks = cfg.getBoolean("uncontrolledExplosionBreaksBlocks", np, true, "Whether the Uncontrolled Explosion failure destroys blocks");
+            ^
+  symbol:   variable uncontrolledExplosionBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:310: error: cannot find symbol
+            uncontrolledTeleportChance = d(cfg, np, "uncontrolledTeleportChance", 0.015, 0.0, 1.0, "Chance per check that the Uncontrolled Teleport failure teleports you (set 1.0 to test it)");
+            ^
+  symbol:   variable uncontrolledTeleportChance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:311: error: cannot find symbol
+            uncontrolledTeleportInterval = cfg.getInt("uncontrolledTeleportInterval", np, 80, 1, 12000, "Ticks between Uncontrolled Teleport checks (set 20 to test it)");
+            ^
+  symbol:   variable uncontrolledTeleportInterval
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:312: error: cannot find symbol
+            uncontrolledExplosionPower = d(cfg, np, "uncontrolledExplosionPower", 6.0, 0.0, 50.0, "Explosion power of the Uncontrolled Explosion failure (TNT is 4.0)");
+            ^
+  symbol:   variable uncontrolledExplosionPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:313: error: cannot find symbol
+            hudConfig = cfg;
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:415: error: cannot find symbol
+        return nullifyKept.contains(nameOf(power));
+               ^
+  symbol:   variable nullifyKept
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:419: error: cannot find symbol
+        return irradiationImmune.contains(nameOf(power));
+               ^
+  symbol:   variable irradiationImmune
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:424: error: cannot find symbol
+        Integer cap = power == null ? null : powerCaps.get(nameOf(power));
+                                             ^
+  symbol:   variable powerCaps
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
+        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
+                                                    ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
+        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
+                                                                                           ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:431: error: cannot find symbol
+                : "compound_v:" + exclusiveFallbackPower);
+                                  ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:436: error: cannot find symbol
+        hudVisible = visible;
+        ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:437: error: cannot find symbol
+        if (hudConfig != null) {
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:438: error: cannot find symbol
+            hudConfig.get("hud", "hudVisible", true).set(visible);
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:439: error: cannot find symbol
+            hudConfig.save();
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:37: error: cannot find symbol
+        if (!Config.hudVisible || mc.player == null || mc.gameSettings.hideGUI || mc.gameSettings.showDebugInfo) {
+                   ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:45: error: cannot find symbol
+        float scale = (float) Config.hudScale;
+                                    ^
+  symbol:   variable hudScale
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
+        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
+                              ^
+  symbol:   variable hudCorner
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
+        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
+                                                                      ^
+  symbol:   variable hudCorner
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:59: error: cannot find symbol
+            Config.setHudVisible(!Config.hudVisible);
+                                        ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:60: error: cannot find symbol
+            PowerUtil.msg(player, Config.hudVisible ? "msg.compound_v.hud_on" : "msg.compound_v.hud_off");
+                                        ^
+  symbol:   variable hudVisible
+  location: class Config
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: /home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/registry/CompoundVEffectMatrix.java uses unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
+207 errors
 
-> Task :processResources
-> Task :classes
-> Task :jar
-> Task :downloadMcpConfig
-> Task :extractSrg
-> Task :createMcpToSrg
-> Task :reobfJar
-> Task :assemble
-> Task :compileTestJava NO-SOURCE
-> Task :processTestResources NO-SOURCE
-> Task :testClasses UP-TO-DATE
-> Task :test NO-SOURCE
-> Task :check UP-TO-DATE
-> Task :build
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeActions(ExecuteActionsTaskExecuter.java:110)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.OutputDirectoryCreatingTaskExecuter.execute(OutputDirectoryCreatingTaskExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipUpToDateTaskExecuter.execute(SkipUpToDateTaskExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskOutputCachingStateExecuter.execute(ResolveTaskOutputCachingStateExecuter.java:54)
+	at org.gradle.api.internal.tasks.execution.ValidatingTaskExecuter.execute(ValidatingTaskExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.SkipEmptySourceFilesTaskExecuter.execute(SkipEmptySourceFilesTaskExecuter.java:101)
+	at org.gradle.api.internal.tasks.execution.FinalizeInputFilePropertiesTaskExecuter.execute(FinalizeInputFilePropertiesTaskExecuter.java:44)
+	at org.gradle.api.internal.tasks.execution.CleanupStaleOutputsExecuter.execute(CleanupStaleOutputsExecuter.java:91)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskArtifactStateTaskExecuter.execute(ResolveTaskArtifactStateTaskExecuter.java:62)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:54)
+	at org.gradle.api.internal.tasks.execution.ExecuteAtMostOnceTaskExecuter.execute(ExecuteAtMostOnceTaskExecuter.java:43)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:34)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.run(EventFiringTaskExecuter.java:51)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:46)
+	at org.gradle.execution.taskgraph.LocalTaskInfoExecutor.execute(LocalTaskInfoExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareWorkItemExecutor.execute(DefaultTaskExecutionGraph.java:273)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareWorkItemExecutor.execute(DefaultTaskExecutionGraph.java:258)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker$1.execute(DefaultTaskPlanExecutor.java:135)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker$1.execute(DefaultTaskPlanExecutor.java:130)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.execute(DefaultTaskPlanExecutor.java:200)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.executeWithWork(DefaultTaskPlanExecutor.java:191)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.run(DefaultTaskPlanExecutor.java:130)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:63)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:46)
+	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:55)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:36)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:100)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:49)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:35)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompilerSupport.execute(CleaningJavaCompilerSupport.java:40)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompilerSupport.execute(CleaningJavaCompilerSupport.java:27)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:156)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:141)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:113)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:73)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:50)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:39)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:26)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter$1.run(ExecuteActionsTaskExecuter.java:131)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeAction(ExecuteActionsTaskExecuter.java:120)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeActions(ExecuteActionsTaskExecuter.java:99)
+	... 31 more
+
+
+* Get more help at https://help.gradle.org
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 5.0.
 Use '--warning-mode all' to show the individual deprecation warnings.
 See https://docs.gradle.org/4.9/userguide/command_line_interface.html#sec:command_line_warnings
 
-BUILD SUCCESSFUL in 52s
-7 actionable tasks: 7 executed
-EXIT CODE: 0
+BUILD FAILED in 56s
+1 actionable task: 1 executed
+EXIT CODE: 1

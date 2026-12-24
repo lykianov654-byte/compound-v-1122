@@ -1,200 +1,200 @@
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcomponents-core/4.3.2/httpcomponents-core-4.3.2.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/22/commons-parent-22.pom
-Download https://maven.minecraftforge.net/net/minecraftforge/artifactural/1.0.13/artifactural-1.0.13.jar
-Download https://maven.minecraftforge.net/net/minecraftforge/gradle/ForgeGradle/3.0.197/ForgeGradle-3.0.197.jar
-Download https://maven.minecraftforge.net/com/cloudbees/diff4j/1.2/diff4j-1.2.jar
-Download https://maven.minecraftforge.net/dev/gradleplugins/gradle-api/4.9/gradle-api-4.9.jar
-Download https://maven.minecraftforge.net/com/github/jponge/lzma-java/1.3/lzma-java-1.3.jar
-Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.5/gson-2.8.5.jar
-Download https://maven.minecraftforge.net/com/nothome/javaxdelta/2.0.1/javaxdelta-2.0.1.jar
-Download https://maven.minecraftforge.net/com/google/guava/guava/26.0-jre/guava-26.0-jre.jar
-Download https://maven.minecraftforge.net/de/siegmar/fastcsv/1.0.2/fastcsv-1.0.2.jar
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpclient/4.3.3/httpclient-4.3.3.jar
-Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.6.0/maven-artifact-3.6.0.jar
-Download https://maven.minecraftforge.net/net/minecraftforge/srgutils/0.2.12/srgutils-0.2.12.jar
-Download https://maven.minecraftforge.net/trove/trove/1.0.2/trove-1.0.2.jar
-Download https://maven.minecraftforge.net/org/jvnet/localizer/localizer/1.12/localizer-1.12.jar
-Download https://maven.minecraftforge.net/org/codehaus/groovy/groovy/2.4.12/groovy-2.4.12.jar
-Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
-Download https://maven.minecraftforge.net/org/checkerframework/checker-qual/2.5.2/checker-qual-2.5.2.jar
-Download https://maven.minecraftforge.net/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar
-Download https://maven.minecraftforge.net/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar
-Download https://maven.minecraftforge.net/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar
-Download https://maven.minecraftforge.net/org/codehaus/plexus/plexus-utils/3.1.0/plexus-utils-3.1.0.jar
-Download https://maven.minecraftforge.net/org/apache/httpcomponents/httpcore/4.3.2/httpcore-4.3.2.jar
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.jar
-Download https://maven.minecraftforge.net/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar
-Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.6/commons-codec-1.6.jar
-Download https://maven.minecraftforge.net/commons-io/commons-io/2.4/commons-io-2.4.jar
-
-> Configure project :
-New Dep: net.minecraftforge:forge:1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12
-
-Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/maven-metadata.xml
-Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/0.2.3.1/legacydev-0.2.3.1.pom
-Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.1/jsr305-3.0.1.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-debug-all/5.2/asm-debug-all-5.2.pom
-Download https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.0.13/mergetool-1.0.13.pom
-Download https://maven.minecraftforge.net/org/jline/jline/3.5.1/jline-3.5.1.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-parent/5.2/asm-parent-5.2.pom
-Download https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.pom
-Download https://maven.minecraftforge.net/org/ow2/ow2/1.3/ow2-1.3.pom
-Download https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.pom
-Download https://maven.minecraftforge.net/org/jline/jline-parent/3.5.1/jline-parent-3.5.1.pom
-Download https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.pom
-Download https://maven.minecraftforge.net/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.pom
-Download https://maven.minecraftforge.net/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.pom
-Download https://maven.minecraftforge.net/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.pom
-Download https://maven.minecraftforge.net/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.pom
-Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.5.3/maven-artifact-3.5.3.pom
-Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.3/jopt-simple-5.0.3.pom
-Download https://maven.minecraftforge.net/org/apache/maven/maven/3.5.3/maven-3.5.3.pom
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.pom
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.pom
-Download https://maven.minecraftforge.net/org/apache/maven/maven-parent/31/maven-parent-31.pom
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j/2.15.0/log4j-2.15.0.pom
-Download https://maven.minecraftforge.net/org/apache/logging/logging-parent/3/logging-parent-3.pom
-Download https://maven.minecraftforge.net/org/apache/apache/23/apache-23.pom
-Download https://maven.minecraftforge.net/net/java/dev/jna/platform/3.4.0/platform-3.4.0.pom
-Download https://maven.minecraftforge.net/net/java/dev/jna/jna/4.4.0/jna-4.4.0.pom
-Download https://maven.minecraftforge.net/io/netty/netty-all/4.1.9.Final/netty-all-4.1.9.Final.pom
-Download https://maven.minecraftforge.net/com/google/guava/guava/21.0/guava-21.0.pom
-Download https://maven.minecraftforge.net/io/netty/netty-parent/4.1.9.Final/netty-parent-4.1.9.Final.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.pom
-Download https://maven.minecraftforge.net/com/google/guava/guava-parent/21.0/guava-parent-21.0.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/41/commons-parent-41.pom
-Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.10/commons-codec-1.10.pom
-Download https://maven.minecraftforge.net/org/apache/apache/18/apache-18.pom
-Download https://maven.minecraftforge.net/commons-io/commons-io/2.5/commons-io-2.5.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/35/commons-parent-35.pom
-Download https://maven.minecraftforge.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/39/commons-parent-39.pom
-Download https://maven.minecraftforge.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.pom
-Download https://maven.minecraftforge.net/org/apache/apache/16/apache-16.pom
-Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.0/gson-2.8.0.pom
-Download https://maven.minecraftforge.net/org/apache/apache/15/apache-15.pom
-Download https://maven.minecraftforge.net/com/google/code/gson/gson-parent/2.8.0/gson-parent-2.8.0.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.pom
-Download https://maven.minecraftforge.net/it/unimi/dsi/fastutil/7.1.0/fastutil-7.1.0.pom
-Download https://maven.minecraftforge.net/org/apache/commons/commons-parent/33/commons-parent-33.pom
-Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5.pom
-Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-tree/6.2/asm-tree-6.2.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm/6.2/asm-6.2.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-util/6.2/asm-util-6.2.pom
-Download https://maven.minecraftforge.net/org/ow2/ow2/1.5/ow2-1.5.pom
-Download https://maven.minecraftforge.net/org/scala-lang/scala-actors/2.11.0/scala-actors-2.11.0.pom
-Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.pom
-Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.pom
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/6.2/asm-analysis-6.2.pom
-Download https://maven.minecraftforge.net/com/google/code/findbugs/jsr305/3.0.1/jsr305-3.0.1.jar
-Download https://maven.minecraftforge.net/net/minecraftforge/mergetool/1.0.13/mergetool-1.0.13-forge.jar
-Download https://libraries.minecraft.net/net/minecraft/launchwrapper/1.12/launchwrapper-1.12.jar
-Download https://maven.minecraftforge.net/com/typesafe/config/1.2.1/config-1.2.1.jar
-Download https://maven.minecraftforge.net/com/typesafe/akka/akka-actor_2.11/2.3.3/akka-actor_2.11-2.3.3.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-actors-migration_2.11/1.1.0/scala-actors-migration_2.11-1.1.0.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-compiler/2.11.1/scala-compiler-2.11.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-library_2.11/1.0.2_mc/scala-continuations-library_2.11-1.0.2_mc.jar
-Download https://maven.minecraftforge.net/org/jline/jline/3.5.1/jline-3.5.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/plugins/scala-continuations-plugin_2.11.1/1.0.2_mc/scala-continuations-plugin_2.11.1-1.0.2_mc.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-reflect/2.11.1/scala-reflect-2.11.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-actors/2.11.0/scala-actors-2.11.0.jar
-Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar
-Download https://maven.minecraftforge.net/org/scala-lang/modules/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-library/2.11.1/scala-library-2.11.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-parser-combinators_2.11/1.0.1/scala-parser-combinators_2.11-1.0.1.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-swing_2.11/1.0.1/scala-swing_2.11-1.0.1.jar
-Download https://libraries.minecraft.net/lzma/lzma/0.0.1/lzma-0.0.1.jar
-Download https://libraries.minecraft.net/java3d/vecmath/1.5.2/vecmath-1.5.2.jar
-Download https://maven.minecraftforge.net/org/scala-lang/scala-xml_2.11/1.0.2/scala-xml_2.11-1.0.2.jar
-Download https://maven.minecraftforge.net/net/sf/trove4j/trove4j/3.0.3/trove4j-3.0.3.jar
-Download https://maven.minecraftforge.net/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-core/2.15.0/log4j-core-2.15.0.jar
-Download https://maven.minecraftforge.net/org/apache/logging/log4j/log4j-api/2.15.0/log4j-api-2.15.0.jar
-Download https://libraries.minecraft.net/com/mojang/patchy/1.3.9/patchy-1.3.9.jar
-Download https://libraries.minecraft.net/oshi-project/oshi-core/1.1/oshi-core-1.1.jar
-Download https://maven.minecraftforge.net/org/apache/maven/maven-artifact/3.5.3/maven-artifact-3.5.3.jar
-Download https://maven.minecraftforge.net/net/java/dev/jna/jna/4.4.0/jna-4.4.0.jar
-Download https://libraries.minecraft.net/com/ibm/icu/icu4j-core-mojang/51.2/icu4j-core-mojang-51.2.jar
-Download https://maven.minecraftforge.net/net/java/dev/jna/platform/3.4.0/platform-3.4.0.jar
-Download https://libraries.minecraft.net/com/paulscode/codecwav/20101023/codecwav-20101023.jar
-Download https://libraries.minecraft.net/com/paulscode/codecjorbis/20101023/codecjorbis-20101023.jar
-Download https://libraries.minecraft.net/com/paulscode/libraryjavasound/20101123/libraryjavasound-20101123.jar
-Download https://libraries.minecraft.net/com/paulscode/soundsystem/20120107/soundsystem-20120107.jar
-Download https://libraries.minecraft.net/com/paulscode/librarylwjglopenal/20100824/librarylwjglopenal-20100824.jar
-Download https://maven.minecraftforge.net/net/minecraftforge/legacydev/0.2.3.1/legacydev-0.2.3.1-fatjar.jar
-Download https://maven.minecraftforge.net/com/google/guava/guava/21.0/guava-21.0.jar
-Download https://maven.minecraftforge.net/org/apache/commons/commons-lang3/3.5/commons-lang3-3.5.jar
-Download https://maven.minecraftforge.net/commons-io/commons-io/2.5/commons-io-2.5.jar
-Download https://maven.minecraftforge.net/commons-codec/commons-codec/1.10/commons-codec-1.10.jar
-Download https://maven.minecraftforge.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar
-Download https://maven.minecraftforge.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar
-Download https://maven.minecraftforge.net/io/netty/netty-all/4.1.9.Final/netty-all-4.1.9.Final.jar
-Download https://libraries.minecraft.net/com/mojang/authlib/1.5.25/authlib-1.5.25.jar
-Download https://libraries.minecraft.net/com/mojang/realms/1.10.22/realms-1.10.22.jar
-Download https://maven.minecraftforge.net/com/google/code/gson/gson/2.8.0/gson-2.8.0.jar
-Download https://maven.minecraftforge.net/org/apache/commons/commons-compress/1.8.1/commons-compress-1.8.1.jar
-Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl/2.9.4-nightly-20150209/lwjgl-2.9.4-nightly-20150209.jar
-Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl_util/2.9.4-nightly-20150209/lwjgl_util-2.9.4-nightly-20150209.jar
-Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-nightly-20150209/lwjgl-platform-2.9.4-nightly-20150209.jar
-Download https://maven.minecraftforge.net/it/unimi/dsi/fastutil/7.1.0/fastutil-7.1.0.jar
-Download https://libraries.minecraft.net/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-nightly-20150209/lwjgl-platform-2.9.4-nightly-20150209-natives-linux.jar
-Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar
-Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar
-Download https://maven.minecraftforge.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar
-Download https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3.jar
-Download https://libraries.minecraft.net/com/mojang/text2speech/1.10.3/text2speech-1.10.3-natives-linux.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-util/6.2/asm-util-6.2.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-analysis/6.2/asm-analysis-6.2.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-tree/6.2/asm-tree-6.2.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm-debug-all/5.2/asm-debug-all-5.2.jar
-Download https://maven.minecraftforge.net/org/ow2/asm/asm/6.2/asm-6.2.jar
-
-> Task :compileJava
-Setting up MCP environment
-Initializing steps
-Executing steps
- > Running 'downloadManifest'
- > Running 'downloadJson'
- > Running 'downloadClient'
- > Running 'downloadServer'
- > Running 'stripClient'
- > Running 'stripServer'
- > Running 'merge'
-Stopping at requested step: /home/runner/.gradle/caches/forge_gradle/mcp_repo/de/oceanlabs/mcp/mcp_config/1.12.2/joined/merge/output.jar
-[12:03:15] [main/INFO]: Writing debug log file accesstransform.log
-[12:03:15] [main/INFO]: Access Transformer processor running version 1.0.5+4+02b7b69
-[12:03:15] [main/INFO]: Command line arguments [--inJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar, --outJar, /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, --logFile, accesstransform.log, --atFile, /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg]
-[12:03:15] [main/INFO]: Reading from /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-injected.jar
-[12:03:15] [main/INFO]: Writing to /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
-[12:03:15] [main/INFO]: Transformer file /home/runner/work/compound-v-1122/compound-v-1122/build/_atJar_6/parent_at.cfg
-[12:03:15] [main/WARN]: Found existing output jar /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar, overwriting
-[12:03:17] [main/INFO]: JAR transformation complete /home/runner/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12/forge-1.12.2-14.23.5.2860_mapped_snapshot_20171003-1.12.jar
-Creating SRG -> MCP TSRG
+  symbol:   variable telekinesisScrollMaxDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:308: error: cannot find symbol
+            telekinesisScrollMinDistance = d(cfg, np, "telekinesisScrollMinDistance", 2.0, 1.0, 64.0, "Minimum hold distance reachable with the mouse wheel");
+            ^
+  symbol:   variable telekinesisScrollMinDistance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:309: error: cannot find symbol
+            uncontrolledExplosionBreaksBlocks = cfg.getBoolean("uncontrolledExplosionBreaksBlocks", np, true, "Whether the Uncontrolled Explosion failure destroys blocks");
+            ^
+  symbol:   variable uncontrolledExplosionBreaksBlocks
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:310: error: cannot find symbol
+            uncontrolledTeleportChance = d(cfg, np, "uncontrolledTeleportChance", 0.015, 0.0, 1.0, "Chance per check that the Uncontrolled Teleport failure teleports you (set 1.0 to test it)");
+            ^
+  symbol:   variable uncontrolledTeleportChance
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:311: error: cannot find symbol
+            uncontrolledTeleportInterval = cfg.getInt("uncontrolledTeleportInterval", np, 80, 1, 12000, "Ticks between Uncontrolled Teleport checks (set 20 to test it)");
+            ^
+  symbol:   variable uncontrolledTeleportInterval
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:312: error: cannot find symbol
+            uncontrolledExplosionPower = d(cfg, np, "uncontrolledExplosionPower", 6.0, 0.0, 50.0, "Explosion power of the Uncontrolled Explosion failure (TNT is 4.0)");
+            ^
+  symbol:   variable uncontrolledExplosionPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:313: error: cannot find symbol
+            hudConfig = cfg;
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:415: error: cannot find symbol
+        return nullifyKept.contains(nameOf(power));
+               ^
+  symbol:   variable nullifyKept
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:419: error: cannot find symbol
+        return irradiationImmune.contains(nameOf(power));
+               ^
+  symbol:   variable irradiationImmune
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:424: error: cannot find symbol
+        Integer cap = power == null ? null : powerCaps.get(nameOf(power));
+                                             ^
+  symbol:   variable powerCaps
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
+        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
+                                                    ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
+        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
+                                                                                           ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:431: error: cannot find symbol
+                : "compound_v:" + exclusiveFallbackPower);
+                                  ^
+  symbol:   variable exclusiveFallbackPower
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:436: error: cannot find symbol
+        hudVisible = visible;
+        ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:437: error: cannot find symbol
+        if (hudConfig != null) {
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:438: error: cannot find symbol
+            hudConfig.get("hud", "hudVisible", true).set(visible);
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:439: error: cannot find symbol
+            hudConfig.save();
+            ^
+  symbol:   variable hudConfig
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:37: error: cannot find symbol
+        if (!Config.hudVisible || mc.player == null || mc.gameSettings.hideGUI || mc.gameSettings.showDebugInfo) {
+                   ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:45: error: cannot find symbol
+        float scale = (float) Config.hudScale;
+                                    ^
+  symbol:   variable hudScale
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
+        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
+                              ^
+  symbol:   variable hudCorner
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
+        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
+                                                                      ^
+  symbol:   variable hudCorner
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:59: error: cannot find symbol
+            Config.setHudVisible(!Config.hudVisible);
+                                        ^
+  symbol:   variable hudVisible
+  location: class Config
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:60: error: cannot find symbol
+            PowerUtil.msg(player, Config.hudVisible ? "msg.compound_v.hud_on" : "msg.compound_v.hud_off");
+                                        ^
+  symbol:   variable hudVisible
+  location: class Config
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: /home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/registry/CompoundVEffectMatrix.java uses unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
+207 errors
 
-> Task :processResources
-> Task :classes
-> Task :jar
-> Task :downloadMcpConfig
-> Task :extractSrg
-> Task :createMcpToSrg
-> Task :reobfJar
-> Task :assemble
-> Task :compileTestJava NO-SOURCE
-> Task :processTestResources NO-SOURCE
-> Task :testClasses UP-TO-DATE
-> Task :test NO-SOURCE
-> Task :check UP-TO-DATE
-> Task :build
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+Run with --info or --debug option to get more log output. Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compileJava'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeActions(ExecuteActionsTaskExecuter.java:110)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.OutputDirectoryCreatingTaskExecuter.execute(OutputDirectoryCreatingTaskExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipUpToDateTaskExecuter.execute(SkipUpToDateTaskExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskOutputCachingStateExecuter.execute(ResolveTaskOutputCachingStateExecuter.java:54)
+	at org.gradle.api.internal.tasks.execution.ValidatingTaskExecuter.execute(ValidatingTaskExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.SkipEmptySourceFilesTaskExecuter.execute(SkipEmptySourceFilesTaskExecuter.java:101)
+	at org.gradle.api.internal.tasks.execution.FinalizeInputFilePropertiesTaskExecuter.execute(FinalizeInputFilePropertiesTaskExecuter.java:44)
+	at org.gradle.api.internal.tasks.execution.CleanupStaleOutputsExecuter.execute(CleanupStaleOutputsExecuter.java:91)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskArtifactStateTaskExecuter.execute(ResolveTaskArtifactStateTaskExecuter.java:62)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:59)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:54)
+	at org.gradle.api.internal.tasks.execution.ExecuteAtMostOnceTaskExecuter.execute(ExecuteAtMostOnceTaskExecuter.java:43)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:34)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.run(EventFiringTaskExecuter.java:51)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:46)
+	at org.gradle.execution.taskgraph.LocalTaskInfoExecutor.execute(LocalTaskInfoExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareWorkItemExecutor.execute(DefaultTaskExecutionGraph.java:273)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareWorkItemExecutor.execute(DefaultTaskExecutionGraph.java:258)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker$1.execute(DefaultTaskPlanExecutor.java:135)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker$1.execute(DefaultTaskPlanExecutor.java:130)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.execute(DefaultTaskPlanExecutor.java:200)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.executeWithWork(DefaultTaskPlanExecutor.java:191)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.run(DefaultTaskPlanExecutor.java:130)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:63)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:46)
+	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:55)
+Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:36)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.delegateAndHandleErrors(NormalizingJavaCompiler.java:100)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:52)
+	at org.gradle.api.internal.tasks.compile.NormalizingJavaCompiler.execute(NormalizingJavaCompiler.java:38)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:49)
+	at org.gradle.api.internal.tasks.compile.AnnotationProcessorDiscoveringCompiler.execute(AnnotationProcessorDiscoveringCompiler.java:35)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompilerSupport.execute(CleaningJavaCompilerSupport.java:40)
+	at org.gradle.api.internal.tasks.compile.CleaningJavaCompilerSupport.execute(CleaningJavaCompilerSupport.java:27)
+	at org.gradle.api.tasks.compile.JavaCompile.performCompilation(JavaCompile.java:156)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:141)
+	at org.gradle.api.tasks.compile.JavaCompile.compile(JavaCompile.java:113)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:73)
+	at org.gradle.api.internal.project.taskfactory.IncrementalTaskAction.doExecute(IncrementalTaskAction.java:50)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:39)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:26)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter$1.run(ExecuteActionsTaskExecuter.java:131)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeAction(ExecuteActionsTaskExecuter.java:120)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeActions(ExecuteActionsTaskExecuter.java:99)
+	... 31 more
+
+
+* Get more help at https://help.gradle.org
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 5.0.
 Use '--warning-mode all' to show the individual deprecation warnings.
 See https://docs.gradle.org/4.9/userguide/command_line_interface.html#sec:command_line_warnings
 
-BUILD SUCCESSFUL in 52s
-7 actionable tasks: 7 executed
-EXIT CODE: 0
+BUILD FAILED in 56s
+1 actionable task: 1 executed
+EXIT CODE: 1
