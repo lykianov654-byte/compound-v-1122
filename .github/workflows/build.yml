@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-jar
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,25 +26,35 @@ jobs:
           java-version: '8'
 
       - name: Gradle build
-        continue-on-error: true
         shell: bash
         run: |
-          set +e
           chmod +x gradlew
+          set +e
           ./gradlew build --no-daemon --console=plain --stacktrace 2>&1 | tee result-b-build.txt
-          echo "EXIT CODE: ${PIPESTATUS[0]}" | tee -a result-b-build.txt
+          code=${PIPESTATUS[0]}
+          echo "EXIT CODE: $code" | tee -a result-b-build.txt
+          exit $code
 
-      - name: Save results
+      - name: Save results into the repository
         if: always()
         shell: bash
         run: |
           set +e
-          tail -n 200 result-b-build.txt > result-c-tail.txt
+          mkdir -p /tmp/out
+          tail -n 200 result-b-build.txt > /tmp/out/result-c-tail.txt 2>/dev/null
+          echo "Built from commit: $GITHUB_SHA" » /tmp/out/result-c-tail.txt
+          cp result-b-build.txt /tmp/out/ 2>/dev/null
           JAR=$(ls build/libs/*.jar 2>/dev/null | grep -v sources | head -n 1)
-          if [ -n "$JAR" ]; then cp "$JAR" compound_v.jar; git add -f compound_v.jar; fi
+          if [ -n "$JAR" ]; then cp "$JAR" /tmp/out/compound_v.jar; fi
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add -f result-b-build.txt result-c-tail.txt
-          git commit -m "build results"
-          git pull --rebase origin main
-          git push
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/out/* .
+            git add -f result-b-build.txt result-c-tail.txt
+            if [ -f compound_v.jar ]; then git add -f compound_v.jar; fi
+            git commit -m "build results"
+            git push origin HEAD:main && break
+            sleep 5
+          done
