@@ -1,72 +1,3 @@
-  symbol:   variable telekinesisScrollMaxDistance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:308: error: cannot find symbol
-            telekinesisScrollMinDistance = d(cfg, np, "telekinesisScrollMinDistance", 2.0, 1.0, 64.0, "Minimum hold distance reachable with the mouse wheel");
-            ^
-  symbol:   variable telekinesisScrollMinDistance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:309: error: cannot find symbol
-            uncontrolledExplosionBreaksBlocks = cfg.getBoolean("uncontrolledExplosionBreaksBlocks", np, true, "Whether the Uncontrolled Explosion failure destroys blocks");
-            ^
-  symbol:   variable uncontrolledExplosionBreaksBlocks
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:310: error: cannot find symbol
-            uncontrolledTeleportChance = d(cfg, np, "uncontrolledTeleportChance", 0.015, 0.0, 1.0, "Chance per check that the Uncontrolled Teleport failure teleports you (set 1.0 to test it)");
-            ^
-  symbol:   variable uncontrolledTeleportChance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:311: error: cannot find symbol
-            uncontrolledTeleportInterval = cfg.getInt("uncontrolledTeleportInterval", np, 80, 1, 12000, "Ticks between Uncontrolled Teleport checks (set 20 to test it)");
-            ^
-  symbol:   variable uncontrolledTeleportInterval
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:312: error: cannot find symbol
-            uncontrolledExplosionPower = d(cfg, np, "uncontrolledExplosionPower", 6.0, 0.0, 50.0, "Explosion power of the Uncontrolled Explosion failure (TNT is 4.0)");
-            ^
-  symbol:   variable uncontrolledExplosionPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:313: error: cannot find symbol
-            hudConfig = cfg;
-            ^
-  symbol:   variable hudConfig
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:415: error: cannot find symbol
-        return nullifyKept.contains(nameOf(power));
-               ^
-  symbol:   variable nullifyKept
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:419: error: cannot find symbol
-        return irradiationImmune.contains(nameOf(power));
-               ^
-  symbol:   variable irradiationImmune
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:424: error: cannot find symbol
-        Integer cap = power == null ? null : powerCaps.get(nameOf(power));
-                                             ^
-  symbol:   variable powerCaps
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
-        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
-                                                    ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
-        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
-                                                                                           ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:431: error: cannot find symbol
-                : "compound_v:" + exclusiveFallbackPower);
-                                  ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:436: error: cannot find symbol
-        hudVisible = visible;
-        ^
-  symbol:   variable hudVisible
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:437: error: cannot find symbol
-        if (hudConfig != null) {
             ^
   symbol:   variable hudConfig
   location: class Config
@@ -158,9 +89,78 @@ org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':compile
 	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.execute(DefaultTaskPlanExecutor.java:200)
 	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.executeWithWork(DefaultTaskPlanExecutor.java:191)
 	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor$ExecutorWorker.run(DefaultTaskPlanExecutor.java:130)
-	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:63)
-	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:46)
-	at org.gradle.internal.concurrent.ThreadFactoryImpl$ManagedThreadRunnable.run(ThreadFactoryImpl.java:55)
+	at org.gradle.execution.taskgraph.DefaultTaskPlanExecutor.process(DefaultTaskPlanExecutor.java:74)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:139)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:39)
+	at org.gradle.execution.DefaultBuildExecuter.execute(DefaultBuildExecuter.java:40)
+	at org.gradle.execution.DefaultBuildExecuter.access$000(DefaultBuildExecuter.java:24)
+	at org.gradle.execution.DefaultBuildExecuter$1.proceed(DefaultBuildExecuter.java:46)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:49)
+	at org.gradle.execution.DefaultBuildExecuter.execute(DefaultBuildExecuter.java:40)
+	at org.gradle.execution.DefaultBuildExecuter.execute(DefaultBuildExecuter.java:33)
+	at org.gradle.initialization.DefaultGradleLauncher$ExecuteTasks.run(DefaultGradleLauncher.java:347)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.initialization.DefaultGradleLauncher.runTasks(DefaultGradleLauncher.java:216)
+	at org.gradle.initialization.DefaultGradleLauncher.doBuildStages(DefaultGradleLauncher.java:146)
+	at org.gradle.initialization.DefaultGradleLauncher.executeTasks(DefaultGradleLauncher.java:121)
+	at org.gradle.internal.invocation.GradleBuildController$1.call(GradleBuildController.java:77)
+	at org.gradle.internal.invocation.GradleBuildController$1.call(GradleBuildController.java:74)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:152)
+	at org.gradle.internal.work.StopShieldingWorkerLeaseService.withLocks(StopShieldingWorkerLeaseService.java:38)
+	at org.gradle.internal.invocation.GradleBuildController.doBuild(GradleBuildController.java:96)
+	at org.gradle.internal.invocation.GradleBuildController.run(GradleBuildController.java:74)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBuildActionRunner.java:28)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionRunner.java:35)
+	at org.gradle.tooling.internal.provider.ValidatingBuildActionRunner.run(ValidatingBuildActionRunner.java:32)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner$3.run(RunAsBuildOperationBuildActionRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:300)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor$RunnableBuildOperationWorker.execute(DefaultBuildOperationExecutor.java:292)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.execute(DefaultBuildOperationExecutor.java:174)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:90)
+	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionRunner.run(RunAsBuildOperationBuildActionRunner.java:43)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionRunner.run(SubscribableBuildActionRunner.java:51)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:50)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter$1.transform(InProcessBuildActionExecuter.java:46)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildState.java:74)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:46)
+	at org.gradle.launcher.exec.InProcessBuildActionExecuter.execute(InProcessBuildActionExecuter.java:32)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:39)
+	at org.gradle.launcher.exec.BuildTreeScopeBuildActionExecuter.execute(BuildTreeScopeBuildActionExecuter.java:25)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:80)
+	at org.gradle.tooling.internal.provider.ContinuousBuildActionExecuter.execute(ContinuousBuildActionExecuter.java:53)
+	at org.gradle.tooling.internal.provider.ServicesSetupBuildActionExecuter.execute(ServicesSetupBuildActionExecuter.java:62)
+	at org.gradle.tooling.internal.provider.ServicesSetupBuildActionExecuter.execute(ServicesSetupBuildActionExecuter.java:34)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:36)
+	at org.gradle.tooling.internal.provider.GradleThreadBuildActionExecuter.execute(GradleThreadBuildActionExecuter.java:25)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:43)
+	at org.gradle.tooling.internal.provider.ParallelismConfigurationBuildActionExecuter.execute(ParallelismConfigurationBuildActionExecuter.java:29)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:59)
+	at org.gradle.tooling.internal.provider.StartParamsValidatingActionExecuter.execute(StartParamsValidatingActionExecuter.java:31)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:59)
+	at org.gradle.tooling.internal.provider.SessionFailureReportingActionExecuter.execute(SessionFailureReportingActionExecuter.java:44)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:46)
+	at org.gradle.tooling.internal.provider.SetupLoggingActionExecuter.execute(SetupLoggingActionExecuter.java:30)
+	at org.gradle.launcher.cli.RunBuildAction.run(RunBuildAction.java:52)
+	at org.gradle.internal.Actions$RunnableActionAdapter.execute(Actions.java:207)
+	at org.gradle.launcher.cli.CommandLineActionFactory$ParseAndBuildAction.execute(CommandLineActionFactory.java:402)
+	at org.gradle.launcher.cli.CommandLineActionFactory$ParseAndBuildAction.execute(CommandLineActionFactory.java:375)
+	at org.gradle.launcher.cli.ExceptionReportingAction.execute(ExceptionReportingAction.java:37)
+	at org.gradle.launcher.cli.ExceptionReportingAction.execute(ExceptionReportingAction.java:23)
+	at org.gradle.launcher.cli.CommandLineActionFactory$WithLogging.execute(CommandLineActionFactory.java:368)
+	at org.gradle.launcher.cli.CommandLineActionFactory$WithLogging.execute(CommandLineActionFactory.java:298)
+	at org.gradle.launcher.Main.doAction(Main.java:36)
+	at org.gradle.launcher.bootstrap.EntryPoint.run(EntryPoint.java:45)
+	at org.gradle.launcher.bootstrap.ProcessBootstrap.runNoExit(ProcessBootstrap.java:60)
+	at org.gradle.launcher.bootstrap.ProcessBootstrap.run(ProcessBootstrap.java:37)
+	at org.gradle.launcher.GradleMain.main(GradleMain.java:23)
+	at org.gradle.wrapper.BootstrapMainStarter.start(BootstrapMainStarter.java:31)
+	at org.gradle.wrapper.WrapperExecutor.execute(WrapperExecutor.java:108)
+	at org.gradle.wrapper.GradleWrapperMain.main(GradleWrapperMain.java:61)
 Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Compilation failed; see the compiler error output for details.
 	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:52)
 	at org.gradle.api.internal.tasks.compile.JdkJavaCompiler.execute(JdkJavaCompiler.java:36)
@@ -186,7 +186,7 @@ Caused by: org.gradle.api.internal.tasks.compile.CompilationFailedException: Com
 	at org.gradle.internal.operations.DelegatingBuildOperationExecutor.run(DelegatingBuildOperationExecutor.java:31)
 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeAction(ExecuteActionsTaskExecuter.java:120)
 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeActions(ExecuteActionsTaskExecuter.java:99)
-	... 31 more
+	... 100 more
 
 
 * Get more help at https://help.gradle.org
@@ -195,6 +195,6 @@ Deprecated Gradle features were used in this build, making it incompatible with 
 Use '--warning-mode all' to show the individual deprecation warnings.
 See https://docs.gradle.org/4.9/userguide/command_line_interface.html#sec:command_line_warnings
 
-BUILD FAILED in 33s
+BUILD FAILED in 50s
 1 actionable task: 1 executed
 EXIT CODE: 1
