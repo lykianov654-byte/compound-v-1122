@@ -12,6 +12,8 @@ import net.minecraft.init.SoundEvents;
 import net.minecraft.util.DamageSource;
 import net.minecraft.util.EnumParticleTypes;
 import net.minecraft.util.math.Vec3d;
+import net.minecraft.util.text.ITextComponent;
+import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraft.world.WorldServer;
 
 import java.util.Map;
@@ -59,7 +61,7 @@ public class PyrokinesisEffect extends CompoundVEffect {
             s.flameWaveCooldownEnd = now + Config.pyroFlameWaveCooldown;
             this.flameWave(player, player.getServerWorld());
         } else {
-            PowerUtil.message(player, "\u00a77Flame wave cooldown: " + ((s.flameWaveCooldownEnd - now + 19L) / 20L) + "s");
+            PowerUtil.msg(player, "msg.compound_v.flame_wave_cooldown", (s.flameWaveCooldownEnd - now + 19L) / 20L);
         }
     }
 
@@ -97,9 +99,14 @@ public class PyrokinesisEffect extends CompoundVEffect {
         s.heldThisTick = false;
         if (held) {
             long left = s.flameWaveCooldownEnd - world.getTotalWorldTime();
-            PowerUtil.message(player, "\u00a76\u00a7lFireballs: " + s.charges + "/" + Config.pyroMaxCharges
-                    + (s.charges < Config.pyroMaxCharges ? " \u00a77(+1 in " + ((Config.pyroChargeRegenTicks - s.regenCounter + 19) / 20) + "s)" : "")
-                    + (left > 0L ? "  \u00a77Flame wave: " + ((left + 19L) / 20L) + "s" : ""));
+            ITextComponent line = new TextComponentTranslation("msg.compound_v.fireballs", s.charges, Config.pyroMaxCharges);
+            if (s.charges < Config.pyroMaxCharges) {
+                line.appendText(" ").appendSibling(new TextComponentTranslation("msg.compound_v.fireballs_regen", (Config.pyroChargeRegenTicks - s.regenCounter + 19) / 20));
+            }
+            if (left > 0L) {
+                line.appendText(" ").appendSibling(new TextComponentTranslation("msg.compound_v.flame_wave_left", (left + 19L) / 20L));
+            }
+            player.sendStatusMessage(line, true);
         }
 
         if (!Config.pyroChargeEnabled) {

@@ -37,10 +37,10 @@ public class RadioactiveEffect extends CompoundVEffect {
     public void activate(EntityPlayerMP player, int amplifier) {
         UUID uuid = player.getUniqueID();
         if (activeAuras.remove(uuid)) {
-            PowerUtil.message(player, "Radioactive aura: OFF");
+            PowerUtil.msg(player, "msg.compound_v.radioactive_off");
         } else {
             activeAuras.add(uuid);
-            PowerUtil.message(player, "Radioactive aura: ON");
+            PowerUtil.msg(player, "msg.compound_v.radioactive_on");
         }
     }
 

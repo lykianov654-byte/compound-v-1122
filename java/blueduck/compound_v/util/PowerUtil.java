@@ -13,6 +13,7 @@ import net.minecraft.util.math.AxisAlignedBB;
 import net.minecraft.util.math.RayTraceResult;
 import net.minecraft.util.math.Vec3d;
 import net.minecraft.util.text.TextComponentString;
+import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraft.world.World;
 import net.minecraft.world.WorldServer;
 
@@ -86,6 +87,11 @@ public final class PowerUtil {
 
     public static void message(EntityPlayer player, String text) {
         player.sendStatusMessage(new TextComponentString(text), true);
+    }
+
+    /** Action-bar message from a translation key: it is shown in the language chosen in the player's game. */
+    public static void msg(EntityPlayer player, String key, Object... args) {
+        player.sendStatusMessage(new TextComponentTranslation(key, args), true);
     }
 
     public static void particles(World world, EnumParticleTypes type, double x, double y, double z,

@@ -66,7 +66,7 @@ public class PowerAbsorptionEffect extends CompoundVEffect {
     @Override
     public void activate(EntityPlayerMP player, int amplifier) {
         int display = (int) (getChargePercent(player.getUniqueID()) * 100.0F);
-        PowerUtil.message(player, "\u00a76Charge: \u00a7e" + display + "%");
+        PowerUtil.msg(player, "msg.compound_v.pa_charge", display);
     }
 
     @Override
@@ -76,7 +76,7 @@ public class PowerAbsorptionEffect extends CompoundVEffect {
         float charge = chargeMap.containsKey(uuid) ? chargeMap.get(uuid) : 0.0F;
         float percent = charge / MAX_CHARGE;
         if (percent < 0.1F) {
-            PowerUtil.message(player, "\u00a77Charge too low...");
+            PowerUtil.msg(player, "msg.compound_v.pa_low");
             return;
         }
         long now = world.getTotalWorldTime();
@@ -92,7 +92,7 @@ public class PowerAbsorptionEffect extends CompoundVEffect {
         if (focus == null) {
             double radius = Config.powerplexDischargeRadius;
             float damage = (float) Config.powerplexDischargeDamage * percent;
-            PowerUtil.message(player, "\u00a7c\u00a7lDischarging... \u00a76" + display + "%");
+            PowerUtil.msg(player, "msg.compound_v.pa_discharging", display);
             PowerUtil.particles(world, EnumParticleTypes.CRIT_MAGIC, player.posX, player.posY + player.height * 0.5D, player.posZ,
                     (int) (8.0F + 12.0F * percent), radius * 0.4D, 0.5D, radius * 0.4D, 0.1D);
             PowerUtil.sound(world, player, SoundEvents.ENTITY_LIGHTNING_THUNDER, 0.3F, 1.5F);
@@ -106,7 +106,7 @@ public class PowerAbsorptionEffect extends CompoundVEffect {
             float focusDamage = (float) Config.powerplexFocusDamage * percent;
             focus.hurtResistantTime = 0;
             CompoundVEffect.powerHurt(focus, source, focusDamage);
-            PowerUtil.message(player, "\u00a7b\u00a7lChanneling... \u00a76" + display + "%");
+            PowerUtil.msg(player, "msg.compound_v.pa_channeling", display);
             Vec3d from = new Vec3d(player.posX, player.posY + player.height * 0.6D, player.posZ);
             Vec3d to = new Vec3d(focus.posX, focus.posY + focus.height * 0.5D, focus.posZ);
             PowerUtil.particleLine(world, EnumParticleTypes.CRIT_MAGIC, from, to, 0.33D);

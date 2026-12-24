@@ -42,18 +42,18 @@ public class MindControlEffect extends CompoundVEffect {
         long now = world.getTotalWorldTime();
         long lastUse = cooldownMap.containsKey(uuid) ? cooldownMap.get(uuid) : -COOLDOWN_TICKS;
         if (now - lastUse < COOLDOWN_TICKS) {
-            PowerUtil.message(player, "Mind Control on cooldown: " + ((COOLDOWN_TICKS - (now - lastUse)) / 20L) + "s");
+            PowerUtil.msg(player, "msg.compound_v.mc_cooldown", (COOLDOWN_TICKS - (now - lastUse)) / 20L);
             return;
         }
         EntityLiving target = this.getTargetedMob(player);
         if (target == null) {
-            PowerUtil.message(player, "No mob targeted");
+            PowerUtil.msg(player, "msg.compound_v.mc_no_target");
             return;
         }
         EntityLiving nearest = this.findNearestOther(target);
         if (nearest == null) {
             PowerUtil.sound(world, target, SoundEvents.BLOCK_NOTE_BASS, 0.5F, 1.5F);
-            PowerUtil.message(player, "No hostile mobs nearby for target to attack");
+            PowerUtil.msg(player, "msg.compound_v.mc_no_mobs");
             return;
         }
         target.setAttackTarget(nearest);
@@ -71,7 +71,7 @@ public class MindControlEffect extends CompoundVEffect {
                     1, 0.05D, 0.05D, 0.05D, 0.0D);
         }
         PowerUtil.sound(world, target, SoundEvents.BLOCK_BREWING_STAND_BREW, 1.0F, 0.8F);
-        PowerUtil.message(player, "Mind controlled!");
+        PowerUtil.msg(player, "msg.compound_v.mc_done");
     }
 
     private EntityLiving getTargetedMob(EntityPlayerMP player) {

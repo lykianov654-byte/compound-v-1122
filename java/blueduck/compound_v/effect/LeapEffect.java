@@ -69,7 +69,7 @@ public class LeapEffect extends CompoundVEffect {
         int charge = Math.min((chargeTicks.containsKey(uuid) ? chargeTicks.get(uuid) : 0) + 1, MAX_CHARGE_TICKS);
         chargeTicks.put(uuid, charge);
         float chargePercent = (float) charge / MAX_CHARGE_TICKS;
-        PowerUtil.message(player, "\u00a76\u00a7lLeap charge: " + (int) (chargePercent * 100.0F) + "%");
+        PowerUtil.msg(player, "msg.compound_v.leap_charge", (int) (chargePercent * 100.0F));
         if (charge % 5 == 0) {
             PowerUtil.particles(world, EnumParticleTypes.CLOUD, player.posX, player.posY, player.posZ,
                     (int) (3.0F + chargePercent * 8.0F), 0.5D, 0.1D, 0.5D, 0.02D);

@@ -48,111 +48,32 @@ public class Config {
     public static boolean lifestealBlocksAllHealing = false;
     public static int witherAmplifier = 3;
 
-    // ---- loot (chance in percent per chest, 0 = off) ----
-    private static final Map<String, Integer> lootChances = new LinkedHashMap<String, Integer>();
-    private static final Object[][] LOOT_DEFAULTS = {
-            {"end_city_treasure", 15}, {"end_city_treasure_v1", 5}, {"woodland_mansion", 12}, {"woodland_mansion_v1", 3},
-            {"nether_bridge", 8}, {"simple_dungeon", 12}, {"stronghold_corridor", 8}, {"stronghold_crossing", 10},
-            {"stronghold_library", 12}
+    // ---- loot (chance in percent, per chest / per kill; 0 = off) ----
+    public static final String[] SERUMS = {"compound_v", "temp_v", "v1"};
+    /** Vanilla 1.12.2 chest tables (minecraft:chests/NAME) that can contain serums. */
+    public static final String[] LOOT_LOCATIONS = {
+            "end_city_treasure", "woodland_mansion", "nether_bridge", "simple_dungeon", "stronghold_corridor",
+            "stronghold_crossing", "stronghold_library", "abandoned_mineshaft", "desert_pyramid", "jungle_temple",
+            "igloo_chest", "village_blacksmith", "spawn_bonus_chest"
     };
-    public static boolean persistPowersOnDeath = false;
-    public static boolean persistFailureEffectsOnDeath = false;
-    public static boolean exclusivePowers = false;
-    public static int powerClaimExpiryDays = -1;
-    public static String exclusiveFallbackMode = "POWER";
-    public static String exclusiveFallbackPower = "generic";
-    public static boolean powerCapBlocksUpgrades = true;
-    public static boolean nullifyKeepsCombatBuffs = false;
-    public static boolean nullifyDisablesCasterHealing = false;
-    public static double nullifyRadius = 10.0;
-    public static boolean virusDisablesPlayerPowers = true;
-    public static boolean virusDisablesMobPowers = true;
-    public static boolean virusRemovesPowerOnDeath = true;
-    public static boolean irradiationWeakensSupes = false;
-    public static int irradiationWeakenMinLevel = 1;
-    public static boolean luckDropBonus = true;
-    private static final Set<String> nullifyKept = new HashSet<String>();
-    private static final Set<String> irradiationImmune = new HashSet<String>();
-    private static final Map<String, Integer> powerCaps = new HashMap<String, Integer>();
-
-    // ---- HUD (client) ----
-    public static boolean hudVisible = true;
-    public static String hudCorner = "TOP_LEFT";
-    public static double hudScale = 1.0;
-    private static Configuration hudConfig;
-
-    // ---- new powers ----
-    public static int mimicDuration = 600;
-    public static double aimlockHomingStrength = 0.25;
-    public static double aimlockRange = 96.0;
-    public static double chestBlastBeamDamage = 3.0;
-    public static double chestBlastBlockBreakChance = 0.0;
-    public static boolean chestBlastBlockBreakDrops = false;
-    public static boolean chestBlastBlockedByWalls = true;
-    public static double chestBlastBurstDamage = 8.0;
-    public static int chestBlastChargeTime = 200;
-    public static int chestBlastCooldown = 1200;
-    public static int chestBlastDuration = 80;
-    public static boolean chestBlastNovaBreaksBlocks = true;
-    public static int chestBlastNovaChargeTime = 200;
-    public static double chestBlastNovaDamage = 15.0;
-    public static boolean chestBlastNovaEnabled = true;
-    public static double chestBlastNovaKnockback = 2.5;
-    public static double chestBlastNovaPower = 10.0;
-    public static double chestBlastNovaRadius = 8.0;
-    public static int chestBlastRange = 32;
-    public static boolean chestBlastShieldBlocksStrip = true;
-    public static boolean chestBlastStripsInvincible = true;
-    public static boolean chestBlastStripsPowers = true;
-    public static double explosiveBlastRadius = 4.0;
-    public static int explosiveCooldown = 600;
-    public static boolean explosivePlayerBlockDamage = true;
-    public static int healingSelfDelayTicks = 50;
-    public static double healingSelfPerTick = 0.2;
-    public static boolean petrifyingGazeAffectsPlayers = true;
-    public static double petrifyingGazeRange = 40.0;
-    public static double powerplexDischargeDamage = 2.0;
-    public static double powerplexDischargeRadius = 5.0;
-    public static int powerplexDischargeTickRate = 4;
-    public static double powerplexFocusDamage = 8.0;
-    public static double powerplexFocusRange = 12.0;
-    public static boolean pyroChargeEnabled = true;
-    public static int pyroChargeRegenTicks = 40;
-    public static int pyroFlameWaveCooldown = 50;
-    public static double pyroFlameWaveDamage = 8.0;
-    public static int pyroFlameWaveFireSeconds = 6;
-    public static double pyroFlameWaveRadius = 6.0;
-    public static int pyroMaxChargeTime = 40;
-    public static int pyroMaxCharges = 3;
-    public static double pyroMaxExplosion = 4.0;
-    public static double pyroMaxSpeed = 2.5;
-    public static double pyroMinExplosion = 1.0;
-    public static double pyroMinSpeed = 1.2;
-    public static boolean pyroFireballBreaksBlocks = true;
-    public static int sonicScreamCooldownTicks = 300;
-    public static double sonicScreamDamage = 10.0;
-    public static double sonicScreamPlayerDamageMult = 0.5;
-    public static boolean telekinesisGrabsPlayers = true;
-    public static double telekinesisHoldDistance = 4.0;
-    public static double telekinesisHoldStrength = 0.4;
-    public static double telekinesisLaunchDamage = 4.0;
-    public static double telekinesisLaunchForce = 2.5;
-    public static double telekinesisLaunchRange = 5.0;
-    public static double telekinesisRange = 48.0;
-    public static double telekinesisScrollMaxDistance = 32.0;
-    public static double telekinesisScrollMinDistance = 2.0;
-    public static boolean uncontrolledExplosionBreaksBlocks = true;
-    public static double uncontrolledExplosionPower = 6.0;
-    public static double uncontrolledTeleportChance = 0.015;
-    public static int uncontrolledTeleportInterval = 80;
-
-    /** Every power that can be capped / is listed in the config. */
-    private static final String[] ALL_POWER_NAMES = {
-            "generic", "speedster", "teleport", "lifesteal", "invisibility", "night_vision", "levitation", "invincible",
-            "creative_flight", "enhanced_regen", "instakill", "berserker", "projectile_immunity", "luck",
-            "leap", "healing", "radioactive", "explosive", "nullify", "mimic", "mind_control", "power_absorption",
-            "aimlock", "atom_charging", "sonic_scream", "head_pop", "petrifying_gaze", "pyrokinesis", "telekinesis", "chest_blast"
+    // default chance in percent for {compound_v, temp_v, v1}, same order as LOOT_LOCATIONS
+    private static final int[][] LOOT_DEFAULTS = {
+            {4, 11, 5},   // end_city_treasure
+            {3, 9, 3},    // woodland_mansion
+            {4, 8, 2},    // nether_bridge (Nether fortress)
+            {0, 12, 0},   // simple_dungeon (dungeon with a spawner)
+            {2, 8, 1},    // stronghold_corridor
+            {2, 10, 1},   // stronghold_crossing
+            {2, 12, 1},   // stronghold_library
+            {1, 6, 0},    // abandoned_mineshaft
+            {2, 8, 1},    // desert_pyramid
+            {2, 8, 1},    // jungle_temple
+            {3, 10, 0},   // igloo_chest
+            {0, 1, 0},    // village_blacksmith (the only village chest)
+            {0, 1, 0}     // spawn_bonus_chest (starting chest)
     };
+    private static final int[] ELDER_GUARDIAN_DEFAULTS = {15, 40, 5};
+    private static final Map<String, Integer> lootChances = new HashMap<String, Integer>();
 
     // ---- weights ----
     private static final Object[][] REGULAR_DEFAULTS = {
@@ -249,11 +170,18 @@ public class Config {
             lifestealBlocksAllHealing = cfg.getBoolean("lifestealBlocksAllHealing", p, false, "If true, Lifesteal blocks ALL other healing. If false, only natural hunger-regen is blocked.");
             witherAmplifier = cfg.getInt("witherAmplifier", p, 3, 0, 10, "Wither level applied by the Wither failure effect");
 
-            String l = "loot";
             lootChances.clear();
-            for (Object[] e : LOOT_DEFAULTS) {
-                lootChances.put((String) e[0], cfg.getInt("lootChance." + e[0], l, (Integer) e[1], 0, 100,
-                        "Chance (percent) that a chest of this kind contains the item(s); 0 disables. Keys: end_city_treasure, woodland_mansion, nether_bridge, simple_dungeon (dungeons with spawners), stronghold_corridor/crossing/library; *_v1 = V1"));
+            for (int i = 0; i < LOOT_LOCATIONS.length; i++) {
+                for (int k = 0; k < SERUMS.length; k++) {
+                    lootChances.put(LOOT_LOCATIONS[i] + "." + SERUMS[k], cfg.getInt(SERUMS[k], "loot." + LOOT_LOCATIONS[i],
+                            LOOT_DEFAULTS[i][k], 0, 100,
+                            "Chance (percent) that a chest of this kind contains this serum (rolled separately per serum, 0 = never)"));
+                }
+            }
+            for (int k = 0; k < SERUMS.length; k++) {
+                lootChances.put("elder_guardian." + SERUMS[k], cfg.getInt(SERUMS[k], "loot.elder_guardian",
+                        ELDER_GUARDIAN_DEFAULTS[k], 0, 100,
+                        "Chance (percent) that an Elder Guardian (ocean monument boss) drops this serum when killed by a player (+3% per Looting level)"));
             }
 
             regularWeights.clear();
@@ -467,8 +395,9 @@ public class Config {
         }
     }
 
-    public static int lootChance(String key) {
-        Integer c = lootChances.get(key);
+    /** Chance in percent; location is a chest table name (or "elder_guardian"), serum one of SERUMS. */
+    public static int lootChance(String location, String serum) {
+        Integer c = lootChances.get(location + "." + serum);
         return c == null ? 0 : c;
     }
 

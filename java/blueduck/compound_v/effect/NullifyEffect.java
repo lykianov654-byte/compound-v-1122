@@ -45,10 +45,10 @@ public class NullifyEffect extends CompoundVEffect {
         boolean nowActive = !isActive(uuid);
         activeState.put(uuid, nowActive);
         if (nowActive) {
-            PowerUtil.message(player, "\u00a78\u00a7lNullification Field: ACTIVE");
+            PowerUtil.msg(player, "msg.compound_v.nullify_on");
             PowerUtil.sound(player.world, player, SoundEvents.BLOCK_PORTAL_TRIGGER, 1.0F, 0.5F);
         } else {
-            PowerUtil.message(player, "\u00a77Nullification Field: OFF");
+            PowerUtil.msg(player, "msg.compound_v.nullify_off");
             PowerUtil.sound(player.world, player, SoundEvents.BLOCK_PORTAL_TRAVEL, 0.4F, 0.5F);
         }
     }

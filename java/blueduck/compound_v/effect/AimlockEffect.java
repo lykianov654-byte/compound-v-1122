@@ -60,13 +60,13 @@ public class AimlockEffect extends CompoundVEffect {
             }
             lockedTargets.put(uuid, target.getUniqueID());
             nextToggleAllowed.put(uuid, now + TOGGLE_COOLDOWN);
-            PowerUtil.message(player, "\u00a7c\u00a7l+ Locked: \u00a7f" + target.getName());
+            PowerUtil.msg(player, "msg.compound_v.aimlock_locked", target.getName());
             PowerUtil.sound(world, player, SoundEvents.BLOCK_NOTE_PLING, 0.6F, 1.6F);
             PowerUtil.particles(world, EnumParticleTypes.CRIT, target.posX, target.posY + target.height + 0.3D, target.posZ,
                     8, 0.2D, 0.2D, 0.2D, 0.02D);
         } else if (lockedTargets.remove(uuid) != null) {
             nextToggleAllowed.put(uuid, now + TOGGLE_COOLDOWN);
-            PowerUtil.message(player, "\u00a77+ Target cleared");
+            PowerUtil.msg(player, "msg.compound_v.aimlock_cleared");
             PowerUtil.sound(world, player, SoundEvents.BLOCK_NOTE_BASS, 0.4F, 0.8F);
         }
     }

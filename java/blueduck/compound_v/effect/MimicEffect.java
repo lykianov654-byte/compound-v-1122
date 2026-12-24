@@ -53,7 +53,7 @@ public class MimicEffect extends CompoundVEffect {
             }
         }
         if (target == null || targetEffect == null) {
-            PowerUtil.message(player, "\u00a77No power to copy in range");
+            PowerUtil.msg(player, "msg.compound_v.mimic_none");
             return;
         }
         WorldServer world = player.getServerWorld();
@@ -65,7 +65,7 @@ public class MimicEffect extends CompoundVEffect {
         PowerUtil.particles(world, EnumParticleTypes.CLOUD, target.posX, target.posY + target.height * 0.5D, target.posZ, 10, 0.3D, 0.3D, 0.3D, 0.05D);
         PowerUtil.sound(world, player, SoundEvents.BLOCK_BREWING_STAND_BREW, 1.0F, 0.8F);
         PowerUtil.sound(world, player, SoundEvents.ENTITY_ENDERMEN_TELEPORT, 0.6F, 1.2F);
-        PowerUtil.message(player, "\u00a7b\u00a7lPower copied!");
+        PowerUtil.msg(player, "msg.compound_v.mimic_copied");
     }
 
     /** The power this player is currently borrowing, or null (also null right after copying). */

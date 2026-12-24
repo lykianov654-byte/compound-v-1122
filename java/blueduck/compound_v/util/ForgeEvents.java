@@ -31,6 +31,9 @@ import net.minecraft.world.storage.loot.functions.LootFunction;
 import blueduck.compound_v.registry.ModItems;
 import net.minecraftforge.event.entity.living.LivingEvent;
 import net.minecraftforge.event.entity.living.LivingFallEvent;
+import net.minecraftforge.event.entity.living.LivingDropsEvent;
+import net.minecraft.entity.monster.EntityElderGuardian;
+import net.minecraft.entity.item.EntityItem;
 import blueduck.compound_v.effect.LeapEffect;
 import net.minecraft.world.storage.loot.LootPool;
 import net.minecraft.world.storage.loot.RandomValueRange;
@@ -199,8 +202,7 @@ public class ForgeEvents {
                 float multiplier = BerserkerEffect.getDamageMultiplier(attacker);
                 event.setAmount(event.getAmount() * multiplier);
                 if (attacker instanceof EntityPlayerMP && multiplier > 1.05F) {
-                    ((EntityPlayerMP) attacker).sendStatusMessage(
-                            new TextComponentString(String.format("\u00a7c%.1fx damage", multiplier)), true);
+                    PowerUtil.msg((EntityPlayerMP) attacker, "msg.compound_v.berserker", String.format("%.1f", multiplier));
                 }
             }
         }
@@ -384,43 +386,48 @@ public class ForgeEvents {
 
     // ------------------------------------------------------------------ loot
 
-    /** key, vanilla chest table, items with weights (Compound V / Temp V / V1). */
-    private static final Object[][] LOOT_TABLES = {
-            {"end_city_treasure", "minecraft:chests/end_city_treasure", "cv:2,tv:6"},
-            {"end_city_treasure_v1", "minecraft:chests/end_city_treasure", "v1:1"},
-            {"woodland_mansion", "minecraft:chests/woodland_mansion", "cv:2,tv:6"},
-            {"woodland_mansion_v1", "minecraft:chests/woodland_mansion", "v1:1"},
-            {"nether_bridge", "minecraft:chests/nether_bridge", "tv:1"},
-            {"simple_dungeon", "minecraft:chests/simple_dungeon", "tv:1"},
-            {"stronghold_corridor", "minecraft:chests/stronghold_corridor", "tv:1"},
-            {"stronghold_crossing", "minecraft:chests/stronghold_crossing", "tv:1"},
-            {"stronghold_library", "minecraft:chests/stronghold_library", "tv:1"}
-    };
+    private static Item serumItem(String serum) {
+        return serum.equals("compound_v") ? ModItems.COMPOUND_V : serum.equals("temp_v") ? ModItems.TEMP_V : ModItems.V1;
+    }
 
+    /** Adds one extra pool per serum to the vanilla chest tables; each pool is rolled once per chest. */
     @SubscribeEvent
     public static void onLootTableLoad(LootTableLoadEvent event) {
         String table = event.getName().toString();
-        for (Object[] def : LOOT_TABLES) {
-            if (!table.equals(def[1])) {
+        for (String location : Config.LOOT_LOCATIONS) {
+            if (!table.equals("minecraft:chests/" + location)) {
                 continue;
             }
-            String key = (String) def[0];
-            int percent = Config.lootChance(key);
+            for (String serum : Config.SERUMS) {
+                int percent = Config.lootChance(location, serum);
+                if (percent <= 0) {
+                    continue;
+                }
+                String name = CompoundVMod.MODID + "_" + location + "_" + serum;
+                LootEntry[] entries = new LootEntry[] {
+                        new LootEntryItem(serumItem(serum), 1, 0, new LootFunction[0], new LootCondition[0], name)};
+                LootCondition[] chance = new LootCondition[] {new RandomChance(percent / 100.0F)};
+                event.getTable().addPool(new LootPool(entries, chance, new RandomValueRange(1.0F), new RandomValueRange(0.0F), name));
+            }
+        }
+    }
+
+    /** Ocean monuments have no chests in 1.12.2, so their bosses carry the "water dungeon" loot. */
+    @SubscribeEvent
+    public static void onElderGuardianDrops(LivingDropsEvent event) {
+        EntityLivingBase dead = event.getEntityLiving();
+        if (dead.world.isRemote || !(dead instanceof EntityElderGuardian) || !event.isRecentlyHit()) {
+            return;
+        }
+        for (String serum : Config.SERUMS) {
+            int percent = Config.lootChance("elder_guardian", serum);
             if (percent <= 0) {
                 continue;
             }
-            List<LootEntry> entries = new ArrayList<LootEntry>();
-            LootFunction[] noFunctions = new LootFunction[0];
-            LootCondition[] noConditions = new LootCondition[0];
-            for (String part : ((String) def[2]).split(",")) {
-                String[] kv = part.split(":");
-                Item item = kv[0].equals("cv") ? ModItems.COMPOUND_V : kv[0].equals("tv") ? ModItems.TEMP_V : ModItems.V1;
-                entries.add(new LootEntryItem(item, Integer.parseInt(kv[1]), 0, noFunctions, noConditions,
-                        CompoundVMod.MODID + "_" + key + "_" + kv[0]));
+            percent = Math.min(100, percent + 3 * event.getLootingLevel());
+            if (dead.world.rand.nextInt(100) < percent) {
+                event.getDrops().add(new EntityItem(dead.world, dead.posX, dead.posY + 0.5D, dead.posZ, new ItemStack(serumItem(serum))));
             }
-            LootCondition[] chance = new LootCondition[] {new RandomChance(percent / 100.0F)};
-            event.getTable().addPool(new LootPool(entries.toArray(new LootEntry[0]), chance,
-                    new RandomValueRange(1.0F), new RandomValueRange(0.0F), CompoundVMod.MODID + "_" + key));
         }
     }
 

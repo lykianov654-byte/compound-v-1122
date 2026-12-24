@@ -148,7 +148,7 @@ public class ChestBlastEffect extends CompoundVEffect {
             return;
         }
         if (now < state.cooldownEndTime) {
-            PowerUtil.message(player, "\u00a77Chest Blast cooldown: " + ((state.cooldownEndTime - now) / 20L) + "s");
+            PowerUtil.msg(player, "msg.compound_v.cb_cooldown", (state.cooldownEndTime - now) / 20L);
             return;
         }
         if (player.isSneaking() && Config.chestBlastNovaEnabled) {
@@ -189,7 +189,7 @@ public class ChestBlastEffect extends CompoundVEffect {
     private void tickCharging(EntityPlayerMP player, WorldServer world, PlayerBlastState state) {
         int elapsed = Config.chestBlastChargeTime - state.ticksRemaining;
         float chargePercent = (float) elapsed / Config.chestBlastChargeTime;
-        PowerUtil.message(player, "\u00a76\u00a7lChest Blast charging: " + (state.ticksRemaining / 20) + "s");
+        PowerUtil.msg(player, "msg.compound_v.cb_charging", state.ticksRemaining / 20);
         double chestY = player.posY + player.height * 0.6D;
         if (player.ticksExisted % 2 == 0) {
             int count = (int) (2.0F + chargePercent * 10.0F);
@@ -234,7 +234,7 @@ public class ChestBlastEffect extends CompoundVEffect {
     // ---------------------------------------------------------------- the beam
 
     private void tickBlasting(EntityPlayerMP player, WorldServer world, PlayerBlastState state) {
-        PowerUtil.message(player, "\u00a7c\u00a7lChest Blast active: " + (state.ticksRemaining / 20) + "s");
+        PowerUtil.msg(player, "msg.compound_v.cb_active", state.ticksRemaining / 20);
         player.motionX = 0.0D;
         player.motionZ = 0.0D;
         if (player.onGround) {
@@ -388,7 +388,7 @@ public class ChestBlastEffect extends CompoundVEffect {
 
     private void tickNovaCharging(EntityPlayerMP player, WorldServer world, PlayerBlastState state) {
         float chargePercent = 1.0F - (float) state.ticksRemaining / Config.chestBlastNovaChargeTime;
-        PowerUtil.message(player, "\u00a7c\u00a7lNova charging: " + Math.max(0, state.ticksRemaining / 20) + "s");
+        PowerUtil.msg(player, "msg.compound_v.cb_nova", Math.max(0, state.ticksRemaining / 20));
         double radius = Config.chestBlastNovaRadius;
         double chestY = player.posY + player.height * 0.6D;
         if (player.ticksExisted % 2 == 0) {

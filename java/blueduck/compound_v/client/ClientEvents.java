@@ -7,6 +7,7 @@ import blueduck.compound_v.effect.SpeedsterEffect;
 import blueduck.compound_v.network.NetworkHandler;
 import blueduck.compound_v.network.PowerKeyMessage;
 import blueduck.compound_v.registry.ModPotions;
+import blueduck.compound_v.util.PowerUtil;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
 import net.minecraft.client.settings.KeyBinding;
@@ -56,7 +57,7 @@ public class ClientEvents {
         }
         while (KeyBindings.HUD_KEY.isPressed()) {
             Config.setHudVisible(!Config.hudVisible);
-            player.sendStatusMessage(new TextComponentString(Config.hudVisible ? "\u00a7aPower panel: ON" : "\u00a77Power panel: OFF"), true);
+            PowerUtil.msg(player, Config.hudVisible ? "msg.compound_v.hud_on" : "msg.compound_v.hud_off");
         }
         if (player.isSpectator() || player.getHealth() <= 0.0F) {
             KeyBindings.POWER_KEY.isPressed(); // swallow the press

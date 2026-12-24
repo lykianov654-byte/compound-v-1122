@@ -34,7 +34,7 @@ public class TeleportEffect extends CompoundVEffect {
         Long until = cooldownUntil.get(uuid);
         if (until != null && now < until) {
             int remaining = (int) ((until - now) / 20L);
-            player.sendStatusMessage(new TextComponentString("\u00a77Cooldown: " + remaining + "s"), true);
+            PowerUtil.msg(player, "msg.compound_v.teleport_cooldown", remaining);
             return;
         }
 

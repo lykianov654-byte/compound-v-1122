@@ -53,7 +53,7 @@ public class ExplosiveEffect extends CompoundVEffect {
         lastHoldTick.put(uuid, now);
         long cd = cooldownUntil.containsKey(uuid) ? cooldownUntil.get(uuid) : 0L;
         if (now < cd) {
-            PowerUtil.message(player, "\u00a77Explosive cooldown: " + ((cd - now) / 20L) + "s");
+            PowerUtil.msg(player, "msg.compound_v.explosive_cooldown", (cd - now) / 20L);
             return;
         }
         if (!chargeTimer.containsKey(uuid)) {
@@ -63,7 +63,7 @@ public class ExplosiveEffect extends CompoundVEffect {
         int timer = chargeTimer.get(uuid) + 1;
         chargeTimer.put(uuid, timer);
         float chargePercent = (float) timer / CHARGE_DURATION;
-        PowerUtil.message(player, "\u00a76\u00a7lExplosive charging: " + Math.max(0, (CHARGE_DURATION - timer) / 20) + "s");
+        PowerUtil.msg(player, "msg.compound_v.explosive_charging", Math.max(0, (CHARGE_DURATION - timer) / 20));
         if (timer % 4 == 0) {
             PowerUtil.particles(world, EnumParticleTypes.SMOKE_NORMAL, player.posX, player.posY + player.height * 0.5D, player.posZ,
                     (int) (2.0F + chargePercent * 10.0F), 0.3D, 0.3D, 0.3D, 0.05D);
@@ -93,7 +93,7 @@ public class ExplosiveEffect extends CompoundVEffect {
             long lastHold = lastHoldTick.containsKey(uuid) ? lastHoldTick.get(uuid) : 0L;
             if (player.getServerWorld().getTotalWorldTime() - lastHold >= 2L) {
                 chargeTimer.remove(uuid);
-                PowerUtil.message(player, "\u00a77Explosion cancelled");
+                PowerUtil.msg(player, "msg.compound_v.explosive_cancelled");
             }
         }
     }
