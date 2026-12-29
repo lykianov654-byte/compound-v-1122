@@ -1,6 +1,7 @@
 package blueduck.compound_v.effect;
 
 import blueduck.compound_v.Config;
+import blueduck.compound_v.util.PowerUtil;
 import net.minecraft.entity.EntityLivingBase;
 import net.minecraft.entity.ai.attributes.AbstractAttributeMap;
 import net.minecraft.entity.player.EntityPlayerMP;
