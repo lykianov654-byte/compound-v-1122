@@ -1,120 +1,120 @@
-  symbol:   variable telekinesisScrollMaxDistance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:308: error: cannot find symbol
-            telekinesisScrollMinDistance = d(cfg, np, "telekinesisScrollMinDistance", 2.0, 1.0, 64.0, "Minimum hold distance reachable with the mouse wheel");
-            ^
-  symbol:   variable telekinesisScrollMinDistance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:309: error: cannot find symbol
-            uncontrolledExplosionBreaksBlocks = cfg.getBoolean("uncontrolledExplosionBreaksBlocks", np, true, "Whether the Uncontrolled Explosion failure destroys blocks");
-            ^
-  symbol:   variable uncontrolledExplosionBreaksBlocks
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:310: error: cannot find symbol
-            uncontrolledTeleportChance = d(cfg, np, "uncontrolledTeleportChance", 0.015, 0.0, 1.0, "Chance per check that the Uncontrolled Teleport failure teleports you (set 1.0 to test it)");
-            ^
-  symbol:   variable uncontrolledTeleportChance
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:311: error: cannot find symbol
-            uncontrolledTeleportInterval = cfg.getInt("uncontrolledTeleportInterval", np, 80, 1, 12000, "Ticks between Uncontrolled Teleport checks (set 20 to test it)");
-            ^
-  symbol:   variable uncontrolledTeleportInterval
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:312: error: cannot find symbol
-            uncontrolledExplosionPower = d(cfg, np, "uncontrolledExplosionPower", 6.0, 0.0, 50.0, "Explosion power of the Uncontrolled Explosion failure (TNT is 4.0)");
-            ^
-  symbol:   variable uncontrolledExplosionPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:313: error: cannot find symbol
-            hudConfig = cfg;
-            ^
-  symbol:   variable hudConfig
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:415: error: cannot find symbol
-        return nullifyKept.contains(nameOf(power));
-               ^
-  symbol:   variable nullifyKept
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:419: error: cannot find symbol
-        return irradiationImmune.contains(nameOf(power));
-               ^
-  symbol:   variable irradiationImmune
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:424: error: cannot find symbol
-        Integer cap = power == null ? null : powerCaps.get(nameOf(power));
-                                             ^
-  symbol:   variable powerCaps
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
-        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
-                                                    ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:430: error: cannot find symbol
-        return Potion.getPotionFromResourceLocation(exclusiveFallbackPower.contains(":") ? exclusiveFallbackPower
-                                                                                           ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:431: error: cannot find symbol
-                : "compound_v:" + exclusiveFallbackPower);
-                                  ^
-  symbol:   variable exclusiveFallbackPower
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:436: error: cannot find symbol
-        hudVisible = visible;
-        ^
-  symbol:   variable hudVisible
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:437: error: cannot find symbol
-        if (hudConfig != null) {
-            ^
-  symbol:   variable hudConfig
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:438: error: cannot find symbol
-            hudConfig.get("hud", "hudVisible", true).set(visible);
-            ^
-  symbol:   variable hudConfig
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/Config.java:439: error: cannot find symbol
-            hudConfig.save();
-            ^
-  symbol:   variable hudConfig
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:37: error: cannot find symbol
-        if (!Config.hudVisible || mc.player == null || mc.gameSettings.hideGUI || mc.gameSettings.showDebugInfo) {
-                   ^
-  symbol:   variable hudVisible
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:45: error: cannot find symbol
-        float scale = (float) Config.hudScale;
-                                    ^
-  symbol:   variable hudScale
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
-        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
-                              ^
-  symbol:   variable hudCorner
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:56: error: cannot find symbol
-        String corner = Config.hudCorner == null ? "TOP_LEFT" : Config.hudCorner;
-                                                                      ^
-  symbol:   variable hudCorner
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:59: error: cannot find symbol
-            Config.setHudVisible(!Config.hudVisible);
-                                        ^
-  symbol:   variable hudVisible
-  location: class Config
-/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:60: error: cannot find symbol
-            PowerUtil.msg(player, Config.hudVisible ? "msg.compound_v.hud_on" : "msg.compound_v.hud_off");
-                                        ^
-  symbol:   variable hudVisible
-  location: class Config
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-Note: /home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/registry/CompoundVEffectMatrix.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-206 errors
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/HealingEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/CompoundVEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TelekinesisEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/LifestealEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ExplosiveEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PetrifyingGazeEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PyrokinesisEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/SonicScreamEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/SpeedsterEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/TeleportEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/AimlockEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/ChestBlastEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/NullifyEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/PowerAbsorptionEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledExplosionEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/UncontrolledTeleportEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/negative/WitherEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/effect/MimicEffect.java:3: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/item/V1Item.java:4: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/item/CompoundVItem.java:4: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/HudOverlay.java:4: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/client/ClientEvents.java:4: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+/home/runner/work/compound-v-1122/compound-v-1122/java/blueduck/compound_v/registry/ModPotions.java:4: error: cannot find symbol
+import blueduck.compound_v.Config;
+                          ^
+  symbol:   class Config
+  location: package blueduck.compound_v
+26 errors
 
 > Task :compileJava FAILED
 
@@ -195,6 +195,6 @@ Deprecated Gradle features were used in this build, making it incompatible with 
 Use '--warning-mode all' to show the individual deprecation warnings.
 See https://docs.gradle.org/4.9/userguide/command_line_interface.html#sec:command_line_warnings
 
-BUILD FAILED in 52s
+BUILD FAILED in 59s
 1 actionable task: 1 executed
 EXIT CODE: 1
