@@ -1,3 +1,4 @@
+// VERSION MARK: Config.java 3.4 - if you can read this on the first line, this is the new file
 package blueduck.compound_v;
 
 import blueduck.compound_v.effect.CompoundVEffect;
@@ -74,6 +75,106 @@ public class Config {
     };
     private static final int[] ELDER_GUARDIAN_DEFAULTS = {15, 40, 5};
     private static final Map<String, Integer> lootChances = new HashMap<String, Integer>();
+
+    // ---- systems: death, exclusivity, nullify, virus, irradiation ----
+    public static boolean persistPowersOnDeath = false;
+    public static boolean persistFailureEffectsOnDeath = false;
+    public static boolean exclusivePowers = false;
+    public static int powerClaimExpiryDays = -1;
+    public static String exclusiveFallbackMode = "POWER";
+    public static String exclusiveFallbackPower = "generic";
+    public static boolean powerCapBlocksUpgrades = true;
+    public static boolean nullifyKeepsCombatBuffs = false;
+    public static boolean nullifyDisablesCasterHealing = false;
+    public static double nullifyRadius = 10.0;
+    public static boolean virusDisablesPlayerPowers = true;
+    public static boolean virusDisablesMobPowers = true;
+    public static boolean virusRemovesPowerOnDeath = true;
+    public static boolean irradiationWeakensSupes = false;
+    public static int irradiationWeakenMinLevel = 1;
+    public static boolean luckDropBonus = true;
+    private static final Set<String> nullifyKept = new HashSet<String>();
+    private static final Set<String> irradiationImmune = new HashSet<String>();
+    private static final Map<String, Integer> powerCaps = new HashMap<String, Integer>();
+
+    // ---- HUD (client) ----
+    public static boolean hudVisible = true;
+    public static String hudCorner = "TOP_LEFT";
+    public static double hudScale = 1.0;
+    private static Configuration hudConfig;
+
+    // ---- new powers ----
+    public static int mimicDuration = 600;
+    public static double aimlockHomingStrength = 0.25;
+    public static double aimlockRange = 96.0;
+    public static double chestBlastBeamDamage = 3.0;
+    public static double chestBlastBlockBreakChance = 0.0;
+    public static boolean chestBlastBlockBreakDrops = false;
+    public static boolean chestBlastBlockedByWalls = true;
+    public static double chestBlastBurstDamage = 8.0;
+    public static int chestBlastChargeTime = 200;
+    public static int chestBlastCooldown = 1200;
+    public static int chestBlastDuration = 80;
+    public static boolean chestBlastNovaBreaksBlocks = true;
+    public static int chestBlastNovaChargeTime = 200;
+    public static double chestBlastNovaDamage = 15.0;
+    public static boolean chestBlastNovaEnabled = true;
+    public static double chestBlastNovaKnockback = 2.5;
+    public static double chestBlastNovaPower = 10.0;
+    public static double chestBlastNovaRadius = 8.0;
+    public static int chestBlastRange = 32;
+    public static boolean chestBlastShieldBlocksStrip = true;
+    public static boolean chestBlastStripsInvincible = true;
+    public static boolean chestBlastStripsPowers = true;
+    public static double explosiveBlastRadius = 4.0;
+    public static int explosiveCooldown = 600;
+    public static boolean explosivePlayerBlockDamage = true;
+    public static int healingSelfDelayTicks = 50;
+    public static double healingSelfPerTick = 0.2;
+    public static boolean petrifyingGazeAffectsPlayers = true;
+    public static double petrifyingGazeRange = 40.0;
+    public static double powerplexDischargeDamage = 2.0;
+    public static double powerplexDischargeRadius = 5.0;
+    public static int powerplexDischargeTickRate = 4;
+    public static double powerplexFocusDamage = 8.0;
+    public static double powerplexFocusRange = 12.0;
+    public static boolean pyroChargeEnabled = true;
+    public static int pyroChargeRegenTicks = 40;
+    public static int pyroFlameWaveCooldown = 50;
+    public static double pyroFlameWaveDamage = 8.0;
+    public static int pyroFlameWaveFireSeconds = 6;
+    public static double pyroFlameWaveRadius = 6.0;
+    public static int pyroMaxChargeTime = 40;
+    public static int pyroMaxCharges = 3;
+    public static double pyroMaxExplosion = 4.0;
+    public static double pyroMaxSpeed = 2.5;
+    public static double pyroMinExplosion = 1.0;
+    public static double pyroMinSpeed = 1.2;
+    public static boolean pyroFireballBreaksBlocks = true;
+    public static int sonicScreamCooldownTicks = 300;
+    public static double sonicScreamDamage = 10.0;
+    public static double sonicScreamPlayerDamageMult = 0.5;
+    public static boolean telekinesisGrabsPlayers = true;
+    public static double telekinesisHoldDistance = 4.0;
+    public static double telekinesisHoldStrength = 0.4;
+    public static double telekinesisLaunchDamage = 4.0;
+    public static double telekinesisLaunchForce = 2.5;
+    public static double telekinesisLaunchRange = 5.0;
+    public static double telekinesisRange = 48.0;
+    public static double telekinesisScrollMaxDistance = 32.0;
+    public static double telekinesisScrollMinDistance = 2.0;
+    public static boolean uncontrolledExplosionBreaksBlocks = true;
+    public static double uncontrolledExplosionPower = 6.0;
+    public static double uncontrolledTeleportChance = 0.015;
+    public static int uncontrolledTeleportInterval = 80;
+
+    /** Every power that can be capped / is listed in the config. */
+    private static final String[] ALL_POWER_NAMES = {
+            "generic", "speedster", "teleport", "lifesteal", "invisibility", "night_vision", "levitation", "invincible",
+            "creative_flight", "enhanced_regen", "instakill", "berserker", "projectile_immunity", "luck",
+            "leap", "healing", "radioactive", "explosive", "nullify", "mimic", "mind_control", "power_absorption",
+            "aimlock", "atom_charging", "sonic_scream", "head_pop", "petrifying_gaze", "pyrokinesis", "telekinesis", "chest_blast"
+    };
 
     // ---- weights ----
     private static final Object[][] REGULAR_DEFAULTS = {
